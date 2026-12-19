@@ -168,6 +168,138 @@
       "url": "https://www.postgraduate.study.cam.ac.uk/courses/directory/lelepdlec",
       "enabled": false,
       "permission_status": "pending_review"
+    },
+    {
+      "record_id": "eth-ai-tumor",
+      "url": "https://www.jobs.ethz.ch/job/view/12423?mw_source=jobs_ethz",
+      "enabled": false,
+      "permission_status": "pending_review"
+    },
+    {
+      "record_id": "eth-hbc",
+      "url": "https://jobs.ethz.ch/job/view/JOPG_ethz_XhxHCHZbtiSU1t7aMX?gh_src=Fast+Forward+job+board",
+      "enabled": false,
+      "permission_status": "pending_review"
+    },
+    {
+      "record_id": "eth-genesis",
+      "url": "https://jobs.ethz.ch/job/view/JOPG_ethz_aG0ejiJrBYho7HmDVF",
+      "enabled": false,
+      "permission_status": "pending_review"
+    },
+    {
+      "record_id": "eth-housing",
+      "url": "https://www.jobs.ethz.ch/job/view/12489?mw_source=jobs_ethz",
+      "enabled": false,
+      "permission_status": "pending_review"
+    },
+    {
+      "record_id": "aalto-faithful",
+      "url": "https://www.aalto.fi/en/open-positions/doctoral-researcher-faithful-justifications-for-automated-decision-making",
+      "enabled": false,
+      "permission_status": "pending_review"
+    },
+    {
+      "record_id": "aalto-soft",
+      "url": "https://www.aalto.fi/en/open-positions/doctoral-researcher-in-experimental-physics-of-soft-interfaces-and-adhesion",
+      "enabled": false,
+      "permission_status": "pending_review"
+    },
+    {
+      "record_id": "aalto-craft",
+      "url": "https://www.aalto.fi//en/open-positions/doctoral-researcher-in-responsible-ai-in-craft",
+      "enabled": false,
+      "permission_status": "pending_review"
+    },
+    {
+      "record_id": "aalto-catalysis",
+      "url": "https://www.aalto.fi//en/open-positions/doctoral-researcher-for-atomic-layer-deposition-and-heterogeneous-catalysis",
+      "enabled": false,
+      "permission_status": "pending_review"
+    },
+    {
+      "record_id": "kth-math",
+      "url": "https://www.kth.se/lediga-jobb/992443?l=en",
+      "enabled": false,
+      "permission_status": "pending_review"
+    },
+    {
+      "record_id": "kth-applied",
+      "url": "https://www.kth.se/lediga-jobb/992167?l=en",
+      "enabled": false,
+      "permission_status": "pending_review"
+    },
+    {
+      "record_id": "kth-control",
+      "url": "https://www.kth.se/lediga-jobb/992451?l=en",
+      "enabled": false,
+      "permission_status": "pending_review"
+    },
+    {
+      "record_id": "kth-ai",
+      "url": "https://www.kth.se/lediga-jobb/995290?l=en",
+      "enabled": false,
+      "permission_status": "pending_review"
+    },
+    {
+      "record_id": "kth-imaging",
+      "url": "https://www.kth.se/lediga-jobb/996559?l=en",
+      "enabled": false,
+      "permission_status": "pending_review"
+    },
+    {
+      "record_id": "kth-hpc",
+      "url": "https://intra.kth.se/lediga-jobb/994064?l=en",
+      "enabled": false,
+      "permission_status": "pending_review"
+    },
+    {
+      "record_id": "ox-econ",
+      "url": "https://www.ox.ac.uk/admissions/graduate/courses/dphil-economics",
+      "enabled": false,
+      "permission_status": "pending_review"
+    },
+    {
+      "record_id": "ox-chem",
+      "url": "https://www.ox.ac.uk/admissions/graduate/courses/dphil-chemistry",
+      "enabled": false,
+      "permission_status": "pending_review"
+    },
+    {
+      "record_id": "ox-particle",
+      "url": "https://www.ox.ac.uk/admissions/graduate/courses/dphil-particle-physics",
+      "enabled": false,
+      "permission_status": "pending_review"
+    },
+    {
+      "record_id": "ox-theory",
+      "url": "https://www.ox.ac.uk/admissions/graduate/courses/dphil-theoretical-physics?wssl=1",
+      "enabled": false,
+      "permission_status": "pending_review"
+    },
+    {
+      "record_id": "cam-cs",
+      "url": "https://www.postgraduate.study.cam.ac.uk/courses/directory/cscspdpcs",
+      "enabled": false,
+      "permission_status": "pending_review"
+    },
+    {
+      "record_id": "cam-econ",
+      "url": "https://www.postgraduate.study.cam.ac.uk/courses/directory/ececpdpec/apply",
+      "enabled": false,
+      "permission_status": "pending_review"
+    },
+    {
+      "record_id": "cam-chemeng",
+      "url": "https://www.postgraduate.study.cam.ac.uk/courses/directory/egcepdcng",
+      "enabled": false,
+      "permission_status": "pending_review"
+    },
+    {
+      "record_id": "ubc-math",
+      "url": "https://www.grad.ubc.ca/prospective-students/graduate-degree-programs/phd-mathematics?page=0%2C0%2C0%2C%2C%2C%2C%2C%2C%2C0",
+      "enabled": false,
+      "permission_status": "pending_review"
     }
   ]
 }
