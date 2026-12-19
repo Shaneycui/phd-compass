@@ -1,0 +1,173 @@
+{
+  "schema_version": 1,
+  "sources": [
+    {
+      "record_id": "eth-net",
+      "url": "https://jobs.ethz.ch/job/view/JOPG_ethz_Q3lQbTTmH0B3RgzYza?gh_src=The+Women%E2%80%99s+Impact+Alliance+job+board",
+      "enabled": false,
+      "permission_status": "pending_review"
+    },
+    {
+      "record_id": "eth-control",
+      "url": "https://jobs.ethz.ch/job/view/JOPG_ethz_fV3FNoofTG427Xo88T",
+      "enabled": false,
+      "permission_status": "pending_review"
+    },
+    {
+      "record_id": "eth-qec",
+      "url": "https://jobs.ethz.ch/job/view/JOPG_ethz_yAAtbZbymFGeRxTPco",
+      "enabled": false,
+      "permission_status": "pending_review"
+    },
+    {
+      "record_id": "eth-or",
+      "url": "https://www.jobs.ethz.ch/job/view/JOPG_ethz_N5adwDR63ei5mvEd2z",
+      "enabled": false,
+      "permission_status": "pending_review"
+    },
+    {
+      "record_id": "ox-stat",
+      "url": "https://www.ox.ac.uk/admissions/graduate/courses/dphil-statistics",
+      "enabled": false,
+      "permission_status": "pending_review"
+    },
+    {
+      "record_id": "ox-statml",
+      "url": "https://www.ox.ac.uk/admissions/graduate/courses/cdt-statistics-and-machine-learning",
+      "enabled": false,
+      "permission_status": "pending_review"
+    },
+    {
+      "record_id": "stan-stat",
+      "url": "https://statistics.stanford.edu/admissions/statistics-phd-admissions",
+      "enabled": false,
+      "permission_status": "pending_review"
+    },
+    {
+      "record_id": "mit-or",
+      "url": "https://orc.mit.edu/academics/phd-operations-research/",
+      "enabled": false,
+      "permission_status": "pending_review"
+    },
+    {
+      "record_id": "eth-lab",
+      "url": "https://sn.ethz.ch/team/stadtfeld_group.html",
+      "enabled": false,
+      "permission_status": "pending_review"
+    },
+    {
+      "record_id": "hkpfs",
+      "url": "https://www.ugc.edu.hk/eng/rgc/funding_opport/hkpfs/call_letter.html",
+      "enabled": false,
+      "permission_status": "pending_review"
+    },
+    {
+      "record_id": "ox-math",
+      "url": "https://www.ox.ac.uk/admissions/graduate/courses/dphil-mathematics",
+      "enabled": false,
+      "permission_status": "pending_review"
+    },
+    {
+      "record_id": "ox-social-data",
+      "url": "https://www.ox.ac.uk/admissions/graduate/courses/dphil-social-data-science",
+      "enabled": false,
+      "permission_status": "pending_review"
+    },
+    {
+      "record_id": "cam-applied",
+      "url": "https://www.postgraduate.study.cam.ac.uk/courses/directory/maampdmtp",
+      "enabled": false,
+      "permission_status": "pending_review"
+    },
+    {
+      "record_id": "cam-pure-stat",
+      "url": "https://www.postgraduate.study.cam.ac.uk/courses/directory/mapmpdpms/apply",
+      "enabled": false,
+      "permission_status": "pending_review"
+    },
+    {
+      "record_id": "ubc-stat",
+      "url": "https://www.grad.ubc.ca/prospective-students/graduate-degree-programs/phd-statistics",
+      "enabled": false,
+      "permission_status": "pending_review"
+    },
+    {
+      "record_id": "prof-polak",
+      "url": "https://researchconnect.stonybrook.edu/en/persons/pawel-polak-2/",
+      "enabled": false,
+      "permission_status": "pending_review"
+    },
+    {
+      "record_id": "prof-peters",
+      "url": "https://www.pstat.ucsb.edu/people/faculty/gareth-w-peters",
+      "enabled": false,
+      "permission_status": "pending_review"
+    },
+    {
+      "record_id": "prof-capponi",
+      "url": "https://www.engineering.columbia.edu/faculty-staff/directory/agostino-capponi",
+      "enabled": false,
+      "permission_status": "pending_review"
+    },
+    {
+      "record_id": "prof-stadtfeld",
+      "url": "https://gess.ethz.ch/en/the-department/people/person-detail.stadtfeld.html",
+      "enabled": false,
+      "permission_status": "pending_review"
+    },
+    {
+      "record_id": "ox-cs",
+      "url": "https://www.ox.ac.uk/admissions/graduate/courses/dphil-computer-science",
+      "enabled": false,
+      "permission_status": "pending_review"
+    },
+    {
+      "record_id": "ox-eng",
+      "url": "https://www.ox.ac.uk/admissions/graduate/courses/dphil-engineering-science",
+      "enabled": false,
+      "permission_status": "pending_review"
+    },
+    {
+      "record_id": "ox-materials",
+      "url": "https://www.ox.ac.uk/admissions/graduate/courses/dphil-materials",
+      "enabled": false,
+      "permission_status": "pending_review"
+    },
+    {
+      "record_id": "ox-atomic",
+      "url": "https://www.ox.ac.uk/admissions/graduate/courses/dphil-atomic-and-laser-physics",
+      "enabled": false,
+      "permission_status": "pending_review"
+    },
+    {
+      "record_id": "ox-condensed",
+      "url": "https://www.ox.ac.uk/admissions/graduate/courses/dphil-condensed-matter-physics",
+      "enabled": false,
+      "permission_status": "pending_review"
+    },
+    {
+      "record_id": "ubc-cs",
+      "url": "https://www.grad.ubc.ca/prospective-students/graduate-degree-programs/phd-computer-science",
+      "enabled": false,
+      "permission_status": "pending_review"
+    },
+    {
+      "record_id": "ubc-ece",
+      "url": "https://www.grad.ubc.ca/prospective-students/graduate-degree-programs/phd-electrical-computer-engineering",
+      "enabled": false,
+      "permission_status": "pending_review"
+    },
+    {
+      "record_id": "cam-eng",
+      "url": "https://www.postgraduate.study.cam.ac.uk/courses/directory/egegpdpeg/requirements",
+      "enabled": false,
+      "permission_status": "pending_review"
+    },
+    {
+      "record_id": "cam-land",
+      "url": "https://www.postgraduate.study.cam.ac.uk/courses/directory/lelepdlec",
+      "enabled": false,
+      "permission_status": "pending_review"
+    }
+  ]
+}
