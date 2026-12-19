@@ -1,0 +1,21 @@
+name: Daily data quality check
+on:
+  workflow_dispatch:
+  schedule:
+    - cron: '23 3 * * *'
+  push:
+    paths:
+      - 'data/**'
+      - 'scripts/**'
+      - 'index.html'
+      - '.github/workflows/data-quality.yml'
+permissions:
+  contents: read
+jobs:
+  validate:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+      - name: Validate published records and source registry
+        run: python3 scripts/validate_data.py
