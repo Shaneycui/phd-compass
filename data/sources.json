@@ -1170,6 +1170,18 @@
       "url": "https://www.business-school.ed.ac.uk/phd/finance",
       "enabled": false,
       "permission_status": "pending_review"
+    },
+    {
+      "record_id": "lse-finance",
+      "url": "https://www.lse.ac.uk/study-at-lse/graduate/mresphd-finance",
+      "enabled": false,
+      "permission_status": "pending_review"
+    },
+    {
+      "record_id": "imperial-qrt-2027",
+      "url": "https://qrt-labs.imperial.ac.uk/admissions",
+      "enabled": false,
+      "permission_status": "pending_review"
     }
   ]
 }
