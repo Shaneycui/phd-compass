@@ -1,0 +1,48 @@
+name: Open research discovery and monitoring
+on:
+  workflow_dispatch:
+  schedule:
+    - cron: '37 4 * * *'
+  push:
+    paths:
+      - '.github/workflows/open-research.yml'
+permissions:
+  contents: read
+concurrency:
+  group: open-research
+  cancel-in-progress: false
+jobs:
+  collect:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+      - name: Validate current database
+        run: python3 scripts/validate_data.py
+      - name: Test collectors
+        run: python3 -m unittest discover -s scripts -p 'test_*.py'
+      - name: Restore monitoring baseline
+        uses: actions/cache/restore@v4
+        with:
+          path: monitor-output/hashes.json
+          key: monitor-baseline-${{ github.run_id }}
+          restore-keys: monitor-baseline-
+      - name: Monitor approved sources
+        run: python3 scripts/monitor_sources.py
+      - name: Persist monitoring baseline
+        uses: actions/cache/save@v4
+        with:
+          path: monitor-output/hashes.json
+          key: monitor-baseline-${{ github.run_id }}
+      - name: Collect open academic metadata
+        run: python3 scripts/collect_open_research.py
+      - name: Save reports
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: discovery-report
+          path: |
+            automation-output/
+            monitor-output/
+          retention-days: 7
+          if-no-files-found: warn
