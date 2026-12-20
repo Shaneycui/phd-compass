@@ -738,6 +738,138 @@
       "url": "https://www.academictransfer.com/en/jobs/366443/phd-student-mfx-on-the-subject-of-generative-ai-and-more/",
       "enabled": false,
       "permission_status": "pending_review"
+    },
+    {
+      "record_id": "inria-10501",
+      "url": "https://jobs.inria.fr/public/classic/en/offres/2026-10501",
+      "enabled": false,
+      "permission_status": "pending_review"
+    },
+    {
+      "record_id": "inria-10743",
+      "url": "https://jobs.inria.fr/public/classic/en/offres/2026-10743",
+      "enabled": false,
+      "permission_status": "pending_review"
+    },
+    {
+      "record_id": "inria-10766",
+      "url": "https://jobs.inria.fr/public/classic/en/offres/2026-10766",
+      "enabled": false,
+      "permission_status": "pending_review"
+    },
+    {
+      "record_id": "inria-10831",
+      "url": "https://jobs.inria.fr/public/classic/en/offres/2026-10831",
+      "enabled": false,
+      "permission_status": "pending_review"
+    },
+    {
+      "record_id": "inria-10752",
+      "url": "https://jobs.inria.fr/public/classic/en/offres/2026-10752",
+      "enabled": false,
+      "permission_status": "pending_review"
+    },
+    {
+      "record_id": "inria-10791",
+      "url": "https://jobs.inria.fr/public/classic/en/offres/2026-10791",
+      "enabled": false,
+      "permission_status": "pending_review"
+    },
+    {
+      "record_id": "inria-10787",
+      "url": "https://jobs.inria.fr/public/classic/en/offres/2026-10787",
+      "enabled": false,
+      "permission_status": "pending_review"
+    },
+    {
+      "record_id": "inria-10788",
+      "url": "https://jobs.inria.fr/public/classic/en/offres/2026-10788",
+      "enabled": false,
+      "permission_status": "pending_review"
+    },
+    {
+      "record_id": "inria-10584",
+      "url": "https://jobs.inria.fr/public/classic/en/offres/2026-10584",
+      "enabled": false,
+      "permission_status": "pending_review"
+    },
+    {
+      "record_id": "inria-10682",
+      "url": "https://jobs.inria.fr/public/classic/en/offres/2026-10682",
+      "enabled": false,
+      "permission_status": "pending_review"
+    },
+    {
+      "record_id": "inria-10585",
+      "url": "https://jobs.inria.fr/public/classic/en/offres/2026-10585",
+      "enabled": false,
+      "permission_status": "pending_review"
+    },
+    {
+      "record_id": "inria-10784",
+      "url": "https://jobs.inria.fr/public/classic/en/offres/2026-10784",
+      "enabled": false,
+      "permission_status": "pending_review"
+    },
+    {
+      "record_id": "inria-10755",
+      "url": "https://jobs.inria.fr/public/classic/en/offres/2026-10755",
+      "enabled": false,
+      "permission_status": "pending_review"
+    },
+    {
+      "record_id": "au-agentic",
+      "url": "https://phd.tech.au.dk/for-applicants/apply-here/saeropslag/distributed-and-composable-foundation-model-inference-for-agentic-ai",
+      "enabled": false,
+      "permission_status": "pending_review"
+    },
+    {
+      "record_id": "au-bridge",
+      "url": "https://phd.tech.au.dk/for-applicants/apply-here/saeropslag/new-adaptive-systems-for-aerodynamic-control-of-long-span-bridge-decks",
+      "enabled": false,
+      "permission_status": "pending_review"
+    },
+    {
+      "record_id": "au-env-risk",
+      "url": "https://phd.tech.au.dk/for-applicants/apply-here/saeropslag/advancing-environmental-risk-prediction-through-distributional-regression",
+      "enabled": false,
+      "permission_status": "pending_review"
+    },
+    {
+      "record_id": "au-robot",
+      "url": "https://phd.tech.au.dk/for-applicants/apply-here/saeropslag/phd-in-physical-ai-robot-learning",
+      "enabled": false,
+      "permission_status": "pending_review"
+    },
+    {
+      "record_id": "mpg-life",
+      "url": "https://www.tuebingen.mpg.de/300099/job_full_offer_27163553",
+      "enabled": false,
+      "permission_status": "pending_review"
+    },
+    {
+      "record_id": "mpg-plants",
+      "url": "https://www.mpipz.mpg.de/imprs-2027",
+      "enabled": false,
+      "permission_status": "pending_review"
+    },
+    {
+      "record_id": "mpg-lipid",
+      "url": "https://www.mpinat.mpg.de/5390423/34-26?c=645962",
+      "enabled": false,
+      "permission_status": "pending_review"
+    },
+    {
+      "record_id": "mpg-gravity",
+      "url": "https://www.aei.mpg.de/1523929/phd-positions-in-gravity-at-the-extreme-2027",
+      "enabled": false,
+      "permission_status": "pending_review"
+    },
+    {
+      "record_id": "mpg-bgc",
+      "url": "https://www.bgc-jena.mpg.de/6375939/job_full_offer_27130772?c=4652010",
+      "enabled": false,
+      "permission_status": "pending_review"
     }
   ]
 }
