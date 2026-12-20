@@ -3477,14 +3477,18 @@
       "status": "Unknown",
       "deadline": null,
       "funding": "Competitive scholarships",
-      "details": "ECE doctoral route; fellowship consideration deadline published as December 15; year not explicit in fellowship source. Verify fall admission deadline.",
+      "details": "Financial engineering doctoral training is through ECE PhD. General fall PhD deadline is December 1; fellowship page separately mentions December 15. Do not assume late applications accepted.",
       "reviewed": "2026-12-20",
       "classification": "Editorial research-area indexing; not a verified open vacancy",
-      "review_quality": "Official source excerpts checked 2026-12-20; unknown fields not verified",
+      "review_quality": "Official university source checked; unresolved fields retained",
       "extra_sources": [
         "https://engineering.nyu.edu/admissions/graduate/apply/application-deadlines",
-        "https://engineering.nyu.edu/academics/departments/electrical-and-computer-engineering/student-resources/fellowships"
-      ]
+        "https://engineering.nyu.edu/academics/departments/electrical-and-computer-engineering/student-resources/fellowships",
+        "https://engineering.nyu.edu/admissions/graduate/admissions-requirements",
+        "https://engineering.nyu.edu/academics/departments/finance-and-risk-engineering/phd"
+      ],
+      "deadline_label": "December 1 (published annual fall PhD deadline; 2027 portal open but late admission not established)",
+      "english": "IELTS 7.0"
     },
     {
       "id": "hkust-ieda",
@@ -3851,14 +3855,16 @@
       "status": "Unknown",
       "deadline": null,
       "funding": "Unknown",
-      "details": "2026–27 graduate calendar confirms Statistics PhD field in Actuarial Science and Mathematical Finance; 2027 admission deadline and funding not established.",
+      "details": "Department mathematical finance FAQ confirms Statistics PhD research field and typical mid-November deadline. Consult current departmental admissions before applying.",
       "reviewed": "2026-12-20",
       "classification": "Editorial research-area indexing; not confirmed current recruitment",
-      "review_quality": "Official source excerpts checked 2026-12-20; unknown fields not verified",
+      "review_quality": "Official university source checked; unresolved fields retained",
       "extra_sources": [
         "https://sgs.calendar.utoronto.ca/degree/Statistical-Sciences",
-        "https://www.sgs.utoronto.ca/programs/statistics/"
-      ]
+        "https://www.sgs.utoronto.ca/programs/statistics/",
+        "https://mathfin.statistics.utoronto.ca/faq"
+      ],
+      "deadline_label": "Generally mid-November (current year not independently established)"
     },
     {
       "id": "kcl-math",
@@ -3953,14 +3959,16 @@
       "status": "Open",
       "deadline": "2027-05-31",
       "funding": "Competitive scholarships",
-      "details": "September 2027 entry; scholarship applicants must apply earlier; see individual award eligibility.",
+      "details": "September 2027 admission applications close May 31. Competitive Business School doctoral scholarship closes February 2; programme application for that award due January 12, subject to award eligibility and confirmation of intake.",
       "reviewed": "2026-12-20",
       "classification": "Editorial research-area indexing; not confirmed current recruitment",
-      "review_quality": "Official source excerpts checked 2026-12-20; unknown fields not verified",
+      "review_quality": "Official university source checked; unresolved fields retained",
       "extra_sources": [
         "https://www.business-school.ed.ac.uk/index.php/phd/financial-technology/apply",
-        "https://www.business-school.ed.ac.uk/phd/financial-technology/scholarships-funding"
-      ]
+        "https://www.business-school.ed.ac.uk/phd/financial-technology/scholarships-funding",
+        "https://www.business-school.ed.ac.uk/scholarships/edc-and-business-school"
+      ],
+      "funding_deadline": "2027-02-02"
     },
     {
       "id": "eth-math-fin",
@@ -4058,15 +4066,19 @@
       "topics": [],
       "status": "Unknown",
       "deadline": null,
-      "funding": "Funding available",
-      "details": "Official doctoral concentration describes funding opportunities, including research awards; deadline not established.",
+      "funding": "Fully Funded",
+      "details": "All successful candidates receive a stipend and tuition waiver. September entry; annual January 15 application deadline. Confirm current portal status.",
       "reviewed": "2026-12-20",
       "classification": "Editorial research-area indexing; not confirmed current recruitment",
-      "review_quality": "Official source excerpts checked 2026-12-20; unknown fields not verified",
+      "review_quality": "Official university source checked; unresolved fields retained",
       "extra_sources": [
         "https://www.frankfurt-school.de/en/study/doctoral/doctoral-finance",
         "https://www.frankfurt-school.de/en/study/doctoral"
-      ]
+      ],
+      "stipend": "Up to EUR 2,320/month",
+      "funding_duration": "Programme typically 5 years",
+      "deadline_label": "January 15 (published annual deadline; cycle not explicit)",
+      "english": "IELTS 7.0 or equivalent"
     },
     {
       "id": "cmu-fecon",
@@ -4300,13 +4312,13 @@
         "Asset Pricing"
       ],
       "topics": [],
-      "status": "Unknown",
-      "deadline": null,
+      "status": "Rolling",
+      "deadline": "2027-03-31",
       "funding": "Funding available",
-      "details": "Official programme confirms MPhil Finance is not accepting applications for 2027 intake. PhD route remains listed; regular deadline not confirmed here.",
+      "details": "Main round and HKPFS deadlines passed. Clearing round through March 31, subject to remaining quota. MPhil Finance not accepting 2027 applications; PhD route only.",
       "reviewed": "2026-12-20",
       "classification": "Editorial research-area indexing; not confirmed current recruitment",
-      "review_quality": "Official university pages checked; unconfirmed fields explicitly marked",
+      "review_quality": "Official university source checked; unresolved fields retained",
       "extra_sources": [
         "https://grad.bschool.cuhk.edu.hk/admissions/",
         "https://grad.bschool.cuhk.edu.hk/student-support/",
@@ -4314,7 +4326,7 @@
         "https://grad.bschool.cuhk.edu.hk/programmes/finance/"
       ],
       "funding_deadline": "2026-12-01",
-      "deadline_label": "Regular deadline unconfirmed; HKPFS closed"
+      "deadline_label": "Clearing round: 2027-03-31 (subject to quota)"
     },
     {
       "id": "hkust-fin",
@@ -4331,16 +4343,18 @@
       "topics": [],
       "status": "Unknown",
       "deadline": null,
-      "funding": "Funding available",
-      "details": "Qualified full-time students may receive studentship; HKPFS deadline passed, regular deadline unconfirmed.",
+      "funding": "Fully Funded",
+      "details": "Department expects admitted students maintaining satisfactory progress to receive a fellowship covering tuition and living expenses for five years. Regular application deadline not confirmed.",
       "reviewed": "2026-12-20",
       "classification": "Editorial research-area indexing; not confirmed current recruitment",
-      "review_quality": "Official source excerpts checked 2026-12-20; unknown fields not verified",
+      "review_quality": "Official university source checked; unresolved fields retained",
       "extra_sources": [
         "https://fina.hkust.edu.hk/programs/phd/admission",
         "https://fina.hkust.edu.hk/programs/phd/phd-faqs",
-        "https://fytgs.hkust.edu.hk/admissions/Admission-to-Hong-Kong-Campus/submitting-an-application/admission-timeline"
-      ]
+        "https://fytgs.hkust.edu.hk/admissions/Admission-to-Hong-Kong-Campus/submitting-an-application/admission-timeline",
+        "https://fina.hkust.edu.hk/programs/phd/financial-aid"
+      ],
+      "funding_duration": "Expected 5 years subject to satisfactory academic performance"
     },
     {
       "id": "cityu-fin",
@@ -4356,18 +4370,20 @@
         "Asset Pricing"
       ],
       "topics": [],
-      "status": "Unknown",
+      "status": "Rolling",
       "deadline": null,
       "funding": "Funding available",
-      "details": "General deadline December 1; late applications subject to places. Studentship basic rate HKD 19,100/month for 2026/27; 2027/28 rate unknown.",
+      "details": "University 2027/28 research admission accepts applications throughout the year, mainly in the main round. Confirm remaining Finance PhD places.",
       "reviewed": "2026-12-20",
       "classification": "Editorial research-area indexing; not confirmed current recruitment",
-      "review_quality": "Official source excerpts checked 2026-12-20; unknown fields not verified",
+      "review_quality": "Official university source checked; unresolved fields retained",
       "extra_sources": [
         "https://www.cityu.edu.hk/zh-hk/pg/research-degree-programmes/steps-and-procedures",
-        "https://www.cityu.edu.hk/pg/research-degree-programmes/scholarships-financial-aid-and-fees"
+        "https://www.cityu.edu.hk/pg/research-degree-programmes/scholarships-financial-aid-and-fees",
+        "https://www.cb.cityu.edu.hk/pg/research-degree-programmes/steps-and-procedures"
       ],
-      "stipend": "HKD 19,100/month (2026/27 basic rate)"
+      "stipend": "HKD 19,100/month (2026/27 basic rate)",
+      "deadline_label": "Main round 2026-12-01; subsequent applications subject to availability"
     },
     {
       "id": "cuhksz-fin",
@@ -4411,16 +4427,20 @@
       "status": "Unknown",
       "deadline": null,
       "funding": "Competitive scholarships",
-      "details": "Competitive applicants may receive 2027 stipend AUD 41,100/year up to 5.5 years and tuition scholarship up to six years; admission deadline unconfirmed.",
+      "details": "Two years MCom followed by three years PhD, conditional on progression. Competitive 2027 stipend AUD 41,100/year; tuition scholarship available. Domestic application deadline February 1; international deadline not verified.",
       "reviewed": "2026-12-20",
       "classification": "Editorial research-area indexing; not confirmed current recruitment",
-      "review_quality": "Official source excerpts checked 2026-12-20; unknown fields not verified",
+      "review_quality": "Official university source checked; unresolved fields retained",
       "extra_sources": [
         "https://study.unimelb.edu.au/find/courses/graduate/doctoral-program-in-finance/fees/",
-        "https://fbe.unimelb.edu.au/study/phd/research_fees"
+        "https://fbe.unimelb.edu.au/study/phd/research_fees",
+        "https://study.unimelb.edu.au/find/courses/graduate/doctoral-program-in-finance/how-to-apply",
+        "https://study.unimelb.edu.au/find/courses/graduate/doctoral-program-in-finance/entry-requirements"
       ],
       "stipend": "AUD 41,100/year (2027 competitive award)",
-      "funding_duration": "Stipend up to 5.5 years; tuition up to 6"
+      "funding_duration": "Stipend up to 5.5 years; tuition up to 6",
+      "deadline_label": "Domestic: February 1 for July intake (annual); international deadline not verified",
+      "english": "IELTS 7.0 overall; writing 7.0, other bands 6.5"
     },
     {
       "id": "melbourne-act",
@@ -4464,14 +4484,19 @@
       "status": "Unknown",
       "deadline": null,
       "funding": "Competitive scholarships",
-      "details": "Integrated route includes MCom scholarship and conditional PhD scholarship; program-specific deadline unconfirmed.",
+      "details": "Integrated MCom/PhD pathway in Banking and Finance; competitive support available for domestic and international students. Do not assume a current open intake.",
       "reviewed": "2026-12-20",
       "classification": "Editorial research-area indexing; not confirmed current recruitment",
-      "review_quality": "Official source excerpts checked 2026-12-20; unknown fields not verified",
+      "review_quality": "Official university source checked; unresolved fields retained",
       "extra_sources": [
         "https://www.monash.edu/business/research/phd-programs/how-to-apply/integrated",
-        "https://www.monash.edu/business/research/phd-programs/scholarships-and-fees"
-      ]
+        "https://www.monash.edu/business/research/phd-programs/scholarships-and-fees",
+        "https://www.monash.edu/business/research/phd-programs/how-to-apply/integrated/step-two",
+        "https://www.monash.edu/business/research/phd-programs/integrated-phd-program",
+        "https://www.monash.edu/business/research/phd-programs/integrated-phd-program/benefits"
+      ],
+      "deadline_label": "February intake: July 1–August 31 (recurring schedule; next cycle verify)",
+      "funding_duration": "Up to 5.5 years, subject to performance"
     },
     {
       "id": "auckland-fin",
@@ -4486,17 +4511,21 @@
         "Asset Pricing"
       ],
       "topics": [],
-      "status": "Unknown",
+      "status": "Rolling",
       "deadline": null,
       "funding": "Competitive scholarships",
-      "details": "Doctoral scholarship consideration linked to admission; award not guaranteed.",
+      "details": "Doctoral applications accepted year-round. Business and Economics faculty plans up to 11 university doctoral scholarships for 2027. Scholarship is competitive; tuition and health insurance provisions subject to eligibility.",
       "reviewed": "2026-12-20",
       "classification": "Editorial research-area indexing; not confirmed current recruitment",
-      "review_quality": "Official source excerpts checked 2026-12-20; unknown fields not verified",
+      "review_quality": "Official university source checked; unresolved fields retained",
       "extra_sources": [
         "https://www.auckland.ac.nz/en/business/study-with-us/scholarships-awards/doctoral-scholarships.html",
-        "https://www.auckland.ac.nz/en/study/scholarships-and-awards/find-a-scholarship/university-of-auckland-doctoral-scholarship-43-all.html"
-      ]
+        "https://www.auckland.ac.nz/en/study/scholarships-and-awards/find-a-scholarship/university-of-auckland-doctoral-scholarship-43-all.html",
+        "https://www.auckland.ac.nz/en/study/study-options/postgraduate-study-options/how-programmes-are-structured/Doctoral.html",
+        "https://www.auckland.ac.nz/en/study/scholarships-and-awards/scholarship-types/scholarships-for-international-students/doctoral-scholarships-for-international-students.html"
+      ],
+      "deadline_label": "Applications accepted year-round",
+      "stipend": "NZD 36,887/year (2027 doctoral scholarship, up to 42 months; eligibility applies)"
     },
     {
       "id": "tsinghua-fin",
@@ -4566,15 +4595,42 @@
         "Applied Mathematics"
       ],
       "topics": [],
-      "status": "Unknown",
-      "deadline": null,
+      "status": "Closed",
+      "deadline": "2026-12-02",
       "funding": "Unknown",
-      "details": "Department describes a December application deadline but visible information references Fall 2026; 2027 date, funding and specific finance supervision not established.",
+      "details": "GSAS Mathematics PhD fall admission deadline December 2, 2026. Specific finance supervision and funding not confirmed; not a standalone mathematical finance PhD.",
       "reviewed": "2026-12-20",
       "classification": "Editorial research-area indexing; not confirmed current recruitment",
-      "review_quality": "Official source excerpts checked 2026-12-20; unknown fields not verified",
+      "review_quality": "Official university source checked; unresolved fields retained",
       "extra_sources": [
-        "https://www.math.columbia.edu/programs-math/graduate-program/prospective-doctoral-students/"
+        "https://www.math.columbia.edu/programs-math/graduate-program/prospective-doctoral-students/",
+        "https://www.gsas.columbia.edu/content/mathematics"
+      ]
+    },
+    {
+      "id": "edin-finance",
+      "type": "program",
+      "title": "PhD with Integrated Study in Finance",
+      "uni": "University of Edinburgh",
+      "country": "United Kingdom",
+      "department": "Business School",
+      "disciplines": [
+        "Finance"
+      ],
+      "topics": [],
+      "source": "https://www.business-school.ed.ac.uk/phd/finance",
+      "deadline": "2027-05-31",
+      "status": "Open",
+      "funding": "Competitive scholarships",
+      "funding_deadline": "2027-02-02",
+      "details": "September 2027 intake; four-year integrated doctorate. Business School scholarship is competitive, with earlier programme application deadline January 12; confirm award eligibility and intake.",
+      "reviewed": "2026-12-20",
+      "classification": "Editorial research-area indexing; not a specific funded vacancy",
+      "review_quality": "Official programme, application and funding pages checked",
+      "extra_sources": [
+        "https://www.business-school.ed.ac.uk/index.php/phd/finance/apply",
+        "https://www.business-school.ed.ac.uk/phd/scholarships-funding",
+        "https://www.business-school.ed.ac.uk/scholarships/edc-and-business-school"
       ]
     }
   ]
