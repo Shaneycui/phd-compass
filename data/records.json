@@ -3483,15 +3483,16 @@
       "topics": [],
       "status": "Closed",
       "deadline": "2026-12-01",
-      "funding": "Unknown",
-      "details": "FRE doctoral training is through ECE PhD, not a standalone Financial Engineering doctorate. General fall doctoral deadline December 1; late intake and funding terms not verified. Funding not verified in this review.",
+      "funding": "Funding available",
+      "details": "FRE doctoral training through ECE PhD; general fall deadline December 1 has passed. Tandon incoming PhD students may receive a nine-month fellowship; terms are in the individual offer.",
       "reviewed": "2026-12-20",
       "classification": "Editorial research-area indexing; not a verified open vacancy",
       "review_quality": "Independent official-source recheck 2026-12-20; unresolved information withheld",
       "funding_deadline": null,
       "extra_sources": [
         "https://engineering.nyu.edu/academics/departments/finance-and-risk-engineering/phd",
-        "https://engineering.nyu.edu/admissions/graduate/apply/application-deadlines"
+        "https://engineering.nyu.edu/admissions/graduate/apply/application-deadlines",
+        "https://engineering.nyu.edu/research/office-research/phd-student-funding"
       ]
     },
     {
@@ -3510,14 +3511,15 @@
       "topics": [],
       "status": "Rolling",
       "deadline": "2027-06-01",
-      "funding": "Unknown",
-      "details": "2027/28 Fall deadline: non-local June 1; local July 15. Rolling review; HKPFS deadline December 1, 2026. Individual funding terms not verified. Funding not verified in this review.",
+      "funding": "Funding available",
+      "details": "Fall 2027 non-local deadline June 1; local July 15; rolling review. HKPFS closed December 1, 2026. All full-time research postgraduate applicants automatically considered for studentship; not guaranteed.",
       "reviewed": "2026-12-20",
       "classification": "Editorial research-area indexing; not a verified open vacancy",
       "review_quality": "Independent official-source recheck 2026-12-20; unresolved information withheld",
       "funding_deadline": "2026-12-01",
       "extra_sources": [
-        "https://prog-crs.hkust.edu.hk/pgprog/2027-28/mphil-phd-ieda"
+        "https://prog-crs.hkust.edu.hk/pgprog/2027-28/mphil-phd-ieda",
+        "https://fytgs.hkust.edu.hk/admissions/faq"
       ],
       "deadline_label": "Non-local 2027-06-01; local 2027-07-15"
     },
@@ -3561,10 +3563,10 @@
         "Financial Technology"
       ],
       "topics": [],
-      "status": "Unknown",
+      "status": "Open",
       "deadline": null,
       "funding": "Unknown",
-      "details": "Official programme explicitly excludes the standard four-year monthly stipend for August 2027 entry. Current admission window, alternative funding and final deadline not independently established. Funding not verified in this review.",
+      "details": "Official August 2027 intake is open; the standard four-year monthly stipend explicitly does not apply to this intake. Alternative funding and final deadline not established.",
       "reviewed": "2026-12-20",
       "classification": "Editorial research-area indexing; not a verified open vacancy",
       "review_quality": "Independent official-source recheck 2026-12-20; unresolved information withheld",
@@ -3572,7 +3574,8 @@
       "extra_sources": [
         "https://www.aidf.nus.edu.sg/education/phd-in-digital-finance-technology/"
       ],
-      "deadline_label": "Current cycle deadline not independently established; see official sources"
+      "deadline_label": "Current cycle deadline not independently established; see official sources",
+      "gre": "Optional"
     },
     {
       "id": "wharton-fin",
@@ -4032,15 +4035,16 @@
       "topics": [],
       "status": "Unknown",
       "deadline": null,
-      "funding": "Unknown",
-      "details": "EDFI annual application rounds January 15 and March 31 for September entry; current portal and funding terms not independently confirmed. Funding not verified in this review.",
+      "funding": "Funding available",
+      "details": "Annual rounds January 15 and March 31. SFI states all doctoral students offered fellowship or teaching/research assistantship by partner university; exact amount, local terms and current portal not confirmed.",
       "reviewed": "2026-12-20",
       "classification": "Editorial research-area indexing; not confirmed current recruitment",
       "review_quality": "Independent official-source recheck 2026-12-20; unresolved information withheld",
       "funding_deadline": null,
       "extra_sources": [
         "https://www.epfl.ch/education/phd/edfi-finance/",
-        "https://www.epfl.ch/education/phd/edfi-finance/edfi-how-to-apply/"
+        "https://www.epfl.ch/education/phd/edfi-finance/edfi-how-to-apply/",
+        "https://www.sfi.ch/de/phd/jetzt-bewerben"
       ],
       "deadline_label": "January 15 and March 31 (annual rounds)"
     },
@@ -4113,8 +4117,8 @@
       "topics": [],
       "status": "Closed",
       "deadline": "2026-12-15",
-      "funding": "Unknown",
-      "details": "Tepper admissions site states December 15, 2026 deadline; Financial Economics doctorate confirmed. Funding details not independently established. Funding not verified in this review.",
+      "funding": "Fully Funded",
+      "details": "Tepper regular deadline December 15, 2026 passed. Doctoral programme provides full tuition remission and living stipend for up to five years.",
       "reviewed": "2026-12-20",
       "classification": "Editorial research-area indexing; not confirmed current recruitment",
       "review_quality": "Independent official-source recheck 2026-12-20; unresolved information withheld",
@@ -4122,8 +4126,10 @@
       "extra_sources": [
         "https://www.cmu.edu/tepper/programs/phd/admissions",
         "https://www.cmu.edu/tepper/programs/phd/financial-economics",
-        "https://www.cmu.edu/tepper/programs/phd/tuition-and-financial-aid"
-      ]
+        "https://www.cmu.edu/tepper/programs/phd/tuition-and-financial-aid",
+        "https://www.cmu.edu/tepper/programs/phd/"
+      ],
+      "funding_duration": "Up to 5 years"
     },
     {
       "id": "cmu-or",
@@ -4140,16 +4146,18 @@
       "topics": [],
       "status": "Closed",
       "deadline": "2026-12-15",
-      "funding": "Unknown",
-      "details": "Tepper regular PhD deadline passed. OR programme confirmed, but specific finance research fit and funding require further confirmation; related route only. Funding not verified in this review.",
+      "funding": "Fully Funded",
+      "details": "Tepper regular deadline passed. Programme provides tuition remission and stipend for up to five years. Specific finance research fit requires confirmation; related OR route only.",
       "reviewed": "2026-12-20",
       "classification": "Editorial research-area indexing; not confirmed current recruitment",
       "review_quality": "Independent official-source recheck 2026-12-20; unresolved information withheld",
       "funding_deadline": null,
       "extra_sources": [
         "https://www.cmu.edu/tepper/programs/phd/admissions",
-        "https://www.cmu.edu/tepper/programs/phd/operations-research"
-      ]
+        "https://www.cmu.edu/tepper/programs/phd/operations-research",
+        "https://www.cmu.edu/tepper/programs/phd/"
+      ],
+      "funding_duration": "Up to 5 years"
     },
     {
       "id": "umd-fin",
@@ -4254,8 +4262,8 @@
       "topics": [],
       "status": "Closed",
       "deadline": null,
-      "funding": "Unknown",
-      "details": "Kellogg explicitly states Fall 2027 closed; Fall 2028 applications open September 2027. Prior exact deadline and funding terms not confirmed in this review. Funding not verified in this review.",
+      "funding": "Fully Funded",
+      "details": "Fall 2027 closed; Fall 2028 opens September 2027. All admitted Kellogg PhD candidates receive five years of financial support including tuition, health insurance and stipend.",
       "reviewed": "2026-12-20",
       "classification": "Editorial research-area indexing; not confirmed current recruitment",
       "review_quality": "Independent official-source recheck 2026-12-20; unresolved information withheld",
@@ -4265,7 +4273,8 @@
         "https://www.kellogg.northwestern.edu/doctoral/programs/finance/",
         "https://www.kellogg.northwestern.edu/admissions/phd-admissions/phd-tuition-and-fin-aid/"
       ],
-      "deadline_label": "Fall 2027 closed; Fall 2028 opens September 2027"
+      "deadline_label": "Fall 2027 closed; Fall 2028 opens September 2027",
+      "funding_duration": "5 years"
     },
     {
       "id": "imperial-fin",
