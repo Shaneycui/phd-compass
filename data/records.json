@@ -1721,17 +1721,23 @@
       "department": "Applied Mathematics and Statistics",
       "disciplines": [
         "Applied Mathematics",
-        "Statistics"
+        "Statistics",
+        "Financial Mathematics",
+        "Quantitative Finance"
       ],
       "topics": [],
       "source": "https://engineering.jhu.edu/ams/academics/graduate-studies/doctoral-program/",
       "deadline": null,
       "status": "Unknown",
       "funding": "Unknown",
-      "details": "Official university search excerpt reviewed; confirm current availability, admission and funding terms on the linked page.",
+      "details": "Financial mathematics is an explicitly listed doctoral research area. Confirm current admission deadlines and funding on the official site.",
       "reviewed": "2026-12-20",
       "classification": "Editorial discovery tags; not admission eligibility",
-      "review_quality": "Official university search excerpt"
+      "review_quality": "Official doctoral program and research area confirmed",
+      "extra_sources": [
+        "https://engineering.jhu.edu/ams/research/financial-mathematics/",
+        "https://engineering.jhu.edu/ams/academics/graduate-studies/doctoral-program/"
+      ]
     },
     {
       "id": "jhu-math",
