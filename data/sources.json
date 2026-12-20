@@ -1164,6 +1164,12 @@
       "url": "https://www.math.columbia.edu/programs-math/graduate-program/prospective-doctoral-students/",
       "enabled": false,
       "permission_status": "pending_review"
+    },
+    {
+      "record_id": "edin-finance",
+      "url": "https://www.business-school.ed.ac.uk/phd/finance",
+      "enabled": false,
+      "permission_status": "pending_review"
     }
   ]
 }
