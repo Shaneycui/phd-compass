@@ -3416,19 +3416,21 @@
         "Operations Research"
       ],
       "topics": [],
-      "status": "Unknown",
-      "deadline": null,
+      "status": "Closed",
+      "deadline": "2026-12-15",
       "funding": "Fully Funded",
-      "details": "Tuition and stipend support for admitted PhD students for at least four years, usually five subject to progress; current deadline not confirmed.",
+      "details": "Regular Fall 2027 deadline passed; IEOR confirms full funding for admitted PhD students. Late application availability not verified.",
       "reviewed": "2026-12-20",
       "classification": "Editorial research-area indexing; not a verified open vacancy",
-      "review_quality": "Official admissions or funding source checked; unspecified fields unverified",
+      "review_quality": "Official pages rechecked 2026-12-20; unspecified fields unverified",
       "extra_sources": [
         "https://ieor.columbia.edu/financial-engineering-risk-management",
         "https://ieor.columbia.edu/phd-program",
-        "https://ieor.columbia.edu/ieor-admissions"
+        "https://ieor.columbia.edu/ieor-admissions",
+        "https://www.engineering.columbia.edu/admissions-aid/graduate-admissions/how-apply/application-requirements"
       ],
-      "funding_duration": "At least 4 years; usually 5"
+      "funding_duration": "At least 4 years; usually 5",
+      "gre": "Not required (2027 cycle)"
     },
     {
       "id": "berkeley-ieor",
@@ -3495,16 +3497,21 @@
         "Operations Research"
       ],
       "topics": [],
-      "status": "Unknown",
-      "deadline": null,
-      "funding": "Unknown",
-      "details": "2027/28 doctoral catalogue confirmed. Regular application deadline and studentship amount not confirmed in this review.",
+      "status": "Rolling",
+      "deadline": "2027-06-01",
+      "funding": "Funding available",
+      "details": "Fall 2027 rolling admission. HKPFS closed; eligible students may be considered for other studentships or awards. Confirm remaining places.",
       "reviewed": "2026-12-20",
       "classification": "Editorial research-area indexing; not a verified open vacancy",
-      "review_quality": "Official admissions or funding source checked; unspecified fields unverified",
+      "review_quality": "Official pages rechecked 2026-12-20; unspecified fields unverified",
       "extra_sources": [
-        "https://prog-crs.hkust.edu.hk/pgprog/2027-28/mphil-phd-ieda"
-      ]
+        "https://prog-crs.hkust.edu.hk/pgprog/2027-28/mphil-phd-ieda",
+        "https://fytgs.hkust.edu.hk/admissions/Admissions-to-Hong-Kong-Campus/submitting-an-application/scholarships-and-fees"
+      ],
+      "deadline_label": "Non-local: 2027-06-01; local: 2027-07-15",
+      "funding_deadline": "2026-12-01",
+      "english": "IELTS 6.5 overall, 5.5 each",
+      "application_fee": "HKD 180"
     },
     {
       "id": "polyu-ama",
@@ -3675,14 +3682,16 @@
       "status": "Unknown",
       "deadline": null,
       "funding": "Funding available",
-      "details": "Named PhD confirmed; assistantships and fellowships available, but current cycle deadline and guaranteed award not confirmed.",
+      "details": "Named Financial Engineering PhD confirmed. Current intake deadline not independently established. Assistantships and fellowships available.",
       "reviewed": "2026-12-20",
       "classification": "Editorial research-area indexing; not confirmed current recruitment",
-      "review_quality": "Official admissions or funding source checked; unspecified fields unverified",
+      "review_quality": "Official pages rechecked 2026-12-20; unspecified fields unverified",
       "extra_sources": [
         "https://www.stevens.edu/academics/program/financial-engineering-phd-program-ssb-grad",
         "https://www.stevens.edu/admissions/phd-assistantships-and-fellowships"
-      ]
+      ],
+      "gre": "GRE or GMAT required",
+      "english": "IELTS 6.5 each or TOEFL 90"
     },
     {
       "id": "sbu-ams-qf",
@@ -3755,15 +3764,18 @@
       ],
       "topics": [],
       "status": "Unknown",
-      "deadline": null,
-      "funding": "Unknown",
-      "details": "Named mathematical finance PhD confirmed; current admission deadline and award amount not confirmed.",
+      "deadline": "2027-01-15",
+      "funding": "Funding available",
+      "details": "Department publishes January 15 annual deadline; specific portal availability not checked. Teaching assistantship may be offered. Relevant mathematical training and master's normally required.",
       "reviewed": "2026-12-20",
       "classification": "Editorial research-area indexing; not confirmed current recruitment",
-      "review_quality": "Official admissions or funding source checked; unspecified fields unverified",
+      "review_quality": "Official pages rechecked 2026-12-20; unspecified fields unverified",
       "extra_sources": [
-        "https://science.ucalgary.ca/mathematics-statistics/future-students/graduate/explore-programs/mathematical-finance-phd"
-      ]
+        "https://science.ucalgary.ca/mathematics-statistics/future-students/graduate/explore-programs/mathematical-finance-phd",
+        "https://science.ucalgary.ca/mathematics-statistics/future-students/graduate/application-procedures",
+        "https://science.ucalgary.ca/mathematics-statistics/future-students/graduate/assistantships"
+      ],
+      "deadline_label": "January 15 (published annual deadline for year of admission)"
     },
     {
       "id": "alberta-mf",
@@ -3778,16 +3790,17 @@
         "Quantitative Finance"
       ],
       "topics": [],
-      "status": "Unknown",
-      "deadline": null,
+      "status": "Open",
+      "deadline": "2027-01-15",
       "funding": "Funding available",
-      "details": "Most thesis students receive assistantships or awards subject to department conditions; deadline not confirmed.",
+      "details": "Fall 2027 portal open; references also due January 15. Department provides conditional assistantship and award funding to most thesis students.",
       "reviewed": "2026-12-20",
       "classification": "Editorial research-area indexing; not confirmed current recruitment",
-      "review_quality": "Official admissions or funding source checked; unspecified fields unverified",
+      "review_quality": "Official pages rechecked 2026-12-20; unspecified fields unverified",
       "extra_sources": [
         "https://www.ualberta.ca/en/graduate-programs/doctor-of-philosophy-with-a-specialization-in-mathematical-finance-mathematical-and-statistical-sciences.html",
-        "https://www.ualberta.ca/en/mathematical-and-statistical-sciences/graduate-studies/funding.html"
+        "https://www.ualberta.ca/en/mathematical-and-statistical-sciences/graduate-studies/funding.html",
+        "https://www.ualberta.ca/en/mathematical-and-statistical-sciences/graduate-studies/admissions/how-to-apply.html"
       ]
     },
     {
