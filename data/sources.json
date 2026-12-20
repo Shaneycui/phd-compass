@@ -618,6 +618,126 @@
       "url": "https://jobs.ethz.ch/job/view/JOPG_ethz_zYnrCZ4pBbU7VxNa3L",
       "enabled": false,
       "permission_status": "pending_review"
+    },
+    {
+      "record_id": "eth-regeneration",
+      "url": "https://jobs.ethz.ch/job/view/JOPG_ethz_AtuP2gAZMb8yqkW4Vr",
+      "enabled": false,
+      "permission_status": "pending_review"
+    },
+    {
+      "record_id": "eth-pepregs",
+      "url": "https://jobs.ethz.ch/job/view/JOPG_ethz_TyKZY2kfh218pWBN9F",
+      "enabled": false,
+      "permission_status": "pending_review"
+    },
+    {
+      "record_id": "eth-small-molecules",
+      "url": "https://jobs.ethz.ch/job/view/JOPG_ethz_kWo9j3eNdKldYQaTvm",
+      "enabled": false,
+      "permission_status": "pending_review"
+    },
+    {
+      "record_id": "eth-lineages",
+      "url": "https://jobs.ethz.ch/job/view/JOPG_ethz_s5ydz2wwPi4CFytB3t",
+      "enabled": false,
+      "permission_status": "pending_review"
+    },
+    {
+      "record_id": "eth-synthetic-therapy",
+      "url": "https://www.jobs.ethz.ch/job/view/12127?mw_source=jobs_ethz",
+      "enabled": false,
+      "permission_status": "pending_review"
+    },
+    {
+      "record_id": "bergen-politics",
+      "url": "https://www.jobbnorge.no/ledige-stillinger/stilling/312780/phd-position-at-the-department-of-comparative-politics",
+      "enabled": false,
+      "permission_status": "pending_review"
+    },
+    {
+      "record_id": "ntnu-hydrogen",
+      "url": "https://www.jobbnorge.no/en/available-jobs/job/312619/phd-candidate-in-direct-numerical-simulations-of-combustion-noise-in-hydrogen-premixed-flames",
+      "enabled": false,
+      "permission_status": "pending_review"
+    },
+    {
+      "record_id": "ntnu-heritage",
+      "url": "https://www.jobbnorge.no/en/available-jobs/job/312831/phd-candidate-in-computer-graphics-for-digital-heritage-twins",
+      "enabled": false,
+      "permission_status": "pending_review"
+    },
+    {
+      "record_id": "ntnu-misinfo",
+      "url": "https://www.jobbnorge.no/en/available-jobs/job/313759/phd-candidate-in-biological-inspired-ai-approaches-for-mitigating-the-spread-of-misinformation",
+      "enabled": false,
+      "permission_status": "pending_review"
+    },
+    {
+      "record_id": "agder-cyber",
+      "url": "https://www.jobbnorge.no/en/available-jobs/job/312660/phd-research-fellow-in-cybersecurity-management",
+      "enabled": false,
+      "permission_status": "pending_review"
+    },
+    {
+      "record_id": "nhh-management",
+      "url": "https://www.jobbnorge.no/ledige-stillinger/stilling/312066/phd-research-scholar-positions-department-of-business-and-management-science",
+      "enabled": false,
+      "permission_status": "pending_review"
+    },
+    {
+      "record_id": "uva-bayes",
+      "url": "https://www.academictransfer.com/nl/jobs/366090/phd-in-bayesian-statistics-and-deep-learning/",
+      "enabled": false,
+      "permission_status": "pending_review"
+    },
+    {
+      "record_id": "eur-experiment",
+      "url": "https://www.academictransfer.com/en/jobs/366180/phd-on-the-dynamics-of-digitized-experimentation",
+      "enabled": false,
+      "permission_status": "pending_review"
+    },
+    {
+      "record_id": "uva-planetary",
+      "url": "https://www.academictransfer.com/en/jobs/365938/phd-position-in-integrated-policy-for-planetary-health-sustainable-pharmaceutical-policy",
+      "enabled": false,
+      "permission_status": "pending_review"
+    },
+    {
+      "record_id": "delft-mars",
+      "url": "https://www.academictransfer.com/nl/jobs/366594/phd-position-digging-into-the-formation-of-mars-pitted-cones-in-isidis-planitia/",
+      "enabled": false,
+      "permission_status": "pending_review"
+    },
+    {
+      "record_id": "leiden-optim",
+      "url": "https://www.academictransfer.com/nl/jobs/366289/phd-candidate-efficient-optimisation-for-fast-simulation-under-budget-constraints/",
+      "enabled": false,
+      "permission_status": "pending_review"
+    },
+    {
+      "record_id": "maastricht-climate",
+      "url": "https://www.academictransfer.com/nl/jobs/366382/phd-project-climate-risk-housing-markets-and-the-economics-of-adaptation/",
+      "enabled": false,
+      "permission_status": "pending_review"
+    },
+    {
+      "record_id": "maastricht-housing",
+      "url": "https://www.academictransfer.com/en/jobs/366381/phd-project-housing-markets-household-finance-and-public-policy/",
+      "enabled": false,
+      "permission_status": "pending_review"
+    },
+    {
+      "record_id": "wur-soil",
+      "url": "https://www.academictransfer.com/nl/jobs/366174",
+      "enabled": false,
+      "permission_status": "pending_review"
+    },
+    {
+      "record_id": "cwi-genai",
+      "url": "https://www.academictransfer.com/en/jobs/366443/phd-student-mfx-on-the-subject-of-generative-ai-and-more/",
+      "enabled": false,
+      "permission_status": "pending_review"
     }
   ]
 }
