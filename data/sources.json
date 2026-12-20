@@ -897,7 +897,7 @@
     },
     {
       "record_id": "imperial-mf",
-      "url": "https://www.imperial.ac.uk/mathematical-finance/",
+      "url": "https://www.imperial.ac.uk/mathematics/postgraduate/doctoral-programme/prospective-students/",
       "enabled": false,
       "permission_status": "pending_review"
     },
@@ -909,7 +909,7 @@
     },
     {
       "record_id": "berkeley-ieor",
-      "url": "https://graduate.catalog.berkeley.edu/programs/16292PHDG",
+      "url": "https://grad.berkeley.edu/program/industrial-engineering-and-operations-research-phd/",
       "enabled": false,
       "permission_status": "pending_review"
     },
@@ -939,13 +939,13 @@
     },
     {
       "record_id": "wharton-fin",
-      "url": "https://fnce.wharton.upenn.edu/programs/phd/",
+      "url": "https://doctoral.wharton.upenn.edu/finance/",
       "enabled": false,
       "permission_status": "pending_review"
     },
     {
       "record_id": "warwick-fin",
-      "url": "https://warwick.ac.uk/fac/soc/wbs/subjects/finance/phd/",
+      "url": "https://www.wbs.ac.uk/courses/doctoral/mres-phd-finance-economics/",
       "enabled": false,
       "permission_status": "pending_review"
     },
@@ -958,6 +958,210 @@
     {
       "record_id": "nus-fin",
       "url": "https://bschool.nus.edu.sg/finance/phd/phd-how-to-apply/",
+      "enabled": false,
+      "permission_status": "pending_review"
+    },
+    {
+      "record_id": "stevens-fe",
+      "url": "https://www.stevens.edu/academics/program/financial-engineering-phd-program-ssb-grad",
+      "enabled": false,
+      "permission_status": "pending_review"
+    },
+    {
+      "record_id": "sbu-ams-qf",
+      "url": "https://www.stonybrook.edu/ams/academics/graduate/quantitative-finance.html",
+      "enabled": false,
+      "permission_status": "pending_review"
+    },
+    {
+      "record_id": "waterloo-qf",
+      "url": "https://uwaterloo.ca/future-graduate-students/programs/by-faculty/mathematics/actuarial-science-and-quantitative-finance-doctor-philosophy",
+      "enabled": false,
+      "permission_status": "pending_review"
+    },
+    {
+      "record_id": "calgary-mf",
+      "url": "https://science.ucalgary.ca/mathematics-statistics/future-students/graduate/explore-programs/mathematical-finance-phd",
+      "enabled": false,
+      "permission_status": "pending_review"
+    },
+    {
+      "record_id": "alberta-mf",
+      "url": "https://www.ualberta.ca/en/graduate-programs/doctor-of-philosophy-with-a-specialization-in-mathematical-finance-mathematical-and-statistical-sciences.html",
+      "enabled": false,
+      "permission_status": "pending_review"
+    },
+    {
+      "record_id": "laurier-msm",
+      "url": "https://www.wlu.ca/programs/science/graduate/mathematical-and-statistical-modelling-phd/index.html",
+      "enabled": false,
+      "permission_status": "pending_review"
+    },
+    {
+      "record_id": "toronto-stat-mf",
+      "url": "https://mathfin.statistics.utoronto.ca/faq",
+      "enabled": false,
+      "permission_status": "pending_review"
+    },
+    {
+      "record_id": "kcl-math",
+      "url": "https://www.kcl.ac.uk/study/postgraduate-research/areas/applied-mathematics-research-mphil-phd",
+      "enabled": false,
+      "permission_status": "pending_review"
+    },
+    {
+      "record_id": "lse-math",
+      "url": "https://www.lse.ac.uk/study-at-lse/graduate/mphilphd-mathematics",
+      "enabled": false,
+      "permission_status": "pending_review"
+    },
+    {
+      "record_id": "lse-stat",
+      "url": "https://www.lse.ac.uk/statistics/prospective-students/phd-mphil/doctoral-programme",
+      "enabled": false,
+      "permission_status": "pending_review"
+    },
+    {
+      "record_id": "edin-fintech",
+      "url": "https://study.ed.ac.uk/programmes/postgraduate-research/998-financial-technology",
+      "enabled": false,
+      "permission_status": "pending_review"
+    },
+    {
+      "record_id": "eth-math-fin",
+      "url": "https://math.ethz.ch/doctorate.html",
+      "enabled": false,
+      "permission_status": "pending_review"
+    },
+    {
+      "record_id": "epfl-fin",
+      "url": "https://www.epfl.ch/education/phd/edfi-finance/",
+      "enabled": false,
+      "permission_status": "pending_review"
+    },
+    {
+      "record_id": "stockholm-fin",
+      "url": "https://www.hhs.se/education/phd/finance/",
+      "enabled": false,
+      "permission_status": "pending_review"
+    },
+    {
+      "record_id": "frankfurt-fin",
+      "url": "https://www.frankfurt-school.de/en/study/doctoral/doctoral-finance.html",
+      "enabled": false,
+      "permission_status": "pending_review"
+    },
+    {
+      "record_id": "cmu-fecon",
+      "url": "https://www.cmu.edu/tepper/programs/phd/financial-economics",
+      "enabled": false,
+      "permission_status": "pending_review"
+    },
+    {
+      "record_id": "cmu-or",
+      "url": "https://www.cmu.edu/tepper/programs/phd/operations-research",
+      "enabled": false,
+      "permission_status": "pending_review"
+    },
+    {
+      "record_id": "umd-fin",
+      "url": "https://www.rhsmith.umd.edu/programs/phd/academics/areas-specialization/finance-fin",
+      "enabled": false,
+      "permission_status": "pending_review"
+    },
+    {
+      "record_id": "wisconsin-fin",
+      "url": "https://business.wisc.edu/phd/finance/",
+      "enabled": false,
+      "permission_status": "pending_review"
+    },
+    {
+      "record_id": "stanford-fin",
+      "url": "https://www.gsb.stanford.edu/programs/phd/fields/finance",
+      "enabled": false,
+      "permission_status": "pending_review"
+    },
+    {
+      "record_id": "northwestern-fin",
+      "url": "https://catalogs.northwestern.edu/tgs/finance/",
+      "enabled": false,
+      "permission_status": "pending_review"
+    },
+    {
+      "record_id": "imperial-fin",
+      "url": "https://www.imperial.ac.uk/business-school/study/phd/finance/",
+      "enabled": false,
+      "permission_status": "pending_review"
+    },
+    {
+      "record_id": "exeter-fin",
+      "url": "https://www.exeter.ac.uk/study/pg-research/degrees/finance/",
+      "enabled": false,
+      "permission_status": "pending_review"
+    },
+    {
+      "record_id": "cuhk-fin",
+      "url": "https://grad.bschool.cuhk.edu.hk/programmes/finance/",
+      "enabled": false,
+      "permission_status": "pending_review"
+    },
+    {
+      "record_id": "hkust-fin",
+      "url": "https://prog-crs.hkust.edu.hk/pgprog/2027-28/mphil-phd-fina",
+      "enabled": false,
+      "permission_status": "pending_review"
+    },
+    {
+      "record_id": "cityu-fin",
+      "url": "https://www.cb.cityu.edu.hk/phd/research/",
+      "enabled": false,
+      "permission_status": "pending_review"
+    },
+    {
+      "record_id": "cuhksz-fin",
+      "url": "https://sme.cuhk.edu.cn/en/page/1958",
+      "enabled": false,
+      "permission_status": "pending_review"
+    },
+    {
+      "record_id": "melbourne-fin",
+      "url": "https://study.unimelb.edu.au/find/courses/graduate/doctoral-program-in-finance/structure/",
+      "enabled": false,
+      "permission_status": "pending_review"
+    },
+    {
+      "record_id": "melbourne-act",
+      "url": "https://study.unimelb.edu.au/find/courses/graduate/doctoral-program-in-actuarial-studies/structure/",
+      "enabled": false,
+      "permission_status": "pending_review"
+    },
+    {
+      "record_id": "monash-fin",
+      "url": "https://www.monash.edu/business/baf/study-options/our-research-degrees",
+      "enabled": false,
+      "permission_status": "pending_review"
+    },
+    {
+      "record_id": "auckland-fin",
+      "url": "https://www.auckland.ac.nz/en/study/study-options/find-a-study-option/finance/doctoral.html",
+      "enabled": false,
+      "permission_status": "pending_review"
+    },
+    {
+      "record_id": "tsinghua-fin",
+      "url": "https://pg.sem.tsinghua.edu.cn/en/info/1105/4120.htm",
+      "enabled": false,
+      "permission_status": "pending_review"
+    },
+    {
+      "record_id": "rotman-fin",
+      "url": "https://rotman.utoronto.ca/programs/phd-program/major-areas-of-study/",
+      "enabled": false,
+      "permission_status": "pending_review"
+    },
+    {
+      "record_id": "columbia-math",
+      "url": "https://www.math.columbia.edu/programs-math/graduate-program/prospective-doctoral-students/",
       "enabled": false,
       "permission_status": "pending_review"
     }
