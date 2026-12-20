@@ -300,6 +300,240 @@
       "url": "https://www.grad.ubc.ca/prospective-students/graduate-degree-programs/phd-mathematics?page=0%2C0%2C0%2C%2C%2C%2C%2C%2C%2C0",
       "enabled": false,
       "permission_status": "pending_review"
+    },
+    {
+      "record_id": "aalto-quantum",
+      "url": "https://www.aalto.fi/en/open-positions/doctoral-researcher-in-theoretical-quantum-materials-0",
+      "enabled": false,
+      "permission_status": "pending_review"
+    },
+    {
+      "record_id": "aalto-security",
+      "url": "https://www.aalto.fi/en/open-positions/doctoral-researcher-human-centered-security-and-digital-deception",
+      "enabled": false,
+      "permission_status": "pending_review"
+    },
+    {
+      "record_id": "aalto-rl",
+      "url": "https://www.aalto.fi/en/open-positions/2-doctoral-researchers-in-reinforcement-learning",
+      "enabled": false,
+      "permission_status": "pending_review"
+    },
+    {
+      "record_id": "aalto-trust",
+      "url": "https://www.aalto.fi/en/open-positions/doctoral-researcher-in-trustworthy-machine-learning-0",
+      "enabled": false,
+      "permission_status": "pending_review"
+    },
+    {
+      "record_id": "eth-bridge",
+      "url": "https://jobs.ethz.ch/job/view/JOPG_ethz_Th2PneBKF7aTIdxTjQ",
+      "enabled": false,
+      "permission_status": "pending_review"
+    },
+    {
+      "record_id": "eth-smart",
+      "url": "https://jobs.ethz.ch/job/view/JOPG_ethz_NOTTLP53VK25tkl8Ej",
+      "enabled": false,
+      "permission_status": "pending_review"
+    },
+    {
+      "record_id": "eth-archsocial",
+      "url": "https://www.jobs.ethz.ch/job/view/JOPG_ethz_jPEWR2lrLunMkNijIC?mw_source=ethgethired",
+      "enabled": false,
+      "permission_status": "pending_review"
+    },
+    {
+      "record_id": "eth-ndd",
+      "url": "https://www.jobs.ethz.ch/job/view/JOPG_ethz_nby8LprlrmYJim6wYc",
+      "enabled": false,
+      "permission_status": "pending_review"
+    },
+    {
+      "record_id": "eth-nano",
+      "url": "https://www.jobs.ethz.ch/job/view/12004",
+      "enabled": false,
+      "permission_status": "pending_review"
+    },
+    {
+      "record_id": "eth-medml",
+      "url": "https://www.jobs.ethz.ch/job/view/JOPG_ethz_1VGWmPweQ1WxoDNZU6?mw_source=academicpositions",
+      "enabled": false,
+      "permission_status": "pending_review"
+    },
+    {
+      "record_id": "delft-hbc",
+      "url": "https://careers.tudelft.nl/job/Delft-PhD-Position-Multi-Agent-Systems-for-Human-Building-Coordination-2628-CD/1379623057",
+      "enabled": false,
+      "permission_status": "pending_review"
+    },
+    {
+      "record_id": "delft-num",
+      "url": "https://careers.tudelft.nl/job/Delft-PhD-Position-Numerical-Analysis-2628-CD/1373298757",
+      "enabled": false,
+      "permission_status": "pending_review"
+    },
+    {
+      "record_id": "cornell-or",
+      "url": "https://www.duffield.cornell.edu/orie/phd-operations-research/phd-admission-requirements/",
+      "enabled": false,
+      "permission_status": "pending_review"
+    },
+    {
+      "record_id": "princeton-orfe",
+      "url": "https://orfe.princeton.edu/graduate",
+      "enabled": false,
+      "permission_status": "pending_review"
+    },
+    {
+      "record_id": "northwestern-om",
+      "url": "https://www.kellogg.northwestern.edu/doctoral/programs/operations-management/",
+      "enabled": false,
+      "permission_status": "pending_review"
+    },
+    {
+      "record_id": "northwestern-iems",
+      "url": "https://www.tgs.northwestern.edu/admission/academic-programs/explore-programs/industrial-engineering-and-management-sciences.html",
+      "enabled": false,
+      "permission_status": "pending_review"
+    },
+    {
+      "record_id": "rice-camor",
+      "url": "https://ga.rice.edu/programs-study/departments-programs/engineering/computational-applied-mathematics-operations-research/computational-applied-mathematics-operations-research-phd/",
+      "enabled": false,
+      "permission_status": "pending_review"
+    },
+    {
+      "record_id": "columbia-dro",
+      "url": "https://academics.business.columbia.edu/phd/dro/admissions",
+      "enabled": false,
+      "permission_status": "pending_review"
+    },
+    {
+      "record_id": "usc-dso",
+      "url": "https://www.marshall.usc.edu/programs/graduate-programs/phd-program/data-sciences-operations",
+      "enabled": false,
+      "permission_status": "pending_review"
+    },
+    {
+      "record_id": "fit-or",
+      "url": "https://www.fit.edu/programs/operations-research-phd/",
+      "enabled": false,
+      "permission_status": "pending_review"
+    },
+    {
+      "record_id": "ucd-stat",
+      "url": "https://statistics.ucdavis.edu/grad/admissions",
+      "enabled": false,
+      "permission_status": "pending_review"
+    },
+    {
+      "record_id": "ucsb-stat",
+      "url": "https://www.pstat.ucsb.edu/graduate/phd",
+      "enabled": false,
+      "permission_status": "pending_review"
+    },
+    {
+      "record_id": "ucsb-math",
+      "url": "https://engage.graddiv.ucsb.edu/portal/programs?cmd=prog&code=MATH-PHD-0",
+      "enabled": false,
+      "permission_status": "pending_review"
+    },
+    {
+      "record_id": "jhu-ams",
+      "url": "https://engineering.jhu.edu/ams/academics/graduate-studies/doctoral-program/",
+      "enabled": false,
+      "permission_status": "pending_review"
+    },
+    {
+      "record_id": "jhu-math",
+      "url": "https://mathematics.jhu.edu/graduate/admissions/",
+      "enabled": false,
+      "permission_status": "pending_review"
+    },
+    {
+      "record_id": "sbu-math",
+      "url": "https://www.math.stonybrook.edu/applying-phd-program",
+      "enabled": false,
+      "permission_status": "pending_review"
+    },
+    {
+      "record_id": "umich-aim",
+      "url": "https://lsa.umich.edu/math/graduates/Admissions/applying.html",
+      "enabled": false,
+      "permission_status": "pending_review"
+    },
+    {
+      "record_id": "melb-math",
+      "url": "https://ms.unimelb.edu.au/study/phd-degrees",
+      "enabled": false,
+      "permission_status": "pending_review"
+    },
+    {
+      "record_id": "anu-stat",
+      "url": "https://cbe.anu.edu.au/study/phd-and-mphil-degrees/phd-statistics",
+      "enabled": false,
+      "permission_status": "pending_review"
+    },
+    {
+      "record_id": "anu-math",
+      "url": "https://maths.anu.edu.au/study/phd/doctor-philosophy",
+      "enabled": false,
+      "permission_status": "pending_review"
+    },
+    {
+      "record_id": "uts-math",
+      "url": "https://www.uts.edu.au/courses/doctor-of-philosophy-phd-thesis-mathematical-sciences",
+      "enabled": false,
+      "permission_status": "pending_review"
+    },
+    {
+      "record_id": "rmit-math",
+      "url": "https://www.rmit.edu.au/study-with-us/levels-of-study/research-programs/phd/phd-mathematical-sciences-dr222",
+      "enabled": false,
+      "permission_status": "pending_review"
+    },
+    {
+      "record_id": "monash-math",
+      "url": "https://www.monash.edu/science/schools/school-of-mathematics/postgraduate-research",
+      "enabled": false,
+      "permission_status": "pending_review"
+    },
+    {
+      "record_id": "ntu-math",
+      "url": "https://www.ntu.edu.sg/spms/about-us/mathematics/grad/phd",
+      "enabled": false,
+      "permission_status": "pending_review"
+    },
+    {
+      "record_id": "nus-math",
+      "url": "https://www.math.nus.edu.sg/pg/phd/phd-prospective/",
+      "enabled": false,
+      "permission_status": "pending_review"
+    },
+    {
+      "record_id": "nus-stat",
+      "url": "https://www.stat.nus.edu.sg/education/graduate/phd-in-statistics-and-data-science/prospective-students/",
+      "enabled": false,
+      "permission_status": "pending_review"
+    },
+    {
+      "record_id": "nus-ops",
+      "url": "https://bschool.nus.edu.sg/analytics-operations/phd/",
+      "enabled": false,
+      "permission_status": "pending_review"
+    },
+    {
+      "record_id": "nus-isem",
+      "url": "https://cde.nus.edu.sg/isem/graduate/research-degrees/",
+      "enabled": false,
+      "permission_status": "pending_review"
+    },
+    {
+      "record_id": "upc-stat-or",
+      "url": "https://doctorat.upc.edu/en/programmes/statistics-and-operations-research",
+      "enabled": false,
+      "permission_status": "pending_review"
     }
   ]
 }
