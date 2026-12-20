@@ -3458,15 +3458,17 @@
       "topics": [],
       "status": "Closed",
       "deadline": "2026-12-15",
-      "funding": "Unknown",
-      "details": "Department explicitly states Fall 2027 PhD admissions closed; finance is among application domains. Individual funding terms not independently established in this review. Funding not verified in this review.",
+      "funding": "Fully Funded",
+      "details": "Fall 2027 admissions explicitly closed. IEOR FAQ states current PhD students fully funded: year 1 without work expectations, teaching assistantships guaranteed years 2–5. Research assistantships not guaranteed.",
       "reviewed": "2026-12-20",
       "classification": "Editorial research-area indexing; not a verified open vacancy",
       "review_quality": "Independent official-source recheck 2026-12-20; unresolved information withheld",
       "funding_deadline": null,
       "extra_sources": [
-        "https://ieor.berkeley.edu/academics/phd/"
-      ]
+        "https://ieor.berkeley.edu/academics/phd/",
+        "https://ieor.berkeley.edu/academics/phd/faq/"
+      ],
+      "funding_duration": "Year 1 fully funded; teaching assistant positions guaranteed years 2–5 under current policy"
     },
     {
       "id": "nyu-fre",
@@ -4350,18 +4352,20 @@
       "topics": [],
       "status": "Rolling",
       "deadline": "2027-03-31",
-      "funding": "Unknown",
-      "details": "2027/28 clearing round deadline March 31, subject to quota; main round December 1 passed. MPhil Finance not accepting 2027 applicants; PhD route only. Funding terms unconfirmed. Funding not verified in this review.",
+      "funding": "Funding available",
+      "details": "2027/28 clearing round through March 31 subject to quota. PhD only for Finance 2027. All full-time PhD students receive postgraduate studentship during normative study period; tuition for 2027/28 is HKD 49,500 annually, waiver for eligible local full-time students.",
       "reviewed": "2026-12-20",
       "classification": "Editorial research-area indexing; not confirmed current recruitment",
       "review_quality": "Independent official-source recheck 2026-12-20; unresolved information withheld",
       "funding_deadline": "2026-12-01",
       "extra_sources": [
         "https://grad.bschool.cuhk.edu.hk/admissions/",
-        "https://grad.bschool.cuhk.edu.hk/programmes/finance/"
+        "https://grad.bschool.cuhk.edu.hk/programmes/finance/",
+        "https://grad.bschool.cuhk.edu.hk/student-support/"
       ],
       "deadline_label": "Clearing round March 31, subject to quota",
-      "gre": "GRE or GMAT"
+      "gre": "GRE or GMAT",
+      "application_fee": "HKD 500"
     },
     {
       "id": "hkust-fin",
@@ -4436,8 +4440,8 @@
       "topics": [],
       "status": "Open",
       "deadline": "2027-04-15",
-      "funding": "Unknown",
-      "details": "Official fall 2027 PhD call runs November 1, 2026–April 15, 2027. Finance programme page contains older cycle details; current award amounts not independently established. Status based on published intake window; no application submission attempted. Funding not verified in this review.",
+      "funding": "Competitive scholarships",
+      "details": "Official Fall 2027 call explicitly includes Finance. Window November 1, 2026–April 15, 2027. Selected applicants may receive fee waivers and TA/RA support up to RMB 10,000 monthly before tax. Awards are not guaranteed.",
       "reviewed": "2026-12-20",
       "classification": "Editorial research-area indexing; not confirmed current recruitment",
       "review_quality": "Independent official-source recheck 2026-12-20; unresolved information withheld",
@@ -4445,7 +4449,12 @@
       "extra_sources": [
         "https://sme.cuhk.edu.cn/en/article/3684",
         "https://sme.cuhk.edu.cn/en/page/1958"
-      ]
+      ],
+      "stipend": "Up to RMB 10,000/month before tax for selected TA/RA recipients",
+      "tuition_waiver": "Possible for selected applicants; tuition RMB 162,000/year from 2027",
+      "gre": "GRE or GMAT required",
+      "application_fee": "RMB 600",
+      "degree_requirements": "Recognized bachelor’s degree, at least B average"
     },
     {
       "id": "melbourne-fin",
