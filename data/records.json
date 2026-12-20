@@ -3338,11 +3338,11 @@
     {
       "id": "imperial-mf",
       "type": "program",
-      "title": "PhD research in Mathematical Finance",
+      "title": "PhD in Mathematics — Mathematical Finance",
       "uni": "Imperial College London",
       "country": "United Kingdom",
       "department": "Mathematics",
-      "source": "https://www.imperial.ac.uk/mathematical-finance/",
+      "source": "https://www.imperial.ac.uk/mathematics/postgraduate/doctoral-programme/prospective-students/",
       "disciplines": [
         "Financial Mathematics",
         "Quantitative Finance"
@@ -3354,7 +3354,10 @@
       "details": "Doctoral research route in mathematics; consult official group for application details.",
       "reviewed": "2026-12-20",
       "classification": "Editorial research-area indexing; not a verified open vacancy",
-      "review_quality": "Official university indexed program page; current intake not verified"
+      "review_quality": "Official university indexed program page; current intake not verified",
+      "extra_sources": [
+        "https://www.imperial.ac.uk/mathematical-finance/research/"
+      ]
     },
     {
       "id": "columbia-ieor",
@@ -3375,7 +3378,10 @@
       "details": "Financial engineering is a research area within the doctorate, not a separately named PhD.",
       "reviewed": "2026-12-20",
       "classification": "Editorial research-area indexing; not a verified open vacancy",
-      "review_quality": "Official university indexed program page; current intake not verified"
+      "review_quality": "Official university indexed program page; current intake not verified",
+      "extra_sources": [
+        "https://ieor.columbia.edu/financial-engineering-risk-management"
+      ]
     },
     {
       "id": "berkeley-ieor",
@@ -3384,7 +3390,7 @@
       "uni": "University of California Berkeley",
       "country": "United States",
       "department": "IEOR",
-      "source": "https://graduate.catalog.berkeley.edu/programs/16292PHDG",
+      "source": "https://grad.berkeley.edu/program/industrial-engineering-and-operations-research-phd/",
       "disciplines": [
         "Financial Engineering",
         "Operations Research"
@@ -3396,7 +3402,10 @@
       "details": "Doctoral research area, not a separately named financial engineering degree.",
       "reviewed": "2026-12-20",
       "classification": "Editorial research-area indexing; not a verified open vacancy",
-      "review_quality": "Official university indexed program page; current intake not verified"
+      "review_quality": "Official university indexed program page; current intake not verified",
+      "extra_sources": [
+        "https://ieor.berkeley.edu/research/financial-systems/"
+      ]
     },
     {
       "id": "nyu-fre",
@@ -3490,7 +3499,7 @@
       "uni": "University of Pennsylvania",
       "country": "United States",
       "department": "Wharton Finance",
-      "source": "https://fnce.wharton.upenn.edu/programs/phd/",
+      "source": "https://doctoral.wharton.upenn.edu/finance/",
       "disciplines": [
         "Finance",
         "Asset Pricing"
@@ -3507,18 +3516,18 @@
     {
       "id": "warwick-fin",
       "type": "program",
-      "title": "MRes/PhD in Finance",
+      "title": "MRes/PhD Finance & Economics",
       "uni": "University of Warwick",
       "country": "United Kingdom",
       "department": "Warwick Business School",
-      "source": "https://warwick.ac.uk/fac/soc/wbs/subjects/finance/phd/",
+      "source": "https://www.wbs.ac.uk/courses/doctoral/mres-phd-finance-economics/",
       "disciplines": [
         "Finance"
       ],
       "topics": [],
       "status": "Unknown",
       "deadline": null,
-      "funding": "Unknown",
+      "funding": "Fully Funded",
       "details": "Research training pathway in finance.",
       "reviewed": "2026-12-20",
       "classification": "Editorial research-area indexing; not a verified open vacancy",
@@ -3563,6 +3572,741 @@
       "reviewed": "2026-12-20",
       "classification": "Editorial research-area indexing; not a verified open vacancy",
       "review_quality": "Official university indexed program page; current intake not verified"
+    },
+    {
+      "id": "stevens-fe",
+      "type": "program",
+      "title": "PhD in Financial Engineering",
+      "uni": "Stevens Institute of Technology",
+      "country": "United States",
+      "department": "School of Business",
+      "source": "https://www.stevens.edu/academics/program/financial-engineering-phd-program-ssb-grad",
+      "disciplines": [
+        "Financial Engineering",
+        "Quantitative Finance",
+        "Asset Pricing"
+      ],
+      "topics": [],
+      "status": "Unknown",
+      "deadline": null,
+      "funding": "Unknown",
+      "details": "Named doctorate",
+      "reviewed": "2026-12-20",
+      "classification": "Editorial research-area indexing; not confirmed current recruitment",
+      "review_quality": "Official university search result checked; intake unverified"
+    },
+    {
+      "id": "sbu-ams-qf",
+      "type": "program",
+      "title": "PhD in Applied Mathematics and Statistics — Quantitative Finance",
+      "uni": "Stony Brook University",
+      "country": "United States",
+      "department": "Applied Mathematics and Statistics",
+      "source": "https://www.stonybrook.edu/ams/academics/graduate/quantitative-finance.html",
+      "disciplines": [
+        "Quantitative Finance",
+        "Financial Mathematics",
+        "Applied Mathematics"
+      ],
+      "topics": [],
+      "status": "Unknown",
+      "deadline": null,
+      "funding": "Unknown",
+      "details": "Named research training area",
+      "reviewed": "2026-12-20",
+      "classification": "Editorial research-area indexing; not confirmed current recruitment",
+      "review_quality": "Official university search result checked; intake unverified"
+    },
+    {
+      "id": "waterloo-qf",
+      "type": "program",
+      "title": "PhD in Actuarial Science and Quantitative Finance",
+      "uni": "University of Waterloo",
+      "country": "Canada",
+      "department": "Statistics and Actuarial Science",
+      "source": "https://uwaterloo.ca/future-graduate-students/programs/by-faculty/mathematics/actuarial-science-and-quantitative-finance-doctor-philosophy",
+      "disciplines": [
+        "Quantitative Finance",
+        "Financial Mathematics",
+        "Risk Management"
+      ],
+      "topics": [],
+      "status": "Unknown",
+      "deadline": null,
+      "funding": "Unknown",
+      "details": "Named doctorate",
+      "reviewed": "2026-12-20",
+      "classification": "Editorial research-area indexing; not confirmed current recruitment",
+      "review_quality": "Official university search result checked; intake unverified"
+    },
+    {
+      "id": "calgary-mf",
+      "type": "program",
+      "title": "PhD in Mathematical Finance",
+      "uni": "University of Calgary",
+      "country": "Canada",
+      "department": "Mathematics and Statistics",
+      "source": "https://science.ucalgary.ca/mathematics-statistics/future-students/graduate/explore-programs/mathematical-finance-phd",
+      "disciplines": [
+        "Financial Mathematics",
+        "Quantitative Finance"
+      ],
+      "topics": [],
+      "status": "Unknown",
+      "deadline": null,
+      "funding": "Unknown",
+      "details": "Named doctorate",
+      "reviewed": "2026-12-20",
+      "classification": "Editorial research-area indexing; not confirmed current recruitment",
+      "review_quality": "Official university search result checked; intake unverified"
+    },
+    {
+      "id": "alberta-mf",
+      "type": "program",
+      "title": "PhD with specialization in Mathematical Finance",
+      "uni": "University of Alberta",
+      "country": "Canada",
+      "department": "Mathematical and Statistical Sciences",
+      "source": "https://www.ualberta.ca/en/graduate-programs/doctor-of-philosophy-with-a-specialization-in-mathematical-finance-mathematical-and-statistical-sciences.html",
+      "disciplines": [
+        "Financial Mathematics",
+        "Quantitative Finance"
+      ],
+      "topics": [],
+      "status": "Unknown",
+      "deadline": null,
+      "funding": "Unknown",
+      "details": "Named specialization",
+      "reviewed": "2026-12-20",
+      "classification": "Editorial research-area indexing; not confirmed current recruitment",
+      "review_quality": "Official university search result checked; intake unverified"
+    },
+    {
+      "id": "laurier-msm",
+      "type": "program",
+      "title": "PhD in Mathematical and Statistical Modelling",
+      "uni": "Wilfrid Laurier University",
+      "country": "Canada",
+      "department": "Science",
+      "source": "https://www.wlu.ca/programs/science/graduate/mathematical-and-statistical-modelling-phd/index.html",
+      "disciplines": [
+        "Financial Mathematics",
+        "Statistics",
+        "Applied Mathematics"
+      ],
+      "topics": [],
+      "status": "Unknown",
+      "deadline": null,
+      "funding": "Unknown",
+      "details": "Finance research strength within doctorate",
+      "reviewed": "2026-12-20",
+      "classification": "Editorial research-area indexing; not confirmed current recruitment",
+      "review_quality": "Official university search result checked; intake unverified"
+    },
+    {
+      "id": "toronto-stat-mf",
+      "type": "program",
+      "title": "PhD in Statistics — Mathematical Finance",
+      "uni": "University of Toronto",
+      "country": "Canada",
+      "department": "Statistical Sciences",
+      "source": "https://mathfin.statistics.utoronto.ca/faq",
+      "disciplines": [
+        "Financial Mathematics",
+        "Quantitative Finance",
+        "Statistics"
+      ],
+      "topics": [],
+      "status": "Unknown",
+      "deadline": null,
+      "funding": "Unknown",
+      "details": "Named research field",
+      "reviewed": "2026-12-20",
+      "classification": "Editorial research-area indexing; not confirmed current recruitment",
+      "review_quality": "Official university search result checked; intake unverified"
+    },
+    {
+      "id": "kcl-math",
+      "type": "program",
+      "title": "MPhil/PhD Applied Mathematics Research — Financial Mathematics",
+      "uni": "King's College London",
+      "country": "United Kingdom",
+      "department": "Mathematics",
+      "source": "https://www.kcl.ac.uk/study/postgraduate-research/areas/applied-mathematics-research-mphil-phd",
+      "disciplines": [
+        "Financial Mathematics",
+        "Applied Mathematics",
+        "Probability Theory"
+      ],
+      "topics": [],
+      "status": "Unknown",
+      "deadline": null,
+      "funding": "Unknown",
+      "details": "Named research pathway",
+      "reviewed": "2026-12-20",
+      "classification": "Editorial research-area indexing; not confirmed current recruitment",
+      "review_quality": "Official university search result checked; intake unverified"
+    },
+    {
+      "id": "lse-math",
+      "type": "program",
+      "title": "MPhil/PhD Mathematics",
+      "uni": "London School of Economics",
+      "country": "United Kingdom",
+      "department": "Mathematics",
+      "source": "https://www.lse.ac.uk/study-at-lse/graduate/mphilphd-mathematics",
+      "disciplines": [
+        "Financial Mathematics",
+        "Applied Mathematics"
+      ],
+      "topics": [],
+      "status": "Unknown",
+      "deadline": null,
+      "funding": "Unknown",
+      "details": "Financial mathematics doctoral pathway",
+      "reviewed": "2026-12-20",
+      "classification": "Editorial research-area indexing; not confirmed current recruitment",
+      "review_quality": "Official university search result checked; intake unverified"
+    },
+    {
+      "id": "lse-stat",
+      "type": "program",
+      "title": "PhD in Statistics",
+      "uni": "London School of Economics",
+      "country": "United Kingdom",
+      "department": "Statistics",
+      "source": "https://www.lse.ac.uk/statistics/prospective-students/phd-mphil/doctoral-programme",
+      "disciplines": [
+        "Statistics",
+        "Quantitative Finance",
+        "Financial Mathematics"
+      ],
+      "topics": [],
+      "status": "Unknown",
+      "deadline": null,
+      "funding": "Unknown",
+      "details": "Finance and insurance research group",
+      "reviewed": "2026-12-20",
+      "classification": "Editorial research-area indexing; not confirmed current recruitment",
+      "review_quality": "Official university search result checked; intake unverified"
+    },
+    {
+      "id": "edin-fintech",
+      "type": "program",
+      "title": "PhD in Financial Technology",
+      "uni": "University of Edinburgh",
+      "country": "United Kingdom",
+      "department": "Business School",
+      "source": "https://study.ed.ac.uk/programmes/postgraduate-research/998-financial-technology",
+      "disciplines": [
+        "Financial Technology"
+      ],
+      "topics": [],
+      "status": "Unknown",
+      "deadline": null,
+      "funding": "Unknown",
+      "details": "Named doctorate",
+      "reviewed": "2026-12-20",
+      "classification": "Editorial research-area indexing; not confirmed current recruitment",
+      "review_quality": "Official university search result checked; intake unverified"
+    },
+    {
+      "id": "eth-math-fin",
+      "type": "program",
+      "title": "Doctorate in Mathematics — Financial Mathematics",
+      "uni": "ETH Zurich",
+      "country": "Switzerland",
+      "department": "Mathematics",
+      "source": "https://math.ethz.ch/doctorate.html",
+      "disciplines": [
+        "Financial Mathematics",
+        "Quantitative Finance",
+        "Applied Mathematics"
+      ],
+      "topics": [],
+      "status": "Unknown",
+      "deadline": null,
+      "funding": "Unknown",
+      "details": "Finance research area within doctorate",
+      "reviewed": "2026-12-20",
+      "classification": "Editorial research-area indexing; not confirmed current recruitment",
+      "review_quality": "Official university search result checked; intake unverified"
+    },
+    {
+      "id": "epfl-fin",
+      "type": "program",
+      "title": "PhD in Finance",
+      "uni": "EPFL",
+      "country": "Switzerland",
+      "department": "Finance doctoral program",
+      "source": "https://www.epfl.ch/education/phd/edfi-finance/",
+      "disciplines": [
+        "Finance",
+        "Asset Pricing",
+        "Financial Econometrics"
+      ],
+      "topics": [],
+      "status": "Unknown",
+      "deadline": null,
+      "funding": "Unknown",
+      "details": "Finance doctorate with quantitative research",
+      "reviewed": "2026-12-20",
+      "classification": "Editorial research-area indexing; not confirmed current recruitment",
+      "review_quality": "Official university search result checked; intake unverified"
+    },
+    {
+      "id": "stockholm-fin",
+      "type": "program",
+      "title": "PhD in Finance",
+      "uni": "Stockholm School of Economics",
+      "country": "Sweden",
+      "department": "Finance",
+      "source": "https://www.hhs.se/education/phd/finance/",
+      "disciplines": [
+        "Finance",
+        "Asset Pricing",
+        "Financial Econometrics"
+      ],
+      "topics": [],
+      "status": "Unknown",
+      "deadline": null,
+      "funding": "Unknown",
+      "details": "Empirical asset pricing and financial econometrics research",
+      "reviewed": "2026-12-20",
+      "classification": "Editorial research-area indexing; not confirmed current recruitment",
+      "review_quality": "Official university search result checked; intake unverified"
+    },
+    {
+      "id": "frankfurt-fin",
+      "type": "program",
+      "title": "Doctoral Programme — Finance",
+      "uni": "Frankfurt School of Finance & Management",
+      "country": "Germany",
+      "department": "Finance",
+      "source": "https://www.frankfurt-school.de/en/study/doctoral/doctoral-finance.html",
+      "disciplines": [
+        "Finance",
+        "Asset Pricing"
+      ],
+      "topics": [],
+      "status": "Unknown",
+      "deadline": null,
+      "funding": "Unknown",
+      "details": "Finance doctoral concentration",
+      "reviewed": "2026-12-20",
+      "classification": "Editorial research-area indexing; not confirmed current recruitment",
+      "review_quality": "Official university search result checked; intake unverified"
+    },
+    {
+      "id": "cmu-fecon",
+      "type": "program",
+      "title": "PhD in Financial Economics",
+      "uni": "Carnegie Mellon University",
+      "country": "United States",
+      "department": "Tepper School of Business",
+      "source": "https://www.cmu.edu/tepper/programs/phd/financial-economics",
+      "disciplines": [
+        "Financial Economics",
+        "Asset Pricing",
+        "Finance"
+      ],
+      "topics": [],
+      "status": "Unknown",
+      "deadline": null,
+      "funding": "Unknown",
+      "details": "Named doctorate",
+      "reviewed": "2026-12-20",
+      "classification": "Editorial research-area indexing; not confirmed current recruitment",
+      "review_quality": "Official university search result checked; intake unverified"
+    },
+    {
+      "id": "cmu-or",
+      "type": "program",
+      "title": "PhD in Operations Research",
+      "uni": "Carnegie Mellon University",
+      "country": "United States",
+      "department": "Tepper School of Business",
+      "source": "https://www.cmu.edu/tepper/programs/phd/operations-research",
+      "disciplines": [
+        "Operations Research",
+        "Finance"
+      ],
+      "topics": [],
+      "status": "Unknown",
+      "deadline": null,
+      "funding": "Unknown",
+      "details": "Finance among research applications",
+      "reviewed": "2026-12-20",
+      "classification": "Editorial research-area indexing; not confirmed current recruitment",
+      "review_quality": "Official university search result checked; intake unverified"
+    },
+    {
+      "id": "umd-fin",
+      "type": "program",
+      "title": "PhD — Finance specialization",
+      "uni": "University of Maryland",
+      "country": "United States",
+      "department": "Robert H. Smith School of Business",
+      "source": "https://www.rhsmith.umd.edu/programs/phd/academics/areas-specialization/finance-fin",
+      "disciplines": [
+        "Finance",
+        "Asset Pricing",
+        "Risk Management"
+      ],
+      "topics": [],
+      "status": "Unknown",
+      "deadline": null,
+      "funding": "Unknown",
+      "details": "Finance specialization",
+      "reviewed": "2026-12-20",
+      "classification": "Editorial research-area indexing; not confirmed current recruitment",
+      "review_quality": "Official university search result checked; intake unverified"
+    },
+    {
+      "id": "wisconsin-fin",
+      "type": "program",
+      "title": "PhD in Finance",
+      "uni": "University of Wisconsin–Madison",
+      "country": "United States",
+      "department": "Wisconsin School of Business",
+      "source": "https://business.wisc.edu/phd/finance/",
+      "disciplines": [
+        "Finance",
+        "Asset Pricing"
+      ],
+      "topics": [],
+      "status": "Unknown",
+      "deadline": null,
+      "funding": "Unknown",
+      "details": "Quantitative finance research training",
+      "reviewed": "2026-12-20",
+      "classification": "Editorial research-area indexing; not confirmed current recruitment",
+      "review_quality": "Official university search result checked; intake unverified"
+    },
+    {
+      "id": "stanford-fin",
+      "type": "program",
+      "title": "PhD — Finance field",
+      "uni": "Stanford University",
+      "country": "United States",
+      "department": "Graduate School of Business",
+      "source": "https://www.gsb.stanford.edu/programs/phd/fields/finance",
+      "disciplines": [
+        "Finance",
+        "Asset Pricing",
+        "Financial Economics"
+      ],
+      "topics": [],
+      "status": "Unknown",
+      "deadline": null,
+      "funding": "Unknown",
+      "details": "Finance doctoral field",
+      "reviewed": "2026-12-20",
+      "classification": "Editorial research-area indexing; not confirmed current recruitment",
+      "review_quality": "Official university search result checked; intake unverified"
+    },
+    {
+      "id": "northwestern-fin",
+      "type": "program",
+      "title": "PhD in Finance",
+      "uni": "Northwestern University",
+      "country": "United States",
+      "department": "Finance",
+      "source": "https://catalogs.northwestern.edu/tgs/finance/",
+      "disciplines": [
+        "Finance",
+        "Asset Pricing",
+        "Financial Econometrics"
+      ],
+      "topics": [],
+      "status": "Unknown",
+      "deadline": null,
+      "funding": "Unknown",
+      "details": "Finance doctorate",
+      "reviewed": "2026-12-20",
+      "classification": "Editorial research-area indexing; not confirmed current recruitment",
+      "review_quality": "Official university search result checked; intake unverified"
+    },
+    {
+      "id": "imperial-fin",
+      "type": "program",
+      "title": "PhD — Finance pathway",
+      "uni": "Imperial College London",
+      "country": "United Kingdom",
+      "department": "Business School",
+      "source": "https://www.imperial.ac.uk/business-school/study/phd/finance/",
+      "disciplines": [
+        "Finance",
+        "Asset Pricing",
+        "Financial Econometrics",
+        "Risk Management"
+      ],
+      "topics": [],
+      "status": "Unknown",
+      "deadline": null,
+      "funding": "Unknown",
+      "details": "Finance doctoral pathway",
+      "reviewed": "2026-12-20",
+      "classification": "Editorial research-area indexing; not confirmed current recruitment",
+      "review_quality": "Official university search result checked; intake unverified"
+    },
+    {
+      "id": "exeter-fin",
+      "type": "program",
+      "title": "MPhil/PhD Finance",
+      "uni": "University of Exeter",
+      "country": "United Kingdom",
+      "department": "Business School",
+      "source": "https://www.exeter.ac.uk/study/pg-research/degrees/finance/",
+      "disciplines": [
+        "Finance",
+        "Asset Pricing",
+        "Financial Econometrics",
+        "Quantitative Finance"
+      ],
+      "topics": [],
+      "status": "Unknown",
+      "deadline": null,
+      "funding": "Unknown",
+      "details": "Financial econometrics and quantitative trading research",
+      "reviewed": "2026-12-20",
+      "classification": "Editorial research-area indexing; not confirmed current recruitment",
+      "review_quality": "Official university search result checked; intake unverified"
+    },
+    {
+      "id": "cuhk-fin",
+      "type": "program",
+      "title": "MPhil/PhD in Finance",
+      "uni": "Chinese University of Hong Kong",
+      "country": "Hong Kong SAR, China",
+      "department": "Business School",
+      "source": "https://grad.bschool.cuhk.edu.hk/programmes/finance/",
+      "disciplines": [
+        "Finance",
+        "Asset Pricing"
+      ],
+      "topics": [],
+      "status": "Unknown",
+      "deadline": null,
+      "funding": "Unknown",
+      "details": "Finance doctoral program",
+      "reviewed": "2026-12-20",
+      "classification": "Editorial research-area indexing; not confirmed current recruitment",
+      "review_quality": "Official university search result checked; intake unverified"
+    },
+    {
+      "id": "hkust-fin",
+      "type": "program",
+      "title": "PhD in Finance",
+      "uni": "Hong Kong University of Science and Technology",
+      "country": "Hong Kong SAR, China",
+      "department": "Finance",
+      "source": "https://prog-crs.hkust.edu.hk/pgprog/2027-28/mphil-phd-fina",
+      "disciplines": [
+        "Finance",
+        "Asset Pricing"
+      ],
+      "topics": [],
+      "status": "Unknown",
+      "deadline": null,
+      "funding": "Unknown",
+      "details": "2027–28 catalog",
+      "reviewed": "2026-12-20",
+      "classification": "Editorial research-area indexing; not confirmed current recruitment",
+      "review_quality": "Official university search result checked; intake unverified"
+    },
+    {
+      "id": "cityu-fin",
+      "type": "program",
+      "title": "PhD — Finance research",
+      "uni": "City University of Hong Kong",
+      "country": "Hong Kong SAR, China",
+      "department": "College of Business",
+      "source": "https://www.cb.cityu.edu.hk/phd/research/",
+      "disciplines": [
+        "Finance",
+        "Financial Engineering",
+        "Asset Pricing"
+      ],
+      "topics": [],
+      "status": "Unknown",
+      "deadline": null,
+      "funding": "Unknown",
+      "details": "Financial engineering within finance research",
+      "reviewed": "2026-12-20",
+      "classification": "Editorial research-area indexing; not confirmed current recruitment",
+      "review_quality": "Official university search result checked; intake unverified"
+    },
+    {
+      "id": "cuhksz-fin",
+      "type": "program",
+      "title": "MPhil/PhD in Finance",
+      "uni": "Chinese University of Hong Kong, Shenzhen",
+      "country": "China",
+      "department": "School of Management and Economics",
+      "source": "https://sme.cuhk.edu.cn/en/page/1958",
+      "disciplines": [
+        "Finance",
+        "Asset Pricing",
+        "Financial Technology"
+      ],
+      "topics": [],
+      "status": "Unknown",
+      "deadline": null,
+      "funding": "Unknown",
+      "details": "Finance doctoral program",
+      "reviewed": "2026-12-20",
+      "classification": "Editorial research-area indexing; not confirmed current recruitment",
+      "review_quality": "Official university search result checked; intake unverified"
+    },
+    {
+      "id": "melbourne-fin",
+      "type": "program",
+      "title": "Doctoral Program in Finance",
+      "uni": "University of Melbourne",
+      "country": "Australia",
+      "department": "Melbourne Business School",
+      "source": "https://study.unimelb.edu.au/find/courses/graduate/doctoral-program-in-finance/structure/",
+      "disciplines": [
+        "Finance",
+        "Asset Pricing"
+      ],
+      "topics": [],
+      "status": "Unknown",
+      "deadline": null,
+      "funding": "Unknown",
+      "details": "Doctoral coursework and research route",
+      "reviewed": "2026-12-20",
+      "classification": "Editorial research-area indexing; not confirmed current recruitment",
+      "review_quality": "Official university search result checked; intake unverified"
+    },
+    {
+      "id": "melbourne-act",
+      "type": "program",
+      "title": "Doctoral Program in Actuarial Studies",
+      "uni": "University of Melbourne",
+      "country": "Australia",
+      "department": "Actuarial Studies",
+      "source": "https://study.unimelb.edu.au/find/courses/graduate/doctoral-program-in-actuarial-studies/structure/",
+      "disciplines": [
+        "Financial Mathematics",
+        "Risk Management"
+      ],
+      "topics": [],
+      "status": "Unknown",
+      "deadline": null,
+      "funding": "Unknown",
+      "details": "Research supervision in financial mathematics",
+      "reviewed": "2026-12-20",
+      "classification": "Editorial research-area indexing; not confirmed current recruitment",
+      "review_quality": "Official university search result checked; intake unverified"
+    },
+    {
+      "id": "monash-fin",
+      "type": "program",
+      "title": "PhD — Banking and Finance",
+      "uni": "Monash University",
+      "country": "Australia",
+      "department": "Banking and Finance",
+      "source": "https://www.monash.edu/business/baf/study-options/our-research-degrees",
+      "disciplines": [
+        "Finance",
+        "Asset Pricing"
+      ],
+      "topics": [],
+      "status": "Unknown",
+      "deadline": null,
+      "funding": "Unknown",
+      "details": "Research training pathway",
+      "reviewed": "2026-12-20",
+      "classification": "Editorial research-area indexing; not confirmed current recruitment",
+      "review_quality": "Official university search result checked; intake unverified"
+    },
+    {
+      "id": "auckland-fin",
+      "type": "program",
+      "title": "Doctoral study in Finance",
+      "uni": "University of Auckland",
+      "country": "New Zealand",
+      "department": "Business School",
+      "source": "https://www.auckland.ac.nz/en/study/study-options/find-a-study-option/finance/doctoral.html",
+      "disciplines": [
+        "Finance",
+        "Asset Pricing"
+      ],
+      "topics": [],
+      "status": "Unknown",
+      "deadline": null,
+      "funding": "Unknown",
+      "details": "Finance doctoral research",
+      "reviewed": "2026-12-20",
+      "classification": "Editorial research-area indexing; not confirmed current recruitment",
+      "review_quality": "Official university search result checked; intake unverified"
+    },
+    {
+      "id": "tsinghua-fin",
+      "type": "program",
+      "title": "Doctoral program in Finance",
+      "uni": "Tsinghua University",
+      "country": "China",
+      "department": "School of Economics and Management",
+      "source": "https://pg.sem.tsinghua.edu.cn/en/info/1105/4120.htm",
+      "disciplines": [
+        "Finance",
+        "Financial Engineering",
+        "Asset Pricing",
+        "Financial Econometrics"
+      ],
+      "topics": [],
+      "status": "Unknown",
+      "deadline": null,
+      "funding": "Unknown",
+      "details": "Finance doctoral research areas",
+      "reviewed": "2026-12-20",
+      "classification": "Editorial research-area indexing; not confirmed current recruitment",
+      "review_quality": "Official university search result checked; intake unverified"
+    },
+    {
+      "id": "rotman-fin",
+      "type": "program",
+      "title": "PhD — Finance stream",
+      "uni": "University of Toronto",
+      "country": "Canada",
+      "department": "Rotman School of Management",
+      "source": "https://rotman.utoronto.ca/programs/phd-program/major-areas-of-study/",
+      "disciplines": [
+        "Finance",
+        "Risk Management"
+      ],
+      "topics": [],
+      "status": "Unknown",
+      "deadline": null,
+      "funding": "Unknown",
+      "details": "Finance doctoral stream",
+      "reviewed": "2026-12-20",
+      "classification": "Editorial research-area indexing; not confirmed current recruitment",
+      "review_quality": "Official university search result checked; intake unverified"
+    },
+    {
+      "id": "columbia-math",
+      "type": "program",
+      "title": "PhD in Mathematics — financial mathematics research",
+      "uni": "Columbia University",
+      "country": "United States",
+      "department": "Mathematics",
+      "source": "https://www.math.columbia.edu/programs-math/graduate-program/prospective-doctoral-students/",
+      "disciplines": [
+        "Financial Mathematics",
+        "Applied Mathematics"
+      ],
+      "topics": [],
+      "status": "Unknown",
+      "deadline": null,
+      "funding": "Unknown",
+      "details": "Doctoral research route; not professional finance master's",
+      "reviewed": "2026-12-20",
+      "classification": "Editorial research-area indexing; not confirmed current recruitment",
+      "review_quality": "Official university search result checked; intake unverified"
     }
   ]
 }
