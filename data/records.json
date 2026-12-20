@@ -268,7 +268,8 @@
         "Financial Mathematics",
         "Machine Learning",
         "Computational Mathematics",
-        "Stochastic Analysis"
+        "Stochastic Analysis",
+        "Quantitative Finance"
       ],
       "topics": [
         "Mathematical finance",
@@ -280,14 +281,16 @@
       "status": "Open",
       "deadline": "2027-03-02",
       "deadline_label": "Expected final: 2 Mar 2027, 12:00 UK time",
-      "details": "Full-time 3–4 years; expected start 4 Oct 2027. Scholarship consideration requires January application; funding not guaranteed. Three referees required.",
+      "details": "Mathematical and computational finance is a DPhil mathematics research area.",
       "source": "https://www.ox.ac.uk/admissions/graduate/courses/dphil-mathematics",
-      "reviewed": "2026-12-16",
+      "reviewed": "2026-12-20",
       "review_quality": "Official page reviewed",
       "classification": "Editorial topic tags; not admission eligibility",
       "english": "Standard level",
       "gre": "Unknown",
-      "extra_sources": [],
+      "extra_sources": [
+        "https://www.maths.ox.ac.uk/groups/mathematical-finance/study-us/dphil-phd-studies-mathematical-finance-oxford"
+      ],
       "funding_deadline": "2027-01-06 12:00 UK time"
     },
     {
@@ -1501,17 +1504,21 @@
       "department": "ORFE",
       "disciplines": [
         "Operations Research",
-        "Financial Engineering"
+        "Financial Engineering",
+        "Quantitative Finance"
       ],
       "topics": [],
       "source": "https://orfe.princeton.edu/graduate",
       "deadline": null,
       "status": "Unknown",
       "funding": "Unknown",
-      "details": "Official university search excerpt reviewed; confirm current availability, admission and funding terms on the linked page.",
+      "details": "Doctoral degree in ORFE with finance research applications.",
       "reviewed": "2026-12-20",
       "classification": "Editorial discovery tags; not admission eligibility",
-      "review_quality": "Official university search excerpt"
+      "review_quality": "Official university search excerpt",
+      "extra_sources": [
+        "https://gradschool.princeton.edu/academics/degrees-requirements/fields-study/operations-research-and-financial-engineering"
+      ]
     },
     {
       "id": "northwestern-om",
@@ -1668,17 +1675,21 @@
       "disciplines": [
         "Statistics",
         "Probability Theory",
-        "Financial Mathematics"
+        "Financial Mathematics",
+        "Quantitative Finance"
       ],
       "topics": [],
       "source": "https://www.pstat.ucsb.edu/graduate/phd",
       "deadline": null,
       "status": "Unknown",
       "funding": "Unknown",
-      "details": "Official university search excerpt reviewed; confirm current availability, admission and funding terms on the linked page.",
+      "details": "Financial Mathematics and Statistics is a doctoral research focus.",
       "reviewed": "2026-12-20",
       "classification": "Editorial discovery tags; not admission eligibility",
-      "review_quality": "Official university search excerpt"
+      "review_quality": "Official university search excerpt",
+      "extra_sources": [
+        "https://www.pstat.ucsb.edu/graduate/phd"
+      ]
     },
     {
       "id": "ucsb-math",
@@ -3239,6 +3250,319 @@
       "reviewed": "2026-12-20",
       "classification": "Editorial discovery tags; not admission eligibility",
       "review_quality": "Official employer listing or vacancy directory"
+    },
+    {
+      "id": "bu-mf",
+      "type": "program",
+      "title": "PhD in Mathematical Finance",
+      "uni": "Boston University",
+      "country": "United States",
+      "department": "Questrom School of Business",
+      "source": "https://www.bu.edu/academics/questrom/programs/mathematical-finance/phd/",
+      "disciplines": [
+        "Financial Mathematics",
+        "Quantitative Finance"
+      ],
+      "topics": [],
+      "status": "Unknown",
+      "deadline": null,
+      "funding": "Unknown",
+      "details": "Dedicated mathematical finance doctorate.",
+      "reviewed": "2026-12-20",
+      "classification": "Editorial research-area indexing; not a verified open vacancy",
+      "review_quality": "Official university indexed program page; current intake not verified"
+    },
+    {
+      "id": "ttu-mf",
+      "type": "program",
+      "title": "PhD in Mathematics — Mathematical Finance specialization",
+      "uni": "Texas Tech University",
+      "country": "United States",
+      "department": "Mathematics & Statistics",
+      "source": "https://www.depts.ttu.edu/math/mathematicalfinance/grad-program.php",
+      "disciplines": [
+        "Financial Mathematics",
+        "Quantitative Finance"
+      ],
+      "topics": [],
+      "status": "Unknown",
+      "deadline": null,
+      "funding": "Unknown",
+      "details": "Mathematics doctorate with a named finance specialization.",
+      "reviewed": "2026-12-20",
+      "classification": "Editorial research-area indexing; not a verified open vacancy",
+      "review_quality": "Official university indexed program page; current intake not verified"
+    },
+    {
+      "id": "ucf-mf",
+      "type": "program",
+      "title": "PhD in Mathematics — Financial Mathematics track",
+      "uni": "University of Central Florida",
+      "country": "United States",
+      "department": "Mathematics",
+      "source": "https://www.ucf.edu/degree/mathematics-phd/mathematics-phd-financial-mathematics-track/",
+      "disciplines": [
+        "Financial Mathematics",
+        "Quantitative Finance"
+      ],
+      "topics": [],
+      "status": "Unknown",
+      "deadline": null,
+      "funding": "Unknown",
+      "details": "Named doctoral track.",
+      "reviewed": "2026-12-20",
+      "classification": "Editorial research-area indexing; not a verified open vacancy",
+      "review_quality": "Official university indexed program page; current intake not verified"
+    },
+    {
+      "id": "manchester-mf",
+      "type": "program",
+      "title": "PhD Financial Mathematics",
+      "uni": "University of Manchester",
+      "country": "United Kingdom",
+      "department": "Mathematics",
+      "source": "https://www.manchester.ac.uk/study/postgraduate-research/programmes/list/08148/phd-financial-mathematics/",
+      "disciplines": [
+        "Financial Mathematics",
+        "Quantitative Finance"
+      ],
+      "topics": [],
+      "status": "Unknown",
+      "deadline": null,
+      "funding": "Unknown",
+      "details": "Official 2027 program listing.",
+      "reviewed": "2026-12-20",
+      "classification": "Editorial research-area indexing; not a verified open vacancy",
+      "review_quality": "Official university indexed program page; current intake not verified"
+    },
+    {
+      "id": "imperial-mf",
+      "type": "program",
+      "title": "PhD research in Mathematical Finance",
+      "uni": "Imperial College London",
+      "country": "United Kingdom",
+      "department": "Mathematics",
+      "source": "https://www.imperial.ac.uk/mathematical-finance/",
+      "disciplines": [
+        "Financial Mathematics",
+        "Quantitative Finance"
+      ],
+      "topics": [],
+      "status": "Unknown",
+      "deadline": null,
+      "funding": "Unknown",
+      "details": "Doctoral research route in mathematics; consult official group for application details.",
+      "reviewed": "2026-12-20",
+      "classification": "Editorial research-area indexing; not a verified open vacancy",
+      "review_quality": "Official university indexed program page; current intake not verified"
+    },
+    {
+      "id": "columbia-ieor",
+      "type": "program",
+      "title": "PhD in Industrial Engineering and Operations Research — financial engineering research",
+      "uni": "Columbia University",
+      "country": "United States",
+      "department": "IEOR",
+      "source": "https://ieor.columbia.edu/ieor-admissions",
+      "disciplines": [
+        "Financial Engineering",
+        "Operations Research"
+      ],
+      "topics": [],
+      "status": "Unknown",
+      "deadline": null,
+      "funding": "Unknown",
+      "details": "Financial engineering is a research area within the doctorate, not a separately named PhD.",
+      "reviewed": "2026-12-20",
+      "classification": "Editorial research-area indexing; not a verified open vacancy",
+      "review_quality": "Official university indexed program page; current intake not verified"
+    },
+    {
+      "id": "berkeley-ieor",
+      "type": "program",
+      "title": "PhD in Industrial Engineering and Operations Research — financial systems research",
+      "uni": "University of California Berkeley",
+      "country": "United States",
+      "department": "IEOR",
+      "source": "https://graduate.catalog.berkeley.edu/programs/16292PHDG",
+      "disciplines": [
+        "Financial Engineering",
+        "Operations Research"
+      ],
+      "topics": [],
+      "status": "Unknown",
+      "deadline": null,
+      "funding": "Unknown",
+      "details": "Doctoral research area, not a separately named financial engineering degree.",
+      "reviewed": "2026-12-20",
+      "classification": "Editorial research-area indexing; not a verified open vacancy",
+      "review_quality": "Official university indexed program page; current intake not verified"
+    },
+    {
+      "id": "nyu-fre",
+      "type": "program",
+      "title": "Doctoral research route through ECE — finance and risk engineering",
+      "uni": "New York University",
+      "country": "United States",
+      "department": "Electrical and Computer Engineering / Finance and Risk Engineering",
+      "source": "https://engineering.nyu.edu/academics/departments/finance-and-risk-engineering/phd",
+      "disciplines": [
+        "Financial Engineering",
+        "Risk Management"
+      ],
+      "topics": [],
+      "status": "Unknown",
+      "deadline": null,
+      "funding": "Unknown",
+      "details": "Apply through the doctoral route described by the FRE department; not the MS in Financial Engineering.",
+      "reviewed": "2026-12-20",
+      "classification": "Editorial research-area indexing; not a verified open vacancy",
+      "review_quality": "Official university indexed program page; current intake not verified"
+    },
+    {
+      "id": "hkust-ieda",
+      "type": "program",
+      "title": "PhD in Industrial Engineering and Decision Analytics",
+      "uni": "Hong Kong University of Science and Technology",
+      "country": "Hong Kong SAR, China",
+      "department": "Industrial Engineering and Decision Analytics",
+      "source": "https://prog-crs.hkust.edu.hk/pgprog/2027-28/mphil-phd-ieda",
+      "disciplines": [
+        "Financial Engineering",
+        "Quantitative Finance",
+        "Operations Research"
+      ],
+      "topics": [],
+      "status": "Unknown",
+      "deadline": null,
+      "funding": "Unknown",
+      "details": "2027–28 catalog lists financial engineering and technology as a research area.",
+      "reviewed": "2026-12-20",
+      "classification": "Editorial research-area indexing; not a verified open vacancy",
+      "review_quality": "Official university indexed program page; current intake not verified"
+    },
+    {
+      "id": "polyu-ama",
+      "type": "program",
+      "title": "PhD in Applied Mathematics — financial mathematics research",
+      "uni": "Hong Kong Polytechnic University",
+      "country": "Hong Kong SAR, China",
+      "department": "Applied Mathematics",
+      "source": "https://www.polyu.edu.hk/study/pg/rpg/2027/ama",
+      "disciplines": [
+        "Financial Mathematics",
+        "Quantitative Finance",
+        "Applied Mathematics"
+      ],
+      "topics": [],
+      "status": "Unknown",
+      "deadline": null,
+      "funding": "Unknown",
+      "details": "Financial mathematics is a department research group.",
+      "reviewed": "2026-12-20",
+      "classification": "Editorial research-area indexing; not a verified open vacancy",
+      "review_quality": "Official university indexed program page; current intake not verified"
+    },
+    {
+      "id": "nus-dfin",
+      "type": "program",
+      "title": "PhD in Digital Financial Technology",
+      "uni": "National University of Singapore",
+      "country": "Singapore",
+      "department": "Asian Institute of Digital Finance",
+      "source": "https://www.aidf.nus.edu.sg/education/phd-in-digital-finance-technology/",
+      "disciplines": [
+        "Financial Technology"
+      ],
+      "topics": [],
+      "status": "Unknown",
+      "deadline": null,
+      "funding": "Unknown",
+      "details": "Interdisciplinary digital finance doctorate.",
+      "reviewed": "2026-12-20",
+      "classification": "Editorial research-area indexing; not a verified open vacancy",
+      "review_quality": "Official university indexed program page; current intake not verified"
+    },
+    {
+      "id": "wharton-fin",
+      "type": "program",
+      "title": "PhD in Finance",
+      "uni": "University of Pennsylvania",
+      "country": "United States",
+      "department": "Wharton Finance",
+      "source": "https://fnce.wharton.upenn.edu/programs/phd/",
+      "disciplines": [
+        "Finance",
+        "Asset Pricing"
+      ],
+      "topics": [],
+      "status": "Unknown",
+      "deadline": null,
+      "funding": "Unknown",
+      "details": "Research includes asset pricing and portfolio management.",
+      "reviewed": "2026-12-20",
+      "classification": "Editorial research-area indexing; not a verified open vacancy",
+      "review_quality": "Official university indexed program page; current intake not verified"
+    },
+    {
+      "id": "warwick-fin",
+      "type": "program",
+      "title": "MRes/PhD in Finance",
+      "uni": "University of Warwick",
+      "country": "United Kingdom",
+      "department": "Warwick Business School",
+      "source": "https://warwick.ac.uk/fac/soc/wbs/subjects/finance/phd/",
+      "disciplines": [
+        "Finance"
+      ],
+      "topics": [],
+      "status": "Unknown",
+      "deadline": null,
+      "funding": "Unknown",
+      "details": "Research training pathway in finance.",
+      "reviewed": "2026-12-20",
+      "classification": "Editorial research-area indexing; not a verified open vacancy",
+      "review_quality": "Official university indexed program page; current intake not verified"
+    },
+    {
+      "id": "ntu-fin",
+      "type": "program",
+      "title": "PhD in Business — Finance specialization",
+      "uni": "Nanyang Technological University",
+      "country": "Singapore",
+      "department": "Nanyang Business School",
+      "source": "https://www.ntu.edu.sg/business/admissions/phd-programme/areas-of-specialisations/banking-finance",
+      "disciplines": [
+        "Finance"
+      ],
+      "topics": [],
+      "status": "Unknown",
+      "deadline": null,
+      "funding": "Unknown",
+      "details": "Finance specialization.",
+      "reviewed": "2026-12-20",
+      "classification": "Editorial research-area indexing; not a verified open vacancy",
+      "review_quality": "Official university indexed program page; current intake not verified"
+    },
+    {
+      "id": "nus-fin",
+      "type": "program",
+      "title": "PhD in Finance",
+      "uni": "National University of Singapore",
+      "country": "Singapore",
+      "department": "Business School",
+      "source": "https://bschool.nus.edu.sg/finance/phd/phd-how-to-apply/",
+      "disciplines": [
+        "Finance"
+      ],
+      "topics": [],
+      "status": "Unknown",
+      "deadline": null,
+      "funding": "Unknown",
+      "details": "Finance research doctorate.",
+      "reviewed": "2026-12-20",
+      "classification": "Editorial research-area indexing; not a verified open vacancy",
+      "review_quality": "Official university indexed program page; current intake not verified"
     }
   ]
 }
