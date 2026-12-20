@@ -277,21 +277,23 @@
         "Partial differential equations",
         "Stochastic analysis"
       ],
-      "funding": "Funding unknown",
+      "funding": "Competitive scholarships",
       "status": "Open",
-      "deadline": "2027-03-02",
-      "deadline_label": "Expected final: 2 Mar 2027, 12:00 UK time",
-      "details": "Mathematical and computational finance is a DPhil mathematics research area.",
+      "deadline": "2027-01-06",
+      "deadline_label": "2027-01-06 (funding consideration; later rounds not verified)",
+      "details": "January 6 deadline for scholarship consideration; confirm any subsequent admissions round on official page.",
       "source": "https://www.ox.ac.uk/admissions/graduate/courses/dphil-mathematics",
       "reviewed": "2026-12-20",
-      "review_quality": "Official page reviewed",
+      "review_quality": "Official source excerpts checked 2026-12-20; unknown fields not verified",
       "classification": "Editorial topic tags; not admission eligibility",
       "english": "Standard level",
       "gre": "Unknown",
       "extra_sources": [
-        "https://www.maths.ox.ac.uk/groups/mathematical-finance/study-us/dphil-phd-studies-mathematical-finance-oxford"
+        "https://www.maths.ox.ac.uk/groups/mathematical-finance/study-us/dphil-phd-studies-mathematical-finance-oxford",
+        "https://www.ox.ac.uk/admissions/graduate/courses/dphil-mathematics",
+        "https://www.maths.ox.ac.uk/study-here/postgraduate-study/doctor-philosophy-dphil"
       ],
-      "funding_deadline": "2027-01-06 12:00 UK time"
+      "funding_deadline": "2027-01-06"
     },
     {
       "id": "ox-social-data",
@@ -740,13 +742,18 @@
       ],
       "topics": [],
       "source": "https://www.postgraduate.study.cam.ac.uk/courses/directory/lelepdlec",
-      "funding": "Unknown",
+      "funding": "Competitive scholarships",
       "status": "Unknown",
       "deadline": null,
       "reviewed": "2026-12-20",
       "classification": "Editorial discovery tags; not admission eligibility",
-      "review_quality": "Official program directory / search excerpt",
-      "details": "Program existence supported by official university search result. Current admissions cycle, deadline, requirements and funding not verified; consult official page."
+      "review_quality": "Official source excerpts checked 2026-12-20; unknown fields not verified",
+      "details": "Specific Land Economy studentship deadline January 6, 2027; regular admission date unconfirmed. Broad finance-related route, not a financial engineering doctorate.",
+      "extra_sources": [
+        "https://www.postgraduate.study.cam.ac.uk/courses/directory/lelepdlec/apply",
+        "https://www.student-funding.cam.ac.uk/fund/the-department-of-land-economy-tcrs-and-cleab-phd-studentship-2027-28-2026"
+      ],
+      "funding_deadline": "2027-01-06"
     },
     {
       "id": "eth-ai-tumor",
@@ -3827,10 +3834,14 @@
       "status": "Unknown",
       "deadline": null,
       "funding": "Unknown",
-      "details": "Named research field",
+      "details": "2026–27 graduate calendar confirms Statistics PhD field in Actuarial Science and Mathematical Finance; 2027 admission deadline and funding not established.",
       "reviewed": "2026-12-20",
       "classification": "Editorial research-area indexing; not confirmed current recruitment",
-      "review_quality": "Official university search result checked; intake unverified"
+      "review_quality": "Official source excerpts checked 2026-12-20; unknown fields not verified",
+      "extra_sources": [
+        "https://sgs.calendar.utoronto.ca/degree/Statistical-Sciences",
+        "https://www.sgs.utoronto.ca/programs/statistics/"
+      ]
     },
     {
       "id": "kcl-math",
@@ -4211,13 +4222,18 @@
         "Risk Management"
       ],
       "topics": [],
-      "status": "Unknown",
+      "status": "Closed",
       "deadline": null,
-      "funding": "Unknown",
-      "details": "Finance doctoral pathway",
+      "funding": "Fully Funded",
+      "details": "2027 regular intake closed; business school describes full funding for domestic and overseas doctoral students.",
       "reviewed": "2026-12-20",
       "classification": "Editorial research-area indexing; not confirmed current recruitment",
-      "review_quality": "Official university search result checked; intake unverified"
+      "review_quality": "Official source excerpts checked 2026-12-20; unknown fields not verified",
+      "extra_sources": [
+        "https://www.imperial.ac.uk/business-school/study/phd/",
+        "https://www.imperial.ac.uk/business-school/study/phd/finance/"
+      ],
+      "stipend": "GBP 29,580/year (2026–27 GTA rate; 2027–28 not confirmed)"
     },
     {
       "id": "exeter-fin",
@@ -4475,10 +4491,14 @@
       "status": "Unknown",
       "deadline": null,
       "funding": "Unknown",
-      "details": "Finance doctoral research areas",
+      "details": "Official finance doctoral research areas include financial engineering and asset pricing. International admissions reminder recommends mid-December for scholarship consideration; specific program deadline unconfirmed.",
       "reviewed": "2026-12-20",
       "classification": "Editorial research-area indexing; not confirmed current recruitment",
-      "review_quality": "Official university search result checked; intake unverified"
+      "review_quality": "Official source excerpts checked 2026-12-20; unknown fields not verified",
+      "extra_sources": [
+        "https://pg.sem.tsinghua.edu.cn/en/Doctoral_Program/Finance.htm",
+        "https://yz.tsinghua.edu.cn/en/info/1035/1583.htm"
+      ]
     },
     {
       "id": "rotman-fin",
@@ -4520,10 +4540,13 @@
       "status": "Unknown",
       "deadline": null,
       "funding": "Unknown",
-      "details": "Doctoral research route; not professional finance master's",
+      "details": "Department describes a December application deadline but visible information references Fall 2026; 2027 date, funding and specific finance supervision not established.",
       "reviewed": "2026-12-20",
       "classification": "Editorial research-area indexing; not confirmed current recruitment",
-      "review_quality": "Official university search result checked; intake unverified"
+      "review_quality": "Official source excerpts checked 2026-12-20; unknown fields not verified",
+      "extra_sources": [
+        "https://www.math.columbia.edu/programs-math/graduate-program/prospective-doctoral-students/"
+      ]
     }
   ]
 }
