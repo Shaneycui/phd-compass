@@ -3349,10 +3349,10 @@
       "status": "Unknown",
       "deadline": "2027-07-01",
       "funding": "Competitive scholarships",
-      "details": "2027 deadline table distinguishes domestic and international applicants. Competitive mathematics TA/RA support available, mostly for fall PhD entrants. University funding priority January 15 or earlier program deadline. Do not assume fall international applications remain open.",
+      "details": "2027 deadline table confirms different domestic and international dates. Fall: international December 1 (regular deadline passed for 2027); domestic July 1. Spring: international July 1, domestic November 1. Check intended intake and applicant category. Competitive funding, not guaranteed.",
       "reviewed": "2026-12-20",
       "classification": "Editorial research-area indexing; not a verified open vacancy",
-      "review_quality": "Official university evidence retrieved; annual windows and uncertain fields labeled separately",
+      "review_quality": "Official university pages or indexed official guidance checked; unknown items retained",
       "extra_sources": [
         "https://graduate.ucf.edu/2027-application-deadlines-and-requirements-doctoral/",
         "https://sciences.ucf.edu/math/graduate/support/",
@@ -3374,19 +3374,21 @@
         "Quantitative Finance"
       ],
       "topics": [],
-      "status": "Unknown",
+      "status": "Rolling",
       "deadline": null,
       "funding": "Competitive scholarships",
-      "details": "2027 financial mathematics route confirmed. Identify a project and supervisor before applying; departmental, faculty and university scholarships may be available, not guaranteed. Current project-specific availability varies.",
+      "details": "Department accepts research applications throughout the year. Financial mathematics is a named 2027 route. Proposal and personal statement are optional; indicate research area and potential supervisors. Individual funded projects have separate deadlines.",
       "reviewed": "2026-12-20",
       "classification": "Editorial research-area indexing; not a verified open vacancy",
-      "review_quality": "Official university evidence retrieved; annual windows and uncertain fields labeled separately",
+      "review_quality": "Official university pages or indexed official guidance checked; unknown items retained",
       "extra_sources": [
         "https://www.manchester.ac.uk/study/postgraduate-research/programmes/list/08148/phd-financial-mathematics/",
         "https://www.manchester.ac.uk/study/postgraduate-research/programmes/list/08148/phd-financial-mathematics/programme-details/",
-        "https://www.maths.manchester.ac.uk/study/postgraduate-research/projects/"
+        "https://www.maths.manchester.ac.uk/study/postgraduate-research/projects/",
+        "https://www.maths.manchester.ac.uk/study/postgraduate-research/how-to-apply/"
       ],
-      "deadline_label": "Project-specific; consult supervisor and funding call"
+      "deadline_label": "Year-round applications; project and funding deadlines vary",
+      "english": "IELTS 6.5 overall; writing and listening 6.0; other components 5.5"
     },
     {
       "id": "imperial-mf",
@@ -3404,16 +3406,17 @@
       "status": "Unknown",
       "deadline": null,
       "funding": "Competitive scholarships",
-      "details": "President's scholarship next deadline 11 January 2027; department admission deadline not confirmed.",
+      "details": "Department's indexed application guidance states interview-successful applicants are considered for funding on a rolling basis. Full page access was blocked in this review, so current general admission status remains unverified. President's Scholarship has separate rounds.",
       "reviewed": "2026-12-20",
       "classification": "Editorial research-area indexing; not a verified open vacancy",
-      "review_quality": "Official source excerpts checked 2026-12-20; unknown fields not verified",
+      "review_quality": "Official indexed guidance; full page inaccessible",
       "extra_sources": [
         "https://www.imperial.ac.uk/mathematical-finance/research/",
         "https://www.imperial.ac.uk/mathematics/postgraduate/doctoral-programme/prospective-students/information-for-an-application-to-mathematics-research-phd/",
         "https://www.imperial.ac.uk/study/fees-and-funding/scholarships-search/presidents-phd-scholarships-20272028.php"
       ],
-      "funding_deadline": "2027-01-11"
+      "funding_deadline": "2027-01-11",
+      "deadline_label": "Admission date not established; funding considered on rolling basis after interview"
     },
     {
       "id": "columbia-ieor",
@@ -3483,20 +3486,22 @@
         "Risk Management"
       ],
       "topics": [],
-      "status": "Unknown",
-      "deadline": null,
+      "status": "Closed",
+      "deadline": "2026-12-01",
       "funding": "Competitive scholarships",
-      "details": "Financial engineering doctoral training is through ECE PhD. General fall PhD deadline is December 1; fellowship page separately mentions December 15. Do not assume late applications accepted.",
+      "details": "Tandon's general deadline and ECE doctoral page specify December 1 for fall PhD applications. Regular deadline for fall 2027 has passed; no late admission confirmed. FRE route is not a standalone financial engineering PhD.",
       "reviewed": "2026-12-20",
       "classification": "Editorial research-area indexing; not a verified open vacancy",
-      "review_quality": "Official university source checked; unresolved fields retained",
+      "review_quality": "Official university pages or indexed official guidance checked; unknown items retained",
       "extra_sources": [
         "https://engineering.nyu.edu/admissions/graduate/apply/application-deadlines",
         "https://engineering.nyu.edu/academics/departments/electrical-and-computer-engineering/student-resources/fellowships",
         "https://engineering.nyu.edu/admissions/graduate/admissions-requirements",
-        "https://engineering.nyu.edu/academics/departments/finance-and-risk-engineering/phd"
+        "https://engineering.nyu.edu/academics/departments/finance-and-risk-engineering/phd",
+        "https://engineering.nyu.edu/academics/programs/electrical-engineering-phd",
+        "https://engineering.nyu.edu/events/2026/11/14/cbe-virtual-open-house-ms-and-phd-programs"
       ],
-      "deadline_label": "December 1 (published annual fall PhD deadline; 2027 portal open but late admission not established)",
+      "deadline_label": "Fall 2027 regular doctoral deadline: 2026-12-01; late admission not established",
       "english": "IELTS 7.0"
     },
     {
@@ -3543,21 +3548,23 @@
         "Applied Mathematics"
       ],
       "topics": [],
-      "status": "Unknown",
+      "status": "Open",
       "deadline": "2027-05-31",
       "funding": "Competitive scholarships",
-      "details": "September 2027 deadline May 31; official department identifies financial mathematics as a research area. Merit-based studentships available to full-time research students. Portal availability and individual awards not verified.",
+      "details": "Official September 2027 RPg application window runs September 1, 2026 to May 31, 2027. Applied Mathematics lists financial mathematics and the same closing date. HKPFS deadline passed; other awards competitive. Non-local applicants should allow four months before entry.",
       "reviewed": "2026-12-20",
       "classification": "Editorial research-area indexing; not a verified open vacancy",
-      "review_quality": "Official university evidence retrieved; unresolved cycle and award details labeled",
+      "review_quality": "Official university pages or indexed official guidance checked; unknown items retained",
       "extra_sources": [
         "https://www.polyu.edu.hk/study/pg/research-postgraduate",
         "https://www.polyu.edu.hk/research/postgraduate-research/",
         "https://www.polyu.edu.hk/study/pg/rpg/2027/ama",
         "https://www.polyu.edu.hk/study/pg/research-postgraduate/research-postgraduate-application-period",
-        "https://www.polyu.edu.hk/ama/study/research-postgraduate-programme/?sc_lang=en"
+        "https://www.polyu.edu.hk/ama/study/research-postgraduate-programme/?sc_lang=en",
+        "https://www.polyu.edu.hk/study/pg/research-postgraduate/find-your-programmes-rpg"
       ],
-      "english": "IELTS 6.5 overall or TOEFL iBT 80 (English-medium degree exemption applies)"
+      "english": "IELTS 6.5 overall or TOEFL iBT 80 (English-medium degree exemption applies)",
+      "funding_deadline": "2026-12-01"
     },
     {
       "id": "nus-dfin",
@@ -3574,10 +3581,10 @@
       "status": "Open",
       "deadline": null,
       "funding": "Unknown",
-      "details": "Official August 2027 intake page explicitly excludes this intake from the standard monthly stipend arrangement. Other funding not verified; do not assume the older AIDF scholarship applies.",
+      "details": "August 2027 intake explicitly open. Standard four-year monthly stipend does not apply to this intake. Other scholarship availability and final deadline are not established; do not classify as fully funded.",
       "reviewed": "2026-12-20",
       "classification": "Editorial research-area indexing; not a verified open vacancy",
-      "review_quality": "Official source independently reopened or checked; unspecified fields unverified",
+      "review_quality": "Official university pages or indexed official guidance checked; unknown items retained",
       "extra_sources": [
         "https://nusgs.nus.edu.sg/scholarships/asian-institute-of-digital-finance-scholarship/",
         "https://www.aidf.nus.edu.sg/education/phd-in-digital-finance-technology/"
@@ -3850,18 +3857,19 @@
         "Applied Mathematics"
       ],
       "topics": [],
-      "status": "Unknown",
+      "status": "Open",
       "deadline": null,
       "funding": "Funding available",
-      "details": "Official program accepts fall/winter entrants. Annual first consideration January 15, international March 30, domestic July 30. International applicants with confirmed third-party funding will be considered; domestic guaranteed package is not an international guarantee.",
+      "details": "Published annual application window opens March 31 for international and July 31 for domestic applicants. Current status based on that published schedule, not a tested submission. International candidates with confirmed external funding are considered; domestic minimum package is not guaranteed for international applicants.",
       "reviewed": "2026-12-20",
       "classification": "Editorial research-area indexing; not confirmed current recruitment",
-      "review_quality": "Official source independently reopened or checked; unspecified fields unverified",
+      "review_quality": "Official university pages or indexed official guidance checked; unknown items retained",
       "extra_sources": [
         "https://www.wlu.ca/programs/science/graduate/mathematical-and-statistical-modelling-phd/index.html",
         "https://students.wlu.ca/programs/science/mathematical-and-statistical-modelling/awards-and-funding.html"
       ],
-      "deadline_label": "Jan 15 first consideration; Mar 30 international; Jul 30 domestic (annual schedule)"
+      "deadline_label": "Annual fall schedule: January 15 first consideration; March 30 international; July 30 domestic",
+      "degree_requirements": "Relevant master's degree, minimum A-minus standing"
     },
     {
       "id": "toronto-stat-mf",
@@ -3880,15 +3888,16 @@
       "status": "Unknown",
       "deadline": null,
       "funding": "Unknown",
-      "details": "SGS confirms Statistics PhD field in Actuarial Science and Mathematical Finance. Research group FAQ states usual mid-November deadline; department admissions page unavailable in current review. Funding and current portal state unverified.",
+      "details": "2026–27 official graduate calendar confirms Actuarial Science and Mathematical Finance as a Statistics PhD field. Current intake deadline, funding and portal status could not be established from the accessible official calendar; refer to SGS and departmental admissions.",
       "reviewed": "2026-12-20",
       "classification": "Editorial research-area indexing; not confirmed current recruitment",
-      "review_quality": "Official university evidence retrieved; unresolved cycle and award details labeled",
+      "review_quality": "Official university pages or indexed official guidance checked; unknown items retained",
       "extra_sources": [
         "https://sgs.calendar.utoronto.ca/degree/Statistical-Sciences",
         "https://www.sgs.utoronto.ca/programs/statistics/",
         "https://mathfin.statistics.utoronto.ca/faq",
-        "https://www.statistics.utoronto.ca/graduate/admission-information"
+        "https://www.statistics.utoronto.ca/graduate/admission-information",
+        "https://sgs.calendar.utoronto.ca/statistical-sciences-statistics-phd-field-actuarial-science-and-mathematical-finance"
       ],
       "deadline_label": "Generally mid-November; specific intake date unavailable",
       "degree_requirements": "Master's B+ average, or direct PhD entry with bachelor's A-minus minimum",
@@ -4018,15 +4027,19 @@
       "topics": [],
       "status": "Unknown",
       "deadline": null,
-      "funding": "Unknown",
-      "details": "Doctoral registration requires a secured position and completed master's degree. No general open financial mathematics vacancy established.",
+      "funding": "Salaried PhD",
+      "details": "Mathematics department states doctoral students work as employed scientific assistants. Admission generally requires an employment offer. Finance is an identified research field, but no current specific vacancy was established. Salary depends on applicable contract/rate.",
       "reviewed": "2026-12-20",
       "classification": "Editorial research-area indexing; not confirmed current recruitment",
-      "review_quality": "Official source excerpts checked 2026-12-20; unknown fields not verified",
+      "review_quality": "Official university pages or indexed official guidance checked; unknown items retained",
       "extra_sources": [
         "https://math.ethz.ch/doctorate/admission.html",
-        "https://ethz.ch/en/doctorate/registration-admission/zulassungsbedingungen.html"
-      ]
+        "https://ethz.ch/en/doctorate/registration-admission/zulassungsbedingungen.html",
+        "https://math.ethz.ch/doctorate.html",
+        "https://ethz.ch/en/the-eth-zurich/working-teaching-and-research/welcome-center/employment-contract-and-salary/salary.html"
+      ],
+      "funding_duration": "Employment up to six years; doctorate typically 3–5 years",
+      "deadline_label": "Position/supervisor-specific; no confirmed active vacancy"
     },
     {
       "id": "epfl-fin",
@@ -4044,17 +4057,18 @@
       "topics": [],
       "status": "Unknown",
       "deadline": null,
-      "funding": "Unknown",
-      "details": "EPFL EDFI participates in Swiss Finance Institute Léman campus. EPFL applicants must apply to both EDFI and SFI. GRE/GMAT required. Individual funding and live portal status not confirmed.",
+      "funding": "Funding available",
+      "details": "EDFI directs candidates to the Swiss Finance Institute application. SFI states all students receive partner-university fellowships or teaching/research assistantships, with tuition payable where applicable. Specific 2027 portal status and award amount not confirmed.",
       "reviewed": "2026-12-20",
       "classification": "Editorial research-area indexing; not confirmed current recruitment",
-      "review_quality": "Official university evidence retrieved; annual windows and uncertain fields labeled separately",
+      "review_quality": "Official university pages or indexed official guidance checked; unknown items retained",
       "extra_sources": [
         "https://www.epfl.ch/education/phd/edfi-finance/edfi-how-to-apply/",
         "https://www.epfl.ch/education/admission/admission-2/phd-admission-criteria-and-application/",
-        "https://www.sfi.ch/en/phd/faq"
+        "https://www.sfi.ch/en/phd/faq",
+        "https://www.sfi.ch/de/phd/jetzt-bewerben"
       ],
-      "deadline_label": "January 15 or March 31 (annual rounds for September entry)",
+      "deadline_label": "January 15 and March 31 (annual rounds; September entry)",
       "gre": "GRE or GMAT required; GRE preferred",
       "application_fee": "USD 100 (SFI application fee; EPFL fee separate if applicable)"
     },
@@ -4102,10 +4116,10 @@
       "status": "Unknown",
       "deadline": null,
       "funding": "Fully Funded",
-      "details": "Finance doctorate offers tuition waiver and stipend to successful candidates; September start and annual January 15 deadline. Current portal cycle not independently confirmed.",
+      "details": "Official Finance doctoral concentration specifies January 15 and a typical five-year programme. Current portal and year-specific deadline not separately established.",
       "reviewed": "2026-12-20",
       "classification": "Editorial research-area indexing; not confirmed current recruitment",
-      "review_quality": "Official university evidence retrieved; annual windows and uncertain fields labeled separately",
+      "review_quality": "Official university pages or indexed official guidance checked; unknown items retained",
       "extra_sources": [
         "https://www.frankfurt-school.de/en/study/doctoral/doctoral-finance",
         "https://www.frankfurt-school.de/en/study/doctoral",
@@ -4113,7 +4127,7 @@
       ],
       "stipend": "Up to EUR 2,320/month",
       "funding_duration": "Up to 5 years",
-      "deadline_label": "January 15 (annual September-entry deadline; current portal status unverified)",
+      "deadline_label": "January 15 (annual deadline; specific cycle not independently confirmed)",
       "english": "IELTS 7.0 or equivalent",
       "gre": "GMAT or GRE required",
       "tuition_waiver": "Full tuition waiver for admitted doctoral students"
@@ -4186,17 +4200,17 @@
       "status": "Unknown",
       "deadline": null,
       "funding": "Funding available",
-      "details": "Admissions instructions specify December 19 for all applicants, including international applicants; FAQ lists December 20 for domestic students. Year not explicit, so current cycle remains unverified. Full financial support typically available for five years conditional on progress.",
+      "details": "Admissions instructions confirm December 19 for domestic and international candidates. The annual regular deadline has passed as of December 20; no year-specific portal or late-admission confirmation. Existing funding terms should be reconfirmed.",
       "reviewed": "2026-12-20",
       "classification": "Editorial research-area indexing; not confirmed current recruitment",
-      "review_quality": "Official university evidence retrieved; unresolved cycle and award details labeled",
+      "review_quality": "Official university pages or indexed official guidance checked; unknown items retained",
       "extra_sources": [
         "https://www.rhsmith.umd.edu/programs/phd/admissions",
         "https://www.rhsmith.umd.edu/programs/phd/faqs",
         "https://www.rhsmith.umd.edu/programs/phd"
       ],
       "funding_duration": "Typically 5 years conditional on progress",
-      "deadline_label": "Dec 19 (admissions page); Dec 20 domestic (FAQ); cycle not explicit",
+      "deadline_label": "December 19 (official admissions instructions for all applicants; year not stated)",
       "english": "IELTS 7.0 or TOEFL 100; exemptions per graduate school",
       "gre": "GMAT or GRE required",
       "application_fee": "USD 90"
@@ -4217,10 +4231,10 @@
       "status": "Unknown",
       "deadline": null,
       "funding": "Funding available",
-      "details": "Business School states December 15 admission and aid deadline. No current-cycle date or late application policy confirmed. GMAT or GRE score required.",
+      "details": "Business school states December 15 as the annual deadline for admission and financial aid. Regular date passed; no year-specific late-application status confirmed.",
       "reviewed": "2026-12-20",
       "classification": "Editorial research-area indexing; not confirmed current recruitment",
-      "review_quality": "Official university evidence retrieved; unresolved cycle and award details labeled",
+      "review_quality": "Official university pages or indexed official guidance checked; unknown items retained",
       "extra_sources": [
         "https://business.wisc.edu/phd/admissions/",
         "https://business.wisc.edu/phd/funding/",
@@ -4228,7 +4242,7 @@
         "https://business.wisc.edu/phd/admissions/faqs/"
       ],
       "english": "IELTS 7.0",
-      "deadline_label": "December 15 (annual admission and aid consideration deadline)",
+      "deadline_label": "December 15 (published yearly admission and aid deadline)",
       "gre": "GMAT or GRE required"
     },
     {
@@ -4275,14 +4289,16 @@
       "status": "Closed",
       "deadline": null,
       "funding": "Funding available",
-      "details": "Official admissions page confirms Fall 2027 closed; exact date and individual award terms not established.",
+      "details": "Kellogg FAQ explicitly confirms fall 2027 closed, next application opens September 2027. Exact previous closing date not found in this review.",
       "reviewed": "2026-12-20",
       "classification": "Editorial research-area indexing; not confirmed current recruitment",
-      "review_quality": "Official source excerpts checked 2026-12-20; unknown fields not verified",
+      "review_quality": "Official university pages or indexed official guidance checked; unknown items retained",
       "extra_sources": [
         "https://www.kellogg.northwestern.edu/admissions/phd-admissions/",
-        "https://www.kellogg.northwestern.edu/admissions/phd-admissions/phd-tuition-and-fin-aid/"
-      ]
+        "https://www.kellogg.northwestern.edu/admissions/phd-admissions/phd-tuition-and-fin-aid/",
+        "https://www.kellogg.northwestern.edu/doctoral/faqs"
+      ],
+      "deadline_label": "Fall 2027 closed; fall 2028 applications reopen September 2027"
     },
     {
       "id": "imperial-fin",
@@ -4300,15 +4316,16 @@
       ],
       "topics": [],
       "status": "Closed",
-      "deadline": null,
+      "deadline": "2026-12-02",
       "funding": "Fully Funded",
-      "details": "2027 regular intake closed; business school describes full funding for domestic and overseas doctoral students.",
+      "details": "2027 regular intake closed; published deadline December 2, 2026. Interested late applicants are directed to contact the MRes programme team. Do not assume applications will be accepted.",
       "reviewed": "2026-12-20",
       "classification": "Editorial research-area indexing; not confirmed current recruitment",
-      "review_quality": "Official source excerpts checked 2026-12-20; unknown fields not verified",
+      "review_quality": "Official university pages or indexed official guidance checked; unknown items retained",
       "extra_sources": [
         "https://www.imperial.ac.uk/business-school/study/phd/",
-        "https://www.imperial.ac.uk/business-school/study/phd/finance/"
+        "https://www.imperial.ac.uk/business-school/study/phd/finance/",
+        "https://www.imperial.ac.uk/business-school/study/phd/?campaign=Doctoral_Aff_WW_Profile_Page_QS_March2021"
       ],
       "stipend": "GBP 29,580/year (2026–27 GTA rate; 2027–28 not confirmed)"
     },
@@ -4327,20 +4344,20 @@
         "Quantitative Finance"
       ],
       "topics": [],
-      "status": "Unknown",
+      "status": "Open",
       "deadline": null,
       "funding": "Competitive scholarships",
-      "details": "General Business School PhD reviews occur three times annually. Separate integrated Finance/Accountancy studentship closes February 22, 2027 at noon. Do not confuse the funding competition with direct PhD admission.",
+      "details": "Official Business School application policy publishes three annual gathered-field rounds. Status based on published schedule, not a tested application. Separate integrated Finance/Accountancy studentship deadline February 22, 2027.",
       "reviewed": "2026-12-20",
       "classification": "Editorial research-area indexing; not confirmed current recruitment",
-      "review_quality": "Official university evidence retrieved; annual windows and uncertain fields labeled separately",
+      "review_quality": "Official university pages or indexed official guidance checked; unknown items retained",
       "extra_sources": [
         "https://www.exeter.ac.uk/study/pg-research/degrees/finance/",
         "https://www.exeter.ac.uk/study/funding/award/?id=6035",
         "https://www.exeter.ac.uk/study/pg-research/apply/"
       ],
       "funding_deadline": "2027-02-22",
-      "deadline_label": "Business School annual review rounds: January 31, May 31, September 30"
+      "deadline_label": "Annual Business School review deadlines January 31, May 31, September 30"
     },
     {
       "id": "cuhk-fin",
@@ -4480,16 +4497,17 @@
       "status": "Unknown",
       "deadline": null,
       "funding": "Competitive scholarships",
-      "details": "Integrated MCom (2 years) and PhD (3 years). Official fees page confirms competitive applicants offered a place receive stipend and full tuition scholarship; domestic deadline February 1. International deadline not verified.",
+      "details": "Official course overview confirms July intake and integrated two-year MCom followed by three-year PhD. Competitive scholarships cover fees and stipend; course overview quotes AUD 39,500/year for 2026. International deadline remains unverified.",
       "reviewed": "2026-12-20",
       "classification": "Editorial research-area indexing; not confirmed current recruitment",
-      "review_quality": "Official university evidence retrieved; unresolved cycle and award details labeled",
+      "review_quality": "Official university pages or indexed official guidance checked; unknown items retained",
       "extra_sources": [
         "https://study.unimelb.edu.au/find/courses/graduate/doctoral-program-in-finance/fees/",
         "https://fbe.unimelb.edu.au/study/phd/research_fees",
         "https://study.unimelb.edu.au/find/courses/graduate/doctoral-program-in-finance/how-to-apply",
         "https://study.unimelb.edu.au/find/courses/graduate/doctoral-program-in-finance/entry-requirements",
-        "https://study.unimelb.edu.au/find/courses/graduate/doctoral-program-in-finance/how-to-apply/"
+        "https://study.unimelb.edu.au/find/courses/graduate/doctoral-program-in-finance/how-to-apply/",
+        "https://study.unimelb.edu.au/find/courses/graduate/doctoral-program-in-finance"
       ],
       "stipend": "AUD 41,100/year (2027 RTP rate)",
       "funding_duration": "Stipend up to 5.5 years; tuition scholarship up to 6 years",
@@ -4535,13 +4553,13 @@
         "Asset Pricing"
       ],
       "topics": [],
-      "status": "Unknown",
-      "deadline": null,
+      "status": "Open",
+      "deadline": "2027-02-01",
       "funding": "Competitive scholarships",
-      "details": "Integrated MCom plus PhD; competitive living allowance and fee remission for selected applicants. February intake application period July 1–August 31 according to application instructions; next cycle not independently confirmed.",
+      "details": "Official integrated pathway has July intake application window December 1–February 1, and February intake July 1–August 31. Status inferred from current annual schedule; apply to MCom first, followed by conditional PhD invitation. Competitive living allowance available up to 5.5 years.",
       "reviewed": "2026-12-20",
       "classification": "Editorial research-area indexing; not confirmed current recruitment",
-      "review_quality": "Official university evidence retrieved; unresolved cycle and award details labeled",
+      "review_quality": "Official university pages or indexed official guidance checked; unknown items retained",
       "extra_sources": [
         "https://www.monash.edu/business/research/phd-programs/how-to-apply/integrated",
         "https://www.monash.edu/business/research/phd-programs/scholarships-and-fees",
@@ -4549,7 +4567,7 @@
         "https://www.monash.edu/business/research/phd-programs/integrated-phd-program",
         "https://www.monash.edu/business/research/phd-programs/integrated-phd-program/benefits"
       ],
-      "deadline_label": "February intake: July 1–August 31 (recurring schedule; next cycle verify)",
+      "deadline_label": "July 2027 intake: February 1, 11:59 pm AEDT (published annual schedule)",
       "funding_duration": "Up to 5.5 years for selected integrated PhD students",
       "tuition_waiver": "Full fee remission available to selected applicants"
     },
@@ -4599,16 +4617,21 @@
       "topics": [],
       "status": "Unknown",
       "deadline": null,
-      "funding": "Unknown",
-      "details": "Official Finance doctoral research areas include financial engineering, asset pricing and financial econometrics. Domestic admissions follow separate application/assessment rounds from international and Hong Kong/Macao/Taiwan applicants. Current category-specific deadlines and funding remain unverified.",
+      "funding": "Competitive scholarships",
+      "details": "SEM confirms doctoral finance research including financial engineering and asset pricing. The 2027 international catalogue lists doctoral disciplines including applied economics rather than a separately named Finance degree. International applicants may compete for Chinese Government or Beijing Government scholarships; mid-December 2026 recommended for CGS consideration. Exact department deadline unverified.",
       "reviewed": "2026-12-20",
       "classification": "Editorial research-area indexing; not confirmed current recruitment",
-      "review_quality": "Official university evidence retrieved; unresolved cycle and award details labeled",
+      "review_quality": "Official university pages or indexed official guidance checked; unknown items retained",
       "extra_sources": [
         "https://pg.sem.tsinghua.edu.cn/en/Doctoral_Program/Finance.htm",
         "https://yz.tsinghua.edu.cn/en/info/1035/1583.htm",
-        "https://pg.sem.tsinghua.edu.cn/zsxx.htm"
-      ]
+        "https://pg.sem.tsinghua.edu.cn/zsxx.htm",
+        "https://pg.sem.tsinghua.edu.cn/en/info/1105/4120.htm",
+        "https://yz.tsinghua.edu.cn/en/info/1014/1146.htm",
+        "https://yz.tsinghua.edu.cn/en/info/1027/1117.htm",
+        "https://yz.tsinghua.edu.cn/en/info/1027/1118.htm"
+      ],
+      "deadline_label": "2027 applicant-category and department-specific dates; confirm with SEM"
     },
     {
       "id": "rotman-fin",
@@ -4653,15 +4676,16 @@
       "topics": [],
       "status": "Closed",
       "deadline": "2026-12-02",
-      "funding": "Unknown",
-      "details": "GSAS Mathematics PhD fall admission deadline December 2, 2026. Specific finance supervision and funding not confirmed; not a standalone mathematical finance PhD.",
+      "funding": "Funding available",
+      "details": "GSAS Mathematics states doctoral students generally receive five years of full fellowship support, with teaching participation for four years starting in year two. Specific mathematical finance supervisor availability not established.",
       "reviewed": "2026-12-20",
       "classification": "Editorial research-area indexing; not confirmed current recruitment",
-      "review_quality": "Official university source checked; unresolved fields retained",
+      "review_quality": "Official university pages or indexed official guidance checked; unknown items retained",
       "extra_sources": [
         "https://www.math.columbia.edu/programs-math/graduate-program/prospective-doctoral-students/",
         "https://www.gsas.columbia.edu/content/mathematics"
-      ]
+      ],
+      "funding_duration": "Generally five years of full fellowship support"
     },
     {
       "id": "edin-finance",
