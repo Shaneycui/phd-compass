@@ -3306,13 +3306,18 @@
         "Quantitative Finance"
       ],
       "topics": [],
-      "status": "Unknown",
+      "status": "Rolling",
       "deadline": null,
-      "funding": "Unknown",
-      "details": "Mathematics doctorate with a named finance specialization.",
+      "funding": "Funding available",
+      "details": "Spring rolling review after priority deadline; teaching assistantships considered for applicants; exact 2027 deadline unconfirmed.",
       "reviewed": "2026-12-20",
       "classification": "Editorial research-area indexing; not a verified open vacancy",
-      "review_quality": "Official university indexed program page; current intake not verified"
+      "review_quality": "Official source excerpts checked 2026-12-20; unknown fields not verified",
+      "extra_sources": [
+        "https://www.depts.ttu.edu/math/graduate/questions.php",
+        "https://www.depts.ttu.edu/math/graduate/assistantships.php",
+        "https://www.depts.ttu.edu/math/MathematicalFinance/about.php"
+      ]
     },
     {
       "id": "ucf-mf",
@@ -3379,14 +3384,17 @@
       "topics": [],
       "status": "Unknown",
       "deadline": null,
-      "funding": "Unknown",
-      "details": "Doctoral research route in mathematics; consult official group for application details.",
+      "funding": "Competitive scholarships",
+      "details": "President's scholarship next deadline 11 January 2027; department admission deadline not confirmed.",
       "reviewed": "2026-12-20",
       "classification": "Editorial research-area indexing; not a verified open vacancy",
-      "review_quality": "Official university indexed program page; current intake not verified",
+      "review_quality": "Official source excerpts checked 2026-12-20; unknown fields not verified",
       "extra_sources": [
-        "https://www.imperial.ac.uk/mathematical-finance/research/"
-      ]
+        "https://www.imperial.ac.uk/mathematical-finance/research/",
+        "https://www.imperial.ac.uk/mathematics/postgraduate/doctoral-programme/prospective-students/information-for-an-application-to-mathematics-research-phd/",
+        "https://www.imperial.ac.uk/study/fees-and-funding/scholarships-search/presidents-phd-scholarships-20272028.php"
+      ],
+      "funding_deadline": "2027-01-11"
     },
     {
       "id": "columbia-ieor",
@@ -3456,11 +3464,15 @@
       "topics": [],
       "status": "Unknown",
       "deadline": null,
-      "funding": "Unknown",
-      "details": "Apply through the doctoral route described by the FRE department; not the MS in Financial Engineering.",
+      "funding": "Competitive scholarships",
+      "details": "ECE doctoral route; fellowship consideration deadline published as December 15; year not explicit in fellowship source. Verify fall admission deadline.",
       "reviewed": "2026-12-20",
       "classification": "Editorial research-area indexing; not a verified open vacancy",
-      "review_quality": "Official university indexed program page; current intake not verified"
+      "review_quality": "Official source excerpts checked 2026-12-20; unknown fields not verified",
+      "extra_sources": [
+        "https://engineering.nyu.edu/admissions/graduate/apply/application-deadlines",
+        "https://engineering.nyu.edu/academics/departments/electrical-and-computer-engineering/student-resources/fellowships"
+      ]
     },
     {
       "id": "hkust-ieda",
@@ -3527,11 +3539,15 @@
       "topics": [],
       "status": "Unknown",
       "deadline": null,
-      "funding": "Unknown",
-      "details": "Interdisciplinary digital finance doctorate.",
+      "funding": "Competitive scholarships",
+      "details": "AIDF scholarship lists December 15 for August intake; specific year not stated.",
       "reviewed": "2026-12-20",
       "classification": "Editorial research-area indexing; not a verified open vacancy",
-      "review_quality": "Official university indexed program page; current intake not verified"
+      "review_quality": "Official source excerpts checked 2026-12-20; unknown fields not verified",
+      "extra_sources": [
+        "https://nusgs.nus.edu.sg/scholarships/asian-institute-of-digital-finance-scholarship/"
+      ],
+      "deadline_label": "August intake: December 15 (recurring; verify cycle)"
     },
     {
       "id": "wharton-fin",
@@ -3546,13 +3562,19 @@
         "Asset Pricing"
       ],
       "topics": [],
-      "status": "Unknown",
-      "deadline": null,
-      "funding": "Unknown",
-      "details": "Research includes asset pricing and portfolio management.",
+      "status": "Closed",
+      "deadline": "2026-12-15",
+      "funding": "Fully Funded",
+      "details": "Admitted students receive tuition, health insurance and stipend fellowship; support expected up to five years.",
       "reviewed": "2026-12-20",
       "classification": "Editorial research-area indexing; not a verified open vacancy",
-      "review_quality": "Official university indexed program page; current intake not verified"
+      "review_quality": "Official source excerpts checked 2026-12-20; unknown fields not verified",
+      "extra_sources": [
+        "https://doctoral.wharton.upenn.edu/application-requirements/",
+        "https://doctoral.wharton.upenn.edu/expenses-financial-aid/"
+      ],
+      "funding_duration": "Up to 5 years",
+      "application_fee": "USD 80"
     },
     {
       "id": "warwick-fin",
@@ -3566,13 +3588,17 @@
         "Finance"
       ],
       "topics": [],
-      "status": "Unknown",
-      "deadline": null,
-      "funding": "Fully Funded",
-      "details": "Research training pathway in finance.",
+      "status": "Open",
+      "deadline": "2027-01-30",
+      "funding": "Funding available",
+      "details": "Official university deadline is January 30; consult fees and funding page for award terms.",
       "reviewed": "2026-12-20",
       "classification": "Editorial research-area indexing; not a verified open vacancy",
-      "review_quality": "Official university indexed program page; current intake not verified"
+      "review_quality": "Official source excerpts checked 2026-12-20; unknown fields not verified",
+      "extra_sources": [
+        "https://www.wbs.ac.uk/courses/doctoral/mres-phd-finance-economics/fees/",
+        "https://www.wbs.ac.uk/courses/doctoral/mres-phd-finance-economics/how-to-apply/"
+      ]
     },
     {
       "id": "ntu-fin",
@@ -3586,13 +3612,18 @@
         "Finance"
       ],
       "topics": [],
-      "status": "Unknown",
-      "deadline": null,
-      "funding": "Unknown",
-      "details": "Finance specialization.",
+      "status": "Open",
+      "deadline": "2027-01-31",
+      "funding": "Competitive scholarships",
+      "details": "NTU Research Scholarship application window October 1 to January 31; tuition coverage up to four years subject to renewal.",
       "reviewed": "2026-12-20",
       "classification": "Editorial research-area indexing; not a verified open vacancy",
-      "review_quality": "Official university indexed program page; current intake not verified"
+      "review_quality": "Official source excerpts checked 2026-12-20; unknown fields not verified",
+      "extra_sources": [
+        "https://www.ntu.edu.sg/business/admissions/phd-programme/admission",
+        "https://www.ntu.edu.sg/business/admissions/phd-programme/admission/financial-support"
+      ],
+      "funding_deadline": "2027-01-31"
     },
     {
       "id": "nus-fin",
@@ -3606,13 +3637,19 @@
         "Finance"
       ],
       "topics": [],
-      "status": "Unknown",
-      "deadline": null,
-      "funding": "Unknown",
-      "details": "Finance research doctorate.",
+      "status": "Closed",
+      "deadline": "2026-12-15",
+      "funding": "Fully Funded",
+      "details": "Finance department states full scholarship covering tuition and living expenses; August 2027 application window closed.",
       "reviewed": "2026-12-20",
       "classification": "Editorial research-area indexing; not a verified open vacancy",
-      "review_quality": "Official university indexed program page; current intake not verified"
+      "review_quality": "Official source excerpts checked 2026-12-20; unknown fields not verified",
+      "extra_sources": [
+        "https://bschool.nus.edu.sg/phd/admissions/online-application/",
+        "https://bschool.nus.edu.sg/finance/phd/phd-how-to-apply/",
+        "https://bschool.nus.edu.sg/phd/admissions/admission-requirements/"
+      ],
+      "gre": "Optional"
     },
     {
       "id": "stevens-fe",
@@ -3885,13 +3922,17 @@
         "Financial Technology"
       ],
       "topics": [],
-      "status": "Unknown",
-      "deadline": null,
-      "funding": "Unknown",
-      "details": "Named doctorate",
+      "status": "Open",
+      "deadline": "2027-05-31",
+      "funding": "Competitive scholarships",
+      "details": "September 2027 entry; scholarship applicants must apply earlier; see individual award eligibility.",
       "reviewed": "2026-12-20",
       "classification": "Editorial research-area indexing; not confirmed current recruitment",
-      "review_quality": "Official university search result checked; intake unverified"
+      "review_quality": "Official source excerpts checked 2026-12-20; unknown fields not verified",
+      "extra_sources": [
+        "https://www.business-school.ed.ac.uk/index.php/phd/financial-technology/apply",
+        "https://www.business-school.ed.ac.uk/phd/financial-technology/scholarships-funding"
+      ]
     },
     {
       "id": "eth-math-fin",
@@ -3910,10 +3951,14 @@
       "status": "Unknown",
       "deadline": null,
       "funding": "Unknown",
-      "details": "Finance research area within doctorate",
+      "details": "Doctoral registration requires a secured position and completed master's degree. No general open financial mathematics vacancy established.",
       "reviewed": "2026-12-20",
       "classification": "Editorial research-area indexing; not confirmed current recruitment",
-      "review_quality": "Official university search result checked; intake unverified"
+      "review_quality": "Official source excerpts checked 2026-12-20; unknown fields not verified",
+      "extra_sources": [
+        "https://math.ethz.ch/doctorate/admission.html",
+        "https://ethz.ch/en/doctorate/registration-admission/zulassungsbedingungen.html"
+      ]
     },
     {
       "id": "epfl-fin",
@@ -3932,10 +3977,14 @@
       "status": "Unknown",
       "deadline": null,
       "funding": "Unknown",
-      "details": "Finance doctorate with quantitative research",
+      "details": "Published annual application rounds January 15 and March 31; specific 2027 cycle and funding not confirmed.",
       "reviewed": "2026-12-20",
       "classification": "Editorial research-area indexing; not confirmed current recruitment",
-      "review_quality": "Official university search result checked; intake unverified"
+      "review_quality": "Official source excerpts checked 2026-12-20; unknown fields not verified",
+      "extra_sources": [
+        "https://www.epfl.ch/education/phd/edfi-finance/edfi-how-to-apply/"
+      ],
+      "deadline_label": "January 15 / March 31 (annual rounds; verify cycle)"
     },
     {
       "id": "stockholm-fin",
@@ -3951,13 +4000,19 @@
         "Financial Econometrics"
       ],
       "topics": [],
-      "status": "Unknown",
-      "deadline": null,
-      "funding": "Unknown",
-      "details": "Empirical asset pricing and financial econometrics research",
+      "status": "Open",
+      "deadline": "2027-01-15",
+      "funding": "Fully Funded",
+      "details": "2027 finance intake included in funded doctoral recruitment. GRE required.",
       "reviewed": "2026-12-20",
       "classification": "Editorial research-area indexing; not confirmed current recruitment",
-      "review_quality": "Official university search result checked; intake unverified"
+      "review_quality": "Official source excerpts checked 2026-12-20; unknown fields not verified",
+      "extra_sources": [
+        "https://www.hhs.se/education/phd/finance/finance-application/",
+        "https://jobs.hhs.se/en/job/stockholm/17_fully_funded_phd_positions_in_business_administration_economics_and_finance-1001091.html",
+        "https://www.hhs.se/education/phd/faq/"
+      ],
+      "gre": "Required"
     },
     {
       "id": "frankfurt-fin",
@@ -3974,11 +4029,15 @@
       "topics": [],
       "status": "Unknown",
       "deadline": null,
-      "funding": "Unknown",
-      "details": "Finance doctoral concentration",
+      "funding": "Funding available",
+      "details": "Official doctoral concentration describes funding opportunities, including research awards; deadline not established.",
       "reviewed": "2026-12-20",
       "classification": "Editorial research-area indexing; not confirmed current recruitment",
-      "review_quality": "Official university search result checked; intake unverified"
+      "review_quality": "Official source excerpts checked 2026-12-20; unknown fields not verified",
+      "extra_sources": [
+        "https://www.frankfurt-school.de/en/study/doctoral/doctoral-finance",
+        "https://www.frankfurt-school.de/en/study/doctoral"
+      ]
     },
     {
       "id": "cmu-fecon",
@@ -3994,13 +4053,17 @@
         "Finance"
       ],
       "topics": [],
-      "status": "Unknown",
-      "deadline": null,
-      "funding": "Unknown",
-      "details": "Named doctorate",
+      "status": "Closed",
+      "deadline": "2026-12-15",
+      "funding": "Funding available",
+      "details": "Tepper 2027 application deadline passed; see doctoral financial aid terms.",
       "reviewed": "2026-12-20",
       "classification": "Editorial research-area indexing; not confirmed current recruitment",
-      "review_quality": "Official university search result checked; intake unverified"
+      "review_quality": "Official source excerpts checked 2026-12-20; unknown fields not verified",
+      "extra_sources": [
+        "https://www.cmu.edu/tepper/programs/phd/admissions",
+        "https://www.cmu.edu/tepper/programs/phd/tuition-and-financial-aid"
+      ]
     },
     {
       "id": "cmu-or",
@@ -4015,13 +4078,17 @@
         "Finance"
       ],
       "topics": [],
-      "status": "Unknown",
-      "deadline": null,
-      "funding": "Unknown",
-      "details": "Finance among research applications",
+      "status": "Closed",
+      "deadline": "2026-12-15",
+      "funding": "Funding available",
+      "details": "Tepper 2027 application deadline passed; see doctoral financial aid terms.",
       "reviewed": "2026-12-20",
       "classification": "Editorial research-area indexing; not confirmed current recruitment",
-      "review_quality": "Official university search result checked; intake unverified"
+      "review_quality": "Official source excerpts checked 2026-12-20; unknown fields not verified",
+      "extra_sources": [
+        "https://www.cmu.edu/tepper/programs/phd/admissions",
+        "https://www.cmu.edu/tepper/programs/phd/tuition-and-financial-aid"
+      ]
     },
     {
       "id": "umd-fin",
@@ -4039,11 +4106,16 @@
       "topics": [],
       "status": "Unknown",
       "deadline": null,
-      "funding": "Unknown",
-      "details": "Finance specialization",
+      "funding": "Funding available",
+      "details": "FAQ describes five years of guaranteed funding; domestic deadline listed as December 20, cycle and international date unconfirmed.",
       "reviewed": "2026-12-20",
       "classification": "Editorial research-area indexing; not confirmed current recruitment",
-      "review_quality": "Official university search result checked; intake unverified"
+      "review_quality": "Official source excerpts checked 2026-12-20; unknown fields not verified",
+      "extra_sources": [
+        "https://www.rhsmith.umd.edu/programs/phd/admissions",
+        "https://www.rhsmith.umd.edu/programs/phd/faqs"
+      ],
+      "funding_duration": "5 years"
     },
     {
       "id": "wisconsin-fin",
@@ -4060,11 +4132,16 @@
       "topics": [],
       "status": "Unknown",
       "deadline": null,
-      "funding": "Unknown",
-      "details": "Quantitative finance research training",
+      "funding": "Funding available",
+      "details": "Full funding offered to virtually all admitted business PhD students; date unconfirmed.",
       "reviewed": "2026-12-20",
       "classification": "Editorial research-area indexing; not confirmed current recruitment",
-      "review_quality": "Official university search result checked; intake unverified"
+      "review_quality": "Official source excerpts checked 2026-12-20; unknown fields not verified",
+      "extra_sources": [
+        "https://business.wisc.edu/phd/admissions/",
+        "https://business.wisc.edu/phd/funding/"
+      ],
+      "english": "IELTS 7.0"
     },
     {
       "id": "stanford-fin",
@@ -4080,13 +4157,18 @@
         "Financial Economics"
       ],
       "topics": [],
-      "status": "Unknown",
-      "deadline": null,
-      "funding": "Unknown",
-      "details": "Finance doctoral field",
+      "status": "Closed",
+      "deadline": "2026-12-01",
+      "funding": "Funding available",
+      "details": "All incoming doctoral students receive five years of financial aid conditional on progress, possible sixth year.",
       "reviewed": "2026-12-20",
       "classification": "Editorial research-area indexing; not confirmed current recruitment",
-      "review_quality": "Official university search result checked; intake unverified"
+      "review_quality": "Official source excerpts checked 2026-12-20; unknown fields not verified",
+      "extra_sources": [
+        "https://www.gsb.stanford.edu/programs/phd/admission",
+        "https://www.gsb.stanford.edu/programs/phd/financial-aid"
+      ],
+      "funding_duration": "5 years; possible sixth"
     },
     {
       "id": "northwestern-fin",
@@ -4102,13 +4184,17 @@
         "Financial Econometrics"
       ],
       "topics": [],
-      "status": "Unknown",
+      "status": "Closed",
       "deadline": null,
-      "funding": "Unknown",
-      "details": "Finance doctorate",
+      "funding": "Funding available",
+      "details": "Official admissions page confirms Fall 2027 closed; exact date and individual award terms not established.",
       "reviewed": "2026-12-20",
       "classification": "Editorial research-area indexing; not confirmed current recruitment",
-      "review_quality": "Official university search result checked; intake unverified"
+      "review_quality": "Official source excerpts checked 2026-12-20; unknown fields not verified",
+      "extra_sources": [
+        "https://www.kellogg.northwestern.edu/admissions/phd-admissions/",
+        "https://www.kellogg.northwestern.edu/admissions/phd-admissions/phd-tuition-and-fin-aid/"
+      ]
     },
     {
       "id": "imperial-fin",
@@ -4176,11 +4262,18 @@
       "topics": [],
       "status": "Unknown",
       "deadline": null,
-      "funding": "Unknown",
-      "details": "Finance doctoral program",
+      "funding": "Funding available",
+      "details": "Full-time students receive studentship during normative period; HKPFS deadline passed; regular admission deadline unconfirmed.",
       "reviewed": "2026-12-20",
       "classification": "Editorial research-area indexing; not confirmed current recruitment",
-      "review_quality": "Official university search result checked; intake unverified"
+      "review_quality": "Official source excerpts checked 2026-12-20; unknown fields not verified",
+      "extra_sources": [
+        "https://grad.bschool.cuhk.edu.hk/admissions/",
+        "https://grad.bschool.cuhk.edu.hk/student-support/",
+        "https://www.gs.cuhk.edu.hk/programmes/business-administration/mphil-phd-finance"
+      ],
+      "funding_deadline": "2026-12-01",
+      "deadline_label": "Regular deadline unconfirmed; HKPFS closed"
     },
     {
       "id": "hkust-fin",
@@ -4197,11 +4290,16 @@
       "topics": [],
       "status": "Unknown",
       "deadline": null,
-      "funding": "Unknown",
-      "details": "2027–28 catalog",
+      "funding": "Funding available",
+      "details": "Qualified full-time students may receive studentship; HKPFS deadline passed, regular deadline unconfirmed.",
       "reviewed": "2026-12-20",
       "classification": "Editorial research-area indexing; not confirmed current recruitment",
-      "review_quality": "Official university search result checked; intake unverified"
+      "review_quality": "Official source excerpts checked 2026-12-20; unknown fields not verified",
+      "extra_sources": [
+        "https://fina.hkust.edu.hk/programs/phd/admission",
+        "https://fina.hkust.edu.hk/programs/phd/phd-faqs",
+        "https://fytgs.hkust.edu.hk/admissions/Admission-to-Hong-Kong-Campus/submitting-an-application/admission-timeline"
+      ]
     },
     {
       "id": "cityu-fin",
@@ -4219,11 +4317,16 @@
       "topics": [],
       "status": "Unknown",
       "deadline": null,
-      "funding": "Unknown",
-      "details": "Financial engineering within finance research",
+      "funding": "Funding available",
+      "details": "General deadline December 1; late applications subject to places. Studentship basic rate HKD 19,100/month for 2026/27; 2027/28 rate unknown.",
       "reviewed": "2026-12-20",
       "classification": "Editorial research-area indexing; not confirmed current recruitment",
-      "review_quality": "Official university search result checked; intake unverified"
+      "review_quality": "Official source excerpts checked 2026-12-20; unknown fields not verified",
+      "extra_sources": [
+        "https://www.cityu.edu.hk/zh-hk/pg/research-degree-programmes/steps-and-procedures",
+        "https://www.cityu.edu.hk/pg/research-degree-programmes/scholarships-financial-aid-and-fees"
+      ],
+      "stipend": "HKD 19,100/month (2026/27 basic rate)"
     },
     {
       "id": "cuhksz-fin",
@@ -4242,10 +4345,14 @@
       "status": "Unknown",
       "deadline": null,
       "funding": "Unknown",
-      "details": "Finance doctoral program",
+      "details": "Fall 2027 applications opened November 1; closing date and award not established.",
       "reviewed": "2026-12-20",
       "classification": "Editorial research-area indexing; not confirmed current recruitment",
-      "review_quality": "Official university search result checked; intake unverified"
+      "review_quality": "Official source excerpts checked 2026-12-20; unknown fields not verified",
+      "extra_sources": [
+        "https://sme.cuhk.edu.cn/en/article/3684",
+        "https://sme.cuhk.edu.cn/en/page/1958"
+      ]
     },
     {
       "id": "melbourne-fin",
@@ -4262,11 +4369,17 @@
       "topics": [],
       "status": "Unknown",
       "deadline": null,
-      "funding": "Unknown",
-      "details": "Doctoral coursework and research route",
+      "funding": "Competitive scholarships",
+      "details": "Competitive applicants may receive 2027 stipend AUD 41,100/year up to 5.5 years and tuition scholarship up to six years; admission deadline unconfirmed.",
       "reviewed": "2026-12-20",
       "classification": "Editorial research-area indexing; not confirmed current recruitment",
-      "review_quality": "Official university search result checked; intake unverified"
+      "review_quality": "Official source excerpts checked 2026-12-20; unknown fields not verified",
+      "extra_sources": [
+        "https://study.unimelb.edu.au/find/courses/graduate/doctoral-program-in-finance/fees/",
+        "https://fbe.unimelb.edu.au/study/phd/research_fees"
+      ],
+      "stipend": "AUD 41,100/year (2027 competitive award)",
+      "funding_duration": "Stipend up to 5.5 years; tuition up to 6"
     },
     {
       "id": "melbourne-act",
@@ -4281,13 +4394,18 @@
         "Risk Management"
       ],
       "topics": [],
-      "status": "Unknown",
-      "deadline": null,
-      "funding": "Unknown",
-      "details": "Research supervision in financial mathematics",
+      "status": "Open",
+      "deadline": "2027-03-31",
+      "funding": "Competitive scholarships",
+      "details": "July–December commencement deadline March 31. Competitive scholarship includes stipend and fee coverage; 2027 stipend not confirmed.",
       "reviewed": "2026-12-20",
       "classification": "Editorial research-area indexing; not confirmed current recruitment",
-      "review_quality": "Official university search result checked; intake unverified"
+      "review_quality": "Official source excerpts checked 2026-12-20; unknown fields not verified",
+      "extra_sources": [
+        "https://study.unimelb.edu.au/find/courses/graduate/doctoral-program-in-actuarial-studies/how-to-apply/",
+        "https://study.unimelb.edu.au/find/courses/graduate/doctoral-program-in-actuarial-studies/fees/"
+      ],
+      "stipend": "AUD 39,500/year (2026 rate only)"
     },
     {
       "id": "monash-fin",
@@ -4304,11 +4422,15 @@
       "topics": [],
       "status": "Unknown",
       "deadline": null,
-      "funding": "Unknown",
-      "details": "Research training pathway",
+      "funding": "Competitive scholarships",
+      "details": "Integrated route includes MCom scholarship and conditional PhD scholarship; program-specific deadline unconfirmed.",
       "reviewed": "2026-12-20",
       "classification": "Editorial research-area indexing; not confirmed current recruitment",
-      "review_quality": "Official university search result checked; intake unverified"
+      "review_quality": "Official source excerpts checked 2026-12-20; unknown fields not verified",
+      "extra_sources": [
+        "https://www.monash.edu/business/research/phd-programs/how-to-apply/integrated",
+        "https://www.monash.edu/business/research/phd-programs/scholarships-and-fees"
+      ]
     },
     {
       "id": "auckland-fin",
@@ -4325,11 +4447,15 @@
       "topics": [],
       "status": "Unknown",
       "deadline": null,
-      "funding": "Unknown",
-      "details": "Finance doctoral research",
+      "funding": "Competitive scholarships",
+      "details": "Doctoral scholarship consideration linked to admission; award not guaranteed.",
       "reviewed": "2026-12-20",
       "classification": "Editorial research-area indexing; not confirmed current recruitment",
-      "review_quality": "Official university search result checked; intake unverified"
+      "review_quality": "Official source excerpts checked 2026-12-20; unknown fields not verified",
+      "extra_sources": [
+        "https://www.auckland.ac.nz/en/business/study-with-us/scholarships-awards/doctoral-scholarships.html",
+        "https://www.auckland.ac.nz/en/study/scholarships-and-awards/find-a-scholarship/university-of-auckland-doctoral-scholarship-43-all.html"
+      ]
     },
     {
       "id": "tsinghua-fin",
