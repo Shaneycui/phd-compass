@@ -534,6 +534,90 @@
       "url": "https://doctorat.upc.edu/en/programmes/statistics-and-operations-research",
       "enabled": false,
       "permission_status": "pending_review"
+    },
+    {
+      "record_id": "delft-expert",
+      "url": "https://careers.tudelft.nl/job/Delft-PhD-Position-Structured-Expert-Judgment-for-Early-Decision-Making-in-Health-Technology-Assessment-2628-CD/1380543857/",
+      "enabled": false,
+      "permission_status": "pending_review"
+    },
+    {
+      "record_id": "delft-co",
+      "url": "https://careers.tudelft.nl/job/Delft-PhD-Position-Researcher-in-Electrochemical-CO-Conversion-2628-CD/1380544157/",
+      "enabled": false,
+      "permission_status": "pending_review"
+    },
+    {
+      "record_id": "delft-bacteria",
+      "url": "https://careers.tudelft.nl/job/Delft-PhD-Position-Structural-Cell-Biology-of-Bacterial-Infections-2628-CD/1380402257/",
+      "enabled": false,
+      "permission_status": "pending_review"
+    },
+    {
+      "record_id": "delft-water",
+      "url": "https://careers.tudelft.nl/job/Delft-PhD-Position-Environmental-Biotechnology-Wastewater-Based-Materials-for-Water-Treatment-2628-CD/1380431357/",
+      "enabled": false,
+      "permission_status": "pending_review"
+    },
+    {
+      "record_id": "delft-probe",
+      "url": "https://careers.tudelft.nl/job/Delft-PhD-Position-Molecular-Probe-Design-for-Cryogenic-Electron-Tomography-2628-CD/1380400257/",
+      "enabled": false,
+      "permission_status": "pending_review"
+    },
+    {
+      "record_id": "delft-space",
+      "url": "https://careers.tudelft.nl/job/Delft-PhD-Position-Structural-Health-Monitoring-of-Smart-Composite-Spacecraft-Structures-2628-CD/1380419357/",
+      "enabled": false,
+      "permission_status": "pending_review"
+    },
+    {
+      "record_id": "delft-xr",
+      "url": "https://careers.tudelft.nl/job/Delft-PhD-Position-eXtended-Reality-for-Inclusive-Automated-Vehicle-Interaction-2628-CD/1380474957/",
+      "enabled": false,
+      "permission_status": "pending_review"
+    },
+    {
+      "record_id": "delft-reuse",
+      "url": "https://careers.tudelft.nl/job/Delft-PhD-Position-Understanding-Incentives-for-Software-Reuse-2628-CD/1377715857/",
+      "enabled": false,
+      "permission_status": "pending_review"
+    },
+    {
+      "record_id": "delft-tactile",
+      "url": "https://careers.tudelft.nl/job/Delft-PhD-Positions-Tactile-Flight-Autonomous-Drone-Navigation-Through-Touch-2628-CD/1377568457/",
+      "enabled": false,
+      "permission_status": "pending_review"
+    },
+    {
+      "record_id": "delft-substation",
+      "url": "https://careers.tudelft.nl/job/Delft-Two-PhD-Positions-Cyber-Security-of-Digital-Substations-for-Power-Grids-Using-AI-2628-CD/1380173557/",
+      "enabled": false,
+      "permission_status": "pending_review"
+    },
+    {
+      "record_id": "delft-resilience",
+      "url": "https://careers.tudelft.nl/job/Delft-Two-PhD-Positions-Power-System-Resilience-to-Cyber-Attacks-Using-AI-2628-CD/1380173357/",
+      "enabled": false,
+      "permission_status": "pending_review"
+    },
+    {
+      "record_id": "delft-om",
+      "url": "https://careers.tudelft.nl/job/Delft-PhD-Position-Operations-Management-2628-CD/1377935857/",
+      "enabled": false,
+      "permission_status": "pending_review"
+    },
+    {
+      "record_id": "aalto-wind-ml",
+      "url": "https://www.aalto.fi/en/open-positions/doctoral-researcher-in-physics-enhanced-machine-learning-for-floating-offshore-wind-digital-twins",
+      "enabled": false,
+      "permission_status": "pending_review"
+    },
+    {
+      "record_id": "eth-organoid",
+      "url": "https://jobs.ethz.ch/job/view/JOPG_ethz_zYnrCZ4pBbU7VxNa3L",
+      "enabled": false,
+      "permission_status": "pending_review"
     }
   ]
 }
