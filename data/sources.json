@@ -870,6 +870,96 @@
       "url": "https://www.bgc-jena.mpg.de/6375939/job_full_offer_27130772?c=4652010",
       "enabled": false,
       "permission_status": "pending_review"
+    },
+    {
+      "record_id": "bu-mf",
+      "url": "https://www.bu.edu/academics/questrom/programs/mathematical-finance/phd/",
+      "enabled": false,
+      "permission_status": "pending_review"
+    },
+    {
+      "record_id": "ttu-mf",
+      "url": "https://www.depts.ttu.edu/math/mathematicalfinance/grad-program.php",
+      "enabled": false,
+      "permission_status": "pending_review"
+    },
+    {
+      "record_id": "ucf-mf",
+      "url": "https://www.ucf.edu/degree/mathematics-phd/mathematics-phd-financial-mathematics-track/",
+      "enabled": false,
+      "permission_status": "pending_review"
+    },
+    {
+      "record_id": "manchester-mf",
+      "url": "https://www.manchester.ac.uk/study/postgraduate-research/programmes/list/08148/phd-financial-mathematics/",
+      "enabled": false,
+      "permission_status": "pending_review"
+    },
+    {
+      "record_id": "imperial-mf",
+      "url": "https://www.imperial.ac.uk/mathematical-finance/",
+      "enabled": false,
+      "permission_status": "pending_review"
+    },
+    {
+      "record_id": "columbia-ieor",
+      "url": "https://ieor.columbia.edu/ieor-admissions",
+      "enabled": false,
+      "permission_status": "pending_review"
+    },
+    {
+      "record_id": "berkeley-ieor",
+      "url": "https://graduate.catalog.berkeley.edu/programs/16292PHDG",
+      "enabled": false,
+      "permission_status": "pending_review"
+    },
+    {
+      "record_id": "nyu-fre",
+      "url": "https://engineering.nyu.edu/academics/departments/finance-and-risk-engineering/phd",
+      "enabled": false,
+      "permission_status": "pending_review"
+    },
+    {
+      "record_id": "hkust-ieda",
+      "url": "https://prog-crs.hkust.edu.hk/pgprog/2027-28/mphil-phd-ieda",
+      "enabled": false,
+      "permission_status": "pending_review"
+    },
+    {
+      "record_id": "polyu-ama",
+      "url": "https://www.polyu.edu.hk/study/pg/rpg/2027/ama",
+      "enabled": false,
+      "permission_status": "pending_review"
+    },
+    {
+      "record_id": "nus-dfin",
+      "url": "https://www.aidf.nus.edu.sg/education/phd-in-digital-finance-technology/",
+      "enabled": false,
+      "permission_status": "pending_review"
+    },
+    {
+      "record_id": "wharton-fin",
+      "url": "https://fnce.wharton.upenn.edu/programs/phd/",
+      "enabled": false,
+      "permission_status": "pending_review"
+    },
+    {
+      "record_id": "warwick-fin",
+      "url": "https://warwick.ac.uk/fac/soc/wbs/subjects/finance/phd/",
+      "enabled": false,
+      "permission_status": "pending_review"
+    },
+    {
+      "record_id": "ntu-fin",
+      "url": "https://www.ntu.edu.sg/business/admissions/phd-programme/areas-of-specialisations/banking-finance",
+      "enabled": false,
+      "permission_status": "pending_review"
+    },
+    {
+      "record_id": "nus-fin",
+      "url": "https://bschool.nus.edu.sg/finance/phd/phd-how-to-apply/",
+      "enabled": false,
+      "permission_status": "pending_review"
     }
   ]
 }
