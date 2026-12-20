@@ -743,17 +743,18 @@
       "topics": [],
       "source": "https://www.postgraduate.study.cam.ac.uk/courses/directory/lelepdlec",
       "funding": "Competitive scholarships",
-      "status": "Unknown",
-      "deadline": null,
+      "status": "Open",
+      "deadline": "2027-05-13",
       "reviewed": "2026-12-20",
       "classification": "Editorial discovery tags; not admission eligibility",
-      "review_quality": "Official source excerpts checked 2026-12-20; unknown fields not verified",
-      "details": "Specific Land Economy studentship deadline January 6, 2027; regular admission date unconfirmed. Broad finance-related route, not a financial engineering doctorate.",
+      "review_quality": "Official university pages checked; unconfirmed fields explicitly marked",
+      "details": "Michaelmas 2027 deadline May 13; Easter 2027 deadline Jan 13. General course funding deadline Dec 8 has passed. Separate Home-fee studentship deadline Jan 6, 2027; limited eligibility.",
       "extra_sources": [
         "https://www.postgraduate.study.cam.ac.uk/courses/directory/lelepdlec/apply",
-        "https://www.student-funding.cam.ac.uk/fund/the-department-of-land-economy-tcrs-and-cleab-phd-studentship-2027-28-2026"
+        "https://www.student-funding.cam.ac.uk/fund/the-department-of-land-economy-tcrs-and-cleab-phd-studentship-2027-28-2026",
+        "https://www.postgraduate.study.cam.ac.uk/courses/directory/lelepdlec/finance"
       ],
-      "funding_deadline": "2027-01-06"
+      "funding_deadline": "2026-12-08"
     },
     {
       "id": "eth-ai-tumor",
@@ -3368,12 +3369,14 @@
       "status": "Unknown",
       "deadline": null,
       "funding": "Unknown",
-      "details": "2027 programme listed; project and supervisor route; funding and deadline not confirmed.",
+      "details": "2027 entry programme confirmed. Applicant identifies advertised research project or discusses own funded project with supervisor. Deadline and funding depend on project.",
       "reviewed": "2026-12-20",
       "classification": "Editorial research-area indexing; not a verified open vacancy",
-      "review_quality": "Official admissions or funding source checked; unspecified fields unverified",
+      "review_quality": "Official university pages checked; unconfirmed fields explicitly marked",
       "extra_sources": [
-        "https://www.manchester.ac.uk/study/postgraduate-research/programmes/list/08148/phd-financial-mathematics/"
+        "https://www.manchester.ac.uk/study/postgraduate-research/programmes/list/08148/phd-financial-mathematics/",
+        "https://www.manchester.ac.uk/study/postgraduate-research/programmes/list/08148/phd-financial-mathematics/programme-details/",
+        "https://www.maths.manchester.ac.uk/study/postgraduate-research/projects/"
       ]
     },
     {
@@ -3682,13 +3685,14 @@
       "status": "Unknown",
       "deadline": null,
       "funding": "Funding available",
-      "details": "Named Financial Engineering PhD confirmed. Current intake deadline not independently established. Assistantships and fellowships available.",
+      "details": "Named Financial Engineering PhD. Select doctoral students may receive TA, RA or fellowships. Published application page currently refers to Fall 2026 priority deadline; 2027 deadline not confirmed.",
       "reviewed": "2026-12-20",
       "classification": "Editorial research-area indexing; not confirmed current recruitment",
-      "review_quality": "Official pages rechecked 2026-12-20; unspecified fields unverified",
+      "review_quality": "Official university pages checked; unconfirmed fields explicitly marked",
       "extra_sources": [
         "https://www.stevens.edu/academics/program/financial-engineering-phd-program-ssb-grad",
-        "https://www.stevens.edu/admissions/phd-assistantships-and-fellowships"
+        "https://www.stevens.edu/admissions/phd-assistantships-and-fellowships",
+        "https://www.stevens.edu/academics/graduate-study/phd-application-process"
       ],
       "gre": "GRE or GMAT required",
       "english": "IELTS 6.5 each or TOEFL 90"
@@ -4001,14 +4005,15 @@
       "status": "Unknown",
       "deadline": null,
       "funding": "Unknown",
-      "details": "Published annual application rounds January 15 and March 31; specific 2027 cycle and funding not confirmed.",
+      "details": "Two annual deadlines for September entry. Final doctoral enrollment requires supervisor, topic and secured funding. No current award confirmed.",
       "reviewed": "2026-12-20",
       "classification": "Editorial research-area indexing; not confirmed current recruitment",
-      "review_quality": "Official source excerpts checked 2026-12-20; unknown fields not verified",
+      "review_quality": "Official university pages checked; unconfirmed fields explicitly marked",
       "extra_sources": [
-        "https://www.epfl.ch/education/phd/edfi-finance/edfi-how-to-apply/"
+        "https://www.epfl.ch/education/phd/edfi-finance/edfi-how-to-apply/",
+        "https://www.epfl.ch/education/admission/admission-2/phd-admission-criteria-and-application/"
       ],
-      "deadline_label": "January 15 / March 31 (annual rounds; verify cycle)"
+      "deadline_label": "Jan 15 or Mar 31 (annual rounds)"
     },
     {
       "id": "stockholm-fin",
@@ -4131,15 +4136,18 @@
       "status": "Unknown",
       "deadline": null,
       "funding": "Funding available",
-      "details": "FAQ describes five years of guaranteed funding; domestic deadline listed as December 20, cycle and international date unconfirmed.",
+      "details": "Admissions and FAQ dates conflict; consult department about current-cycle availability. Regular review starts after Dec 19.",
       "reviewed": "2026-12-20",
       "classification": "Editorial research-area indexing; not confirmed current recruitment",
-      "review_quality": "Official source excerpts checked 2026-12-20; unknown fields not verified",
+      "review_quality": "Official university pages checked; unconfirmed fields explicitly marked",
       "extra_sources": [
         "https://www.rhsmith.umd.edu/programs/phd/admissions",
-        "https://www.rhsmith.umd.edu/programs/phd/faqs"
+        "https://www.rhsmith.umd.edu/programs/phd/faqs",
+        "https://www.rhsmith.umd.edu/programs/phd"
       ],
-      "funding_duration": "5 years"
+      "funding_duration": "Typically 5 years conditional on progress",
+      "deadline_label": "Dec 19 (admissions page); Dec 20 domestic (FAQ); cycle not explicit",
+      "english": "IELTS 7.0"
     },
     {
       "id": "wisconsin-fin",
@@ -4157,15 +4165,18 @@
       "status": "Unknown",
       "deadline": null,
       "funding": "Funding available",
-      "details": "Full funding offered to virtually all admitted business PhD students; date unconfirmed.",
+      "details": "Virtually all admitted students receive full funding; all applicants considered automatically. Annual Dec 15 deadline.",
       "reviewed": "2026-12-20",
       "classification": "Editorial research-area indexing; not confirmed current recruitment",
-      "review_quality": "Official source excerpts checked 2026-12-20; unknown fields not verified",
+      "review_quality": "Official university pages checked; unconfirmed fields explicitly marked",
       "extra_sources": [
         "https://business.wisc.edu/phd/admissions/",
-        "https://business.wisc.edu/phd/funding/"
+        "https://business.wisc.edu/phd/funding/",
+        "https://business.wisc.edu/phd/",
+        "https://business.wisc.edu/phd/admissions/faqs/"
       ],
-      "english": "IELTS 7.0"
+      "english": "IELTS 7.0",
+      "deadline_label": "Dec 15 (annual deadline; confirm intake)"
     },
     {
       "id": "stanford-fin",
@@ -4279,7 +4290,7 @@
     {
       "id": "cuhk-fin",
       "type": "program",
-      "title": "MPhil/PhD in Finance",
+      "title": "PhD in Finance",
       "uni": "Chinese University of Hong Kong",
       "country": "Hong Kong SAR, China",
       "department": "Business School",
@@ -4292,14 +4303,15 @@
       "status": "Unknown",
       "deadline": null,
       "funding": "Funding available",
-      "details": "Full-time students receive studentship during normative period; HKPFS deadline passed; regular admission deadline unconfirmed.",
+      "details": "Official programme confirms MPhil Finance is not accepting applications for 2027 intake. PhD route remains listed; regular deadline not confirmed here.",
       "reviewed": "2026-12-20",
       "classification": "Editorial research-area indexing; not confirmed current recruitment",
-      "review_quality": "Official source excerpts checked 2026-12-20; unknown fields not verified",
+      "review_quality": "Official university pages checked; unconfirmed fields explicitly marked",
       "extra_sources": [
         "https://grad.bschool.cuhk.edu.hk/admissions/",
         "https://grad.bschool.cuhk.edu.hk/student-support/",
-        "https://www.gs.cuhk.edu.hk/programmes/business-administration/mphil-phd-finance"
+        "https://www.gs.cuhk.edu.hk/programmes/business-administration/mphil-phd-finance",
+        "https://grad.bschool.cuhk.edu.hk/programmes/finance/"
       ],
       "funding_deadline": "2026-12-01",
       "deadline_label": "Regular deadline unconfirmed; HKPFS closed"
@@ -4528,14 +4540,18 @@
       "topics": [],
       "status": "Open",
       "deadline": "2027-01-08",
-      "funding": "Unknown",
-      "details": "Current management PhD application deadline confirmed; funding not verified in this review.",
+      "funding": "Fully Funded",
+      "details": "Fall 2027 admissions open until Jan 8, 2027. Funding guaranteed through year 5 for eligible full-time doctoral students; no guaranteed funding from year 6.",
       "reviewed": "2026-12-20",
       "classification": "Editorial research-area indexing; not confirmed current recruitment",
-      "review_quality": "Official admissions or funding source checked; unspecified fields unverified",
+      "review_quality": "Official university pages checked; unconfirmed fields explicitly marked",
       "extra_sources": [
-        "https://rotman.utoronto.ca/programs/phd-program/admissions/"
-      ]
+        "https://rotman.utoronto.ca/programs/phd-program/admissions/",
+        "https://www.rotman.utoronto.ca/programs/phd-program/admissions/"
+      ],
+      "funding_duration": "5 years for eligible full-time students",
+      "stipend": "CAD 41,200 year 1; CAD 34,300 years 2–4; year 5 CAD 34,300–41,200; plus tuition",
+      "gre": "Optional; recommended for Fall 2027"
     },
     {
       "id": "columbia-math",
