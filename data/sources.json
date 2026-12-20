@@ -1182,6 +1182,12 @@
       "url": "https://qrt-labs.imperial.ac.uk/admissions",
       "enabled": false,
       "permission_status": "pending_review"
+    },
+    {
+      "record_id": "exeter-integrated-finance-studentship-2027",
+      "url": "https://www.exeter.ac.uk/study/funding/award/?id=6035",
+      "enabled": false,
+      "permission_status": "pending_review"
     }
   ]
 }
