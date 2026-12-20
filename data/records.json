@@ -1509,16 +1509,20 @@
       ],
       "topics": [],
       "source": "https://orfe.princeton.edu/graduate",
-      "deadline": null,
-      "status": "Unknown",
-      "funding": "Unknown",
-      "details": "Doctoral degree in ORFE with finance research applications.",
+      "deadline": "2026-12-21",
+      "status": "Open",
+      "funding": "Fully Funded",
+      "details": "Full funding during regular enrollment; tuition, health plan and base stipend. Deadline 11:59 pm Eastern.",
       "reviewed": "2026-12-20",
       "classification": "Editorial discovery tags; not admission eligibility",
-      "review_quality": "Official university search excerpt",
+      "review_quality": "Official admissions or funding source checked; unspecified fields unverified",
       "extra_sources": [
-        "https://gradschool.princeton.edu/academics/degrees-requirements/fields-study/operations-research-and-financial-engineering"
-      ]
+        "https://gradschool.princeton.edu/academics/degrees-requirements/fields-study/operations-research-and-financial-engineering",
+        "https://gradschool.princeton.edu/financial-support/financial-support-model"
+      ],
+      "gre": "Optional",
+      "application_fee": "USD 90",
+      "funding_duration": "4 years (regular enrollment)"
     },
     {
       "id": "northwestern-om",
@@ -1680,16 +1684,18 @@
       ],
       "topics": [],
       "source": "https://www.pstat.ucsb.edu/graduate/phd",
-      "deadline": null,
-      "status": "Unknown",
-      "funding": "Unknown",
-      "details": "Financial Mathematics and Statistics is a doctoral research focus.",
+      "deadline": "2026-12-16",
+      "status": "Closed",
+      "funding": "Funding available",
+      "details": "Department offers financial support packages to all PhD students; amount not verified.",
       "reviewed": "2026-12-20",
       "classification": "Editorial discovery tags; not admission eligibility",
-      "review_quality": "Official university search excerpt",
+      "review_quality": "Official admissions or funding source checked; unspecified fields unverified",
       "extra_sources": [
-        "https://www.pstat.ucsb.edu/graduate/phd"
-      ]
+        "https://www.pstat.ucsb.edu/graduate/phd",
+        "https://pstat.ucsb.edu/graduate/apply"
+      ],
+      "gre": "Not required"
     },
     {
       "id": "ucsb-math",
@@ -1727,17 +1733,20 @@
       ],
       "topics": [],
       "source": "https://engineering.jhu.edu/ams/academics/graduate-studies/doctoral-program/",
-      "deadline": null,
-      "status": "Unknown",
-      "funding": "Unknown",
-      "details": "Financial mathematics is an explicitly listed doctoral research area. Confirm current admission deadlines and funding on the official site.",
+      "deadline": "2027-01-15",
+      "status": "Open",
+      "funding": "Fully Funded",
+      "details": "Doctoral funding conditional on satisfactory academic progress; consult handbook.",
       "reviewed": "2026-12-20",
       "classification": "Editorial discovery tags; not admission eligibility",
-      "review_quality": "Official doctoral program and research area confirmed",
+      "review_quality": "Official admissions or funding source checked; unspecified fields unverified",
       "extra_sources": [
         "https://engineering.jhu.edu/ams/research/financial-mathematics/",
-        "https://engineering.jhu.edu/ams/academics/graduate-studies/doctoral-program/"
-      ]
+        "https://engineering.jhu.edu/ams/academics/graduate-studies/doctoral-program/",
+        "https://engineering.jhu.edu/ams/academics/graduate-studies/admissions-requirements-and-criteria/",
+        "https://engineering.jhu.edu/ams/academics/graduate-studies/doctoral-program/phd-student-handbook-2/"
+      ],
+      "gre": "Not required"
     },
     {
       "id": "jhu-math",
@@ -3270,13 +3279,19 @@
         "Quantitative Finance"
       ],
       "topics": [],
-      "status": "Unknown",
-      "deadline": null,
-      "funding": "Unknown",
-      "details": "Dedicated mathematical finance doctorate.",
+      "status": "Open",
+      "deadline": "2027-01-08",
+      "funding": "Fully Funded",
+      "details": "All admitted doctoral students receive fellowship support for up to five years; tuition, fees and health insurance included.",
       "reviewed": "2026-12-20",
       "classification": "Editorial research-area indexing; not a verified open vacancy",
-      "review_quality": "Official university indexed program page; current intake not verified"
+      "review_quality": "Official admissions or funding source checked; unspecified fields unverified",
+      "extra_sources": [
+        "https://www.bu.edu/questrom/phd-program/admissions/",
+        "https://www.bu.edu/questrom/phd-program/fellowships/"
+      ],
+      "stipend": "USD 49,650 (2026–27 rate; 2027–28 not confirmed)",
+      "funding_duration": "Up to 5 years"
     },
     {
       "id": "ttu-mf",
@@ -3313,12 +3328,17 @@
       ],
       "topics": [],
       "status": "Unknown",
-      "deadline": null,
+      "deadline": "2027-07-01",
       "funding": "Unknown",
-      "details": "Named doctoral track.",
+      "details": "Fall 2027 domestic deadline July 1; international deadline Dec 1, 2026 has passed.",
       "reviewed": "2026-12-20",
       "classification": "Editorial research-area indexing; not a verified open vacancy",
-      "review_quality": "Official university indexed program page; current intake not verified"
+      "review_quality": "Official admissions or funding source checked; unspecified fields unverified",
+      "extra_sources": [
+        "https://graduate.ucf.edu/2027-application-deadlines-and-requirements-doctoral/"
+      ],
+      "deadline_label": "Domestic: 2027-07-01; international: 2026-12-01 (passed)",
+      "gre": "Not required"
     },
     {
       "id": "manchester-mf",
@@ -3336,10 +3356,13 @@
       "status": "Unknown",
       "deadline": null,
       "funding": "Unknown",
-      "details": "Official 2027 program listing.",
+      "details": "2027 programme listed; project and supervisor route; funding and deadline not confirmed.",
       "reviewed": "2026-12-20",
       "classification": "Editorial research-area indexing; not a verified open vacancy",
-      "review_quality": "Official university indexed program page; current intake not verified"
+      "review_quality": "Official admissions or funding source checked; unspecified fields unverified",
+      "extra_sources": [
+        "https://www.manchester.ac.uk/study/postgraduate-research/programmes/list/08148/phd-financial-mathematics/"
+      ]
     },
     {
       "id": "imperial-mf",
@@ -3380,14 +3403,17 @@
       "topics": [],
       "status": "Unknown",
       "deadline": null,
-      "funding": "Unknown",
-      "details": "Financial engineering is a research area within the doctorate, not a separately named PhD.",
+      "funding": "Fully Funded",
+      "details": "Tuition and stipend support for admitted PhD students for at least four years, usually five subject to progress; current deadline not confirmed.",
       "reviewed": "2026-12-20",
       "classification": "Editorial research-area indexing; not a verified open vacancy",
-      "review_quality": "Official university indexed program page; current intake not verified",
+      "review_quality": "Official admissions or funding source checked; unspecified fields unverified",
       "extra_sources": [
-        "https://ieor.columbia.edu/financial-engineering-risk-management"
-      ]
+        "https://ieor.columbia.edu/financial-engineering-risk-management",
+        "https://ieor.columbia.edu/phd-program",
+        "https://ieor.columbia.edu/ieor-admissions"
+      ],
+      "funding_duration": "At least 4 years; usually 5"
     },
     {
       "id": "berkeley-ieor",
@@ -3402,15 +3428,17 @@
         "Operations Research"
       ],
       "topics": [],
-      "status": "Unknown",
-      "deadline": null,
-      "funding": "Unknown",
-      "details": "Doctoral research area, not a separately named financial engineering degree.",
+      "status": "Closed",
+      "deadline": "2026-12-15",
+      "funding": "Funding available",
+      "details": "Official department page confirms Fall 2027 applications closed. Funding consideration available; award terms vary.",
       "reviewed": "2026-12-20",
       "classification": "Editorial research-area indexing; not a verified open vacancy",
-      "review_quality": "Official university indexed program page; current intake not verified",
+      "review_quality": "Official admissions or funding source checked; unspecified fields unverified",
       "extra_sources": [
-        "https://ieor.berkeley.edu/research/financial-systems/"
+        "https://ieor.berkeley.edu/research/financial-systems/",
+        "https://ieor.berkeley.edu/academics/phd/",
+        "https://ieor.berkeley.edu/academics/phd/faq/"
       ]
     },
     {
@@ -3451,10 +3479,13 @@
       "status": "Unknown",
       "deadline": null,
       "funding": "Unknown",
-      "details": "2027–28 catalog lists financial engineering and technology as a research area.",
+      "details": "2027/28 doctoral catalogue confirmed. Regular application deadline and studentship amount not confirmed in this review.",
       "reviewed": "2026-12-20",
       "classification": "Editorial research-area indexing; not a verified open vacancy",
-      "review_quality": "Official university indexed program page; current intake not verified"
+      "review_quality": "Official admissions or funding source checked; unspecified fields unverified",
+      "extra_sources": [
+        "https://prog-crs.hkust.edu.hk/pgprog/2027-28/mphil-phd-ieda"
+      ]
     },
     {
       "id": "polyu-ama",
@@ -3471,12 +3502,16 @@
       ],
       "topics": [],
       "status": "Unknown",
-      "deadline": null,
-      "funding": "Unknown",
-      "details": "Financial mathematics is a department research group.",
+      "deadline": "2027-05-31",
+      "funding": "Competitive scholarships",
+      "details": "September 2027 entry deadline May 31; research studentship available subject to award, not universally guaranteed.",
       "reviewed": "2026-12-20",
       "classification": "Editorial research-area indexing; not a verified open vacancy",
-      "review_quality": "Official university indexed program page; current intake not verified"
+      "review_quality": "Official admissions or funding source checked; unspecified fields unverified",
+      "extra_sources": [
+        "https://www.polyu.edu.hk/study/pg/research-postgraduate",
+        "https://www.polyu.edu.hk/research/postgraduate-research/"
+      ]
     },
     {
       "id": "nus-dfin",
@@ -3595,11 +3630,15 @@
       "topics": [],
       "status": "Unknown",
       "deadline": null,
-      "funding": "Unknown",
-      "details": "Named doctorate",
+      "funding": "Funding available",
+      "details": "Named PhD confirmed; assistantships and fellowships available, but current cycle deadline and guaranteed award not confirmed.",
       "reviewed": "2026-12-20",
       "classification": "Editorial research-area indexing; not confirmed current recruitment",
-      "review_quality": "Official university search result checked; intake unverified"
+      "review_quality": "Official admissions or funding source checked; unspecified fields unverified",
+      "extra_sources": [
+        "https://www.stevens.edu/academics/program/financial-engineering-phd-program-ssb-grad",
+        "https://www.stevens.edu/admissions/phd-assistantships-and-fellowships"
+      ]
     },
     {
       "id": "sbu-ams-qf",
@@ -3615,13 +3654,21 @@
         "Applied Mathematics"
       ],
       "topics": [],
-      "status": "Unknown",
-      "deadline": null,
-      "funding": "Unknown",
-      "details": "Named research training area",
+      "status": "Open",
+      "deadline": "2027-05-01",
+      "funding": "Funding available",
+      "details": "Full funding consideration deadline passed Dec 15; unfunded international applications due May 1, domestic July 15.",
       "reviewed": "2026-12-20",
       "classification": "Editorial research-area indexing; not confirmed current recruitment",
-      "review_quality": "Official university search result checked; intake unverified"
+      "review_quality": "Official admissions or funding source checked; unspecified fields unverified",
+      "extra_sources": [
+        "https://www.stonybrook.edu/ams/academics/graduate/applying-grad-program.html"
+      ],
+      "funding_deadline": "2026-12-15",
+      "deadline_label": "International: 2027-05-01; domestic: 2027-07-15 (without funding)",
+      "gre": "Not required",
+      "english": "IELTS 6.5 / TOEFL iBT 90",
+      "english_waiver": "Possible for English-medium degree"
     },
     {
       "id": "waterloo-qf",
@@ -3637,13 +3684,18 @@
         "Risk Management"
       ],
       "topics": [],
-      "status": "Unknown",
-      "deadline": null,
-      "funding": "Unknown",
-      "details": "Named doctorate",
+      "status": "Closed",
+      "deadline": "2026-12-01",
+      "funding": "Funding available",
+      "details": "Normal funding for full-time doctoral students in good standing: four years.",
       "reviewed": "2026-12-20",
       "classification": "Editorial research-area indexing; not confirmed current recruitment",
-      "review_quality": "Official university search result checked; intake unverified"
+      "review_quality": "Official admissions or funding source checked; unspecified fields unverified",
+      "extra_sources": [
+        "https://uwaterloo.ca/statistics-and-actuarial-science/graduate-studies/programs/phd",
+        "https://uwaterloo.ca/statistics-and-actuarial-science/graduate-studies/funding"
+      ],
+      "funding_duration": "Normally 4 years"
     },
     {
       "id": "calgary-mf",
@@ -3661,10 +3713,13 @@
       "status": "Unknown",
       "deadline": null,
       "funding": "Unknown",
-      "details": "Named doctorate",
+      "details": "Named mathematical finance PhD confirmed; current admission deadline and award amount not confirmed.",
       "reviewed": "2026-12-20",
       "classification": "Editorial research-area indexing; not confirmed current recruitment",
-      "review_quality": "Official university search result checked; intake unverified"
+      "review_quality": "Official admissions or funding source checked; unspecified fields unverified",
+      "extra_sources": [
+        "https://science.ucalgary.ca/mathematics-statistics/future-students/graduate/explore-programs/mathematical-finance-phd"
+      ]
     },
     {
       "id": "alberta-mf",
@@ -3681,11 +3736,15 @@
       "topics": [],
       "status": "Unknown",
       "deadline": null,
-      "funding": "Unknown",
-      "details": "Named specialization",
+      "funding": "Funding available",
+      "details": "Most thesis students receive assistantships or awards subject to department conditions; deadline not confirmed.",
       "reviewed": "2026-12-20",
       "classification": "Editorial research-area indexing; not confirmed current recruitment",
-      "review_quality": "Official university search result checked; intake unverified"
+      "review_quality": "Official admissions or funding source checked; unspecified fields unverified",
+      "extra_sources": [
+        "https://www.ualberta.ca/en/graduate-programs/doctor-of-philosophy-with-a-specialization-in-mathematical-finance-mathematical-and-statistical-sciences.html",
+        "https://www.ualberta.ca/en/mathematical-and-statistical-sciences/graduate-studies/funding.html"
+      ]
     },
     {
       "id": "laurier-msm",
@@ -3703,11 +3762,16 @@
       "topics": [],
       "status": "Unknown",
       "deadline": null,
-      "funding": "Unknown",
-      "details": "Finance research strength within doctorate",
+      "funding": "Funding available",
+      "details": "Published recurring deadlines: Jan 15 first consideration, March 30 international, July 30 domestic. Domestic guaranteed minimum funding package; international award not verified.",
       "reviewed": "2026-12-20",
       "classification": "Editorial research-area indexing; not confirmed current recruitment",
-      "review_quality": "Official university search result checked; intake unverified"
+      "review_quality": "Official admissions or funding source checked; unspecified fields unverified",
+      "extra_sources": [
+        "https://www.wlu.ca/programs/science/graduate/mathematical-and-statistical-modelling-phd/index.html",
+        "https://students.wlu.ca/programs/science/mathematical-and-statistical-modelling/awards-and-funding.html"
+      ],
+      "deadline_label": "Jan 15 first consideration; Mar 30 international; Jul 30 domestic (annual schedule)"
     },
     {
       "id": "toronto-stat-mf",
@@ -3747,11 +3811,15 @@
       "topics": [],
       "status": "Unknown",
       "deadline": null,
-      "funding": "Unknown",
-      "details": "Named research pathway",
+      "funding": "Competitive scholarships",
+      "details": "Funding normally requires separate arrangements; research route confirmed. General deadline not confirmed.",
       "reviewed": "2026-12-20",
       "classification": "Editorial research-area indexing; not confirmed current recruitment",
-      "review_quality": "Official university search result checked; intake unverified"
+      "review_quality": "Official admissions or funding source checked; unspecified fields unverified",
+      "extra_sources": [
+        "https://www.kcl.ac.uk/study/postgraduate-research/areas/applied-mathematics-research-mphil-phd/how-to-apply",
+        "https://www.kcl.ac.uk/study/postgraduate-research/areas/applied-mathematics-research-mphil-phd/funding-fees-and-costs"
+      ]
     },
     {
       "id": "lse-math",
@@ -3766,13 +3834,18 @@
         "Applied Mathematics"
       ],
       "topics": [],
-      "status": "Unknown",
+      "status": "Open",
       "deadline": null,
-      "funding": "Unknown",
-      "details": "Financial mathematics doctoral pathway",
+      "funding": "Competitive scholarships",
+      "details": "LSE PhD studentship/ESRC funding deadline Jan 13; check program-specific final admission deadline.",
       "reviewed": "2026-12-20",
       "classification": "Editorial research-area indexing; not confirmed current recruitment",
-      "review_quality": "Official university search result checked; intake unverified"
+      "review_quality": "Official admissions or funding source checked; unspecified fields unverified",
+      "extra_sources": [
+        "https://www.lse.ac.uk/study-at-lse/graduate/mphilphd-mathematics",
+        "https://www.lse.ac.uk/study-at-lse/graduate/available-programmes"
+      ],
+      "funding_deadline": "2027-01-13"
     },
     {
       "id": "lse-stat",
@@ -3790,11 +3863,15 @@
       "topics": [],
       "status": "Unknown",
       "deadline": null,
-      "funding": "Unknown",
-      "details": "Finance and insurance research group",
+      "funding": "Competitive scholarships",
+      "details": "Funding consideration Jan 13; later March applications may be considered but not guaranteed.",
       "reviewed": "2026-12-20",
       "classification": "Editorial research-area indexing; not confirmed current recruitment",
-      "review_quality": "Official university search result checked; intake unverified"
+      "review_quality": "Official admissions or funding source checked; unspecified fields unverified",
+      "extra_sources": [
+        "https://www.lse.ac.uk/statistics/prospective-students/phd-mphil/doctoral-programme"
+      ],
+      "funding_deadline": "2027-01-13"
     },
     {
       "id": "edin-fintech",
@@ -4073,11 +4150,16 @@
       "topics": [],
       "status": "Unknown",
       "deadline": null,
-      "funding": "Unknown",
-      "details": "Financial econometrics and quantitative trading research",
+      "funding": "Competitive scholarships",
+      "details": "Integrated Finance PhD studentship application deadline Feb 22, 2027; distinct from general admission deadline.",
       "reviewed": "2026-12-20",
       "classification": "Editorial research-area indexing; not confirmed current recruitment",
-      "review_quality": "Official university search result checked; intake unverified"
+      "review_quality": "Official admissions or funding source checked; unspecified fields unverified",
+      "extra_sources": [
+        "https://www.exeter.ac.uk/study/pg-research/degrees/finance/",
+        "https://www.exeter.ac.uk/study/funding/award/?id=6035"
+      ],
+      "funding_deadline": "2027-02-22"
     },
     {
       "id": "cuhk-fin",
@@ -4285,13 +4367,16 @@
         "Risk Management"
       ],
       "topics": [],
-      "status": "Unknown",
-      "deadline": null,
+      "status": "Open",
+      "deadline": "2027-01-08",
       "funding": "Unknown",
-      "details": "Finance doctoral stream",
+      "details": "Current management PhD application deadline confirmed; funding not verified in this review.",
       "reviewed": "2026-12-20",
       "classification": "Editorial research-area indexing; not confirmed current recruitment",
-      "review_quality": "Official university search result checked; intake unverified"
+      "review_quality": "Official admissions or funding source checked; unspecified fields unverified",
+      "extra_sources": [
+        "https://rotman.utoronto.ca/programs/phd-program/admissions/"
+      ]
     },
     {
       "id": "columbia-math",
